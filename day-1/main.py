@@ -22,7 +22,7 @@ from input_extractor import get_input_list
 # Count the number of times the dial is pointing at 0
 
 def main():
-    inputs = get_input_list("test.txt")
+    inputs = get_input_list("input.txt")
 
     count = 0
     dial = 50
@@ -32,11 +32,10 @@ def main():
         rotation = input[0]
         distance = int(input[1:])
         hundreds_count = distance // constant_max_dial
-        count += hundreds_count
+        # count += hundreds_count
         remainder = distance - hundreds_count * constant_max_dial
         if remainder != 0:
             distance = remainder
-        print("rotation:", input, "dial:", dial)
         if rotation == "L":
             new_count, new_dial_position = handle_left_rotation(distance, dial)
             count += new_count
@@ -45,7 +44,8 @@ def main():
             new_count, new_dial_position = handle_right_rotation(distance, dial)
             count += new_count
             dial = new_dial_position
-        print(count)
+        print("rotation:", input, "dial:", dial)
+    print(count)
 
 def handle_left_rotation(distance, dial):
     count = 0
@@ -64,7 +64,7 @@ def handle_right_rotation(distance, dial):
         dial = abs(dial + distance) - 100
     else:
         dial = abs(dial + distance)
-    if dial == 100:
+    if dial == 100 or dial == 0:
         dial = 0
         count += 1
     return count, dial
