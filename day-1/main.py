@@ -36,7 +36,7 @@ def main():
         remainder = distance - hundreds_count * constant_max_dial
         if remainder != 0:
             distance = remainder
-        print("rotation:", input[0], "distance", distance, "remainder:", remainder, "dial:", dial, "count:", count)
+        print("rotation:", input, "dial:", dial)
         if rotation == "L":
             new_count, new_dial_position = handle_left_rotation(distance, dial)
             count += new_count
@@ -45,13 +45,28 @@ def main():
             new_count, new_dial_position = handle_right_rotation(distance, dial)
             count += new_count
             dial = new_dial_position
+        print(count)
 
 def handle_left_rotation(distance, dial):
     count = 0
+    if dial - distance <= 0:
+        dial = 100 - abs(dial - distance)
+    else:
+        dial = abs(dial - distance)
+    if dial == 0 or dial == 100:
+        dial = 0
+        count += 1
     return count, dial
 
 def handle_right_rotation(distance, dial):
     count = 0
+    if dial + distance >= 100:
+        dial = abs(dial + distance) - 100
+    else:
+        dial = abs(dial + distance)
+    if dial == 100:
+        dial = 0
+        count += 1
     return count, dial
 
 
