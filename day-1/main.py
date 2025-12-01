@@ -23,42 +23,37 @@ from input_extractor import get_input_list
 
 def main():
     inputs = get_input_list("test.txt")
+
     count = 0
     dial = 50
     constant_max_dial = 100
+
     for input in inputs:
-        current = int(input[1:])
-        hundreds_count = current // constant_max_dial
+        rotation = input[0]
+        distance = int(input[1:])
+        hundreds_count = distance // constant_max_dial
         count += hundreds_count
-        remainder = current - hundreds_count * constant_max_dial
+        remainder = distance - hundreds_count * constant_max_dial
+        if remainder != 0:
+            distance = remainder
+        print("rotation:", input[0], "distance", distance, "remainder:", remainder, "dial:", dial, "count:", count)
+        if rotation == "L":
+            new_count, new_dial_position = handle_left_rotation(distance, dial)
+            count += new_count
+            dial = new_dial_position
+        if rotation == "R":
+            new_count, new_dial_position = handle_right_rotation(distance, dial)
+            count += new_count
+            dial = new_dial_position
 
-        if input[0] == "L":
-            if current - remainder <= 0:
-                current = constant_max_dial - abs(remainder - dial)
-            else:
-                current -= remainder
-        if input[0] == "R":
-            if current + remainder >= 100:
-                current = abs(constant_max_dial - abs(remainder + dial))
-            else:
-                current += remainder
+def handle_left_rotation(distance, dial):
+    count = 0
+    return count, dial
 
-        print(current, remainder, count)
-        if input[0] == "L":
-            if dial - current <= 0:
-                dial = constant_max_dial - abs(current - dial)
-            else:
-                dial -= current
-        if input[0] == "R":
-            if current + dial >= 100:
-                dial = abs(constant_max_dial - abs(current + dial))
-            else:
-                dial += current
-        if dial == 0 or dial == 100:
-            dial = 0
-            count += 1
-        #print(dial)
+def handle_right_rotation(distance, dial):
+    count = 0
+    return count, dial
 
-    #print(count)
+
 if __name__ == "__main__":
     main()
