@@ -1,2 +1,0 @@
-##[pylyzer] succeed /home/lovenangelo/Projects/advent-of-code-2025/day-1/input_extractor.py 1764602348 382
-.get_input_list: (file_path: global::PathLike) -> global::List!(global::Bytes or Str, 1)
