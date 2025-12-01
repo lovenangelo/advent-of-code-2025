@@ -1,0 +1,9 @@
+##[pylyzer] succeed /home/lovenangelo/Projects/advent-of-code-2025/day-1/main.py 1764603293 1105
+.___v_desugar_1 = pyimport "input_extractor"
+.input_extractor = pyimport "input_extractor"
+.get_input_list: (file_path: global::PathLike) -> global::List!(global::Bytes or Str, 1)
+.main: Never
+
+
+
+
