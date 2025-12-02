@@ -1,9020 +1,3435 @@
-rotation: R46 dial: 96
-0
-rotation: L12 dial: 84
-0
-rotation: R1 dial: 85
-0
-rotation: R12 dial: 97
-0
-rotation: R41 dial: 38
-0
-rotation: R10 dial: 48
-0
-rotation: L45 dial: 3
-0
-rotation: R32 dial: 35
-0
-rotation: R6 dial: 41
-0
-rotation: R31 dial: 72
-0
-rotation: R46 dial: 18
-0
-rotation: L18 dial: 0
-1
-rotation: L33 dial: 67
-1
-rotation: R19 dial: 86
-1
-rotation: R38 dial: 24
-1
-rotation: L32 dial: 92
-1
-rotation: R39 dial: 31
-1
-rotation: L14 dial: 17
-1
-rotation: L33 dial: 84
-1
-rotation: L35 dial: 49
-1
-rotation: R14 dial: 63
-1
-rotation: R20 dial: 83
-1
-rotation: L49 dial: 34
-1
-rotation: R37 dial: 71
-1
-rotation: L25 dial: 46
-1
-rotation: R26 dial: 72
-1
-rotation: L37 dial: 35
-1
-rotation: L30 dial: 5
-1
-rotation: R25 dial: 30
-1
-rotation: L2 dial: 28
-1
-rotation: R43 dial: 71
-1
-rotation: R16 dial: 87
-1
-rotation: L26 dial: 61
-1
-rotation: R30 dial: 91
-1
-rotation: R9 dial: 0
-1
-rotation: L36 dial: 64
-1
-rotation: R38 dial: 2
-1
-rotation: L37 dial: 65
-1
-rotation: R41 dial: 6
-1
-rotation: R5 dial: 11
-1
-rotation: L39 dial: 72
-1
-rotation: R41 dial: 13
-1
-rotation: R9 dial: 22
-1
-rotation: L43 dial: 79
-1
-rotation: L27 dial: 52
-1
-rotation: R22 dial: 74
-1
-rotation: R28 dial: 2
-1
-rotation: R49 dial: 51
-1
-rotation: L33 dial: 18
-1
-rotation: R83 dial: 1
-1
-rotation: L1 dial: 0
-2
-rotation: R50 dial: 50
-2
-rotation: R50 dial: 0
-2
-rotation: L19 dial: 81
-2
-rotation: R74 dial: 55
-2
-rotation: R28 dial: 83
-2
-rotation: L60 dial: 23
-2
-rotation: L34 dial: 89
-2
-rotation: R84 dial: 73
-2
-rotation: R65 dial: 38
-2
-rotation: L96 dial: 42
-2
-rotation: L95 dial: 47
-2
-rotation: L36 dial: 11
-2
-rotation: R7 dial: 18
-2
-rotation: R43 dial: 61
-2
-rotation: L46 dial: 15
-2
-rotation: R7 dial: 22
-2
-rotation: L22 dial: 0
-3
-rotation: L13 dial: 87
-3
-rotation: R80 dial: 67
-3
-rotation: L72 dial: 95
-3
-rotation: L12 dial: 83
-3
-rotation: L23 dial: 60
-3
-rotation: L60 dial: 0
-4
-rotation: L24 dial: 76
-4
-rotation: R69 dial: 45
-4
-rotation: R55 dial: 0
-4
-rotation: R74 dial: 74
-4
-rotation: L14 dial: 60
-4
-rotation: L69 dial: 91
-4
-rotation: L49 dial: 42
-4
-rotation: L1 dial: 41
-4
-rotation: L41 dial: 0
-5
-rotation: R58 dial: 58
-5
-rotation: L40 dial: 18
-5
-rotation: R51 dial: 69
-5
-rotation: L56 dial: 13
-5
-rotation: R87 dial: 0
-5
-rotation: L70 dial: 30
-5
-rotation: R80 dial: 10
-5
-rotation: R55 dial: 65
-5
-rotation: R35 dial: 0
-5
-rotation: R4 dial: 4
-5
-rotation: L99 dial: 5
-5
-rotation: L5 dial: 0
-6
-rotation: L53 dial: 47
-6
-rotation: R27 dial: 74
-6
-rotation: L97 dial: 77
-6
-rotation: L51 dial: 26
-6
-rotation: L88 dial: 38
-6
-rotation: R69 dial: 7
-6
-rotation: R17 dial: 24
-6
-rotation: R66 dial: 90
-6
-rotation: L81 dial: 9
-6
-rotation: R91 dial: 0
-6
-rotation: R89 dial: 89
-6
-rotation: L89 dial: 0
-7
-rotation: L513 dial: 87
-12
-rotation: R94 dial: 81
-12
-rotation: R19 dial: 0
-12
-rotation: R99 dial: 99
-12
-rotation: L99 dial: 0
-13
-rotation: L82 dial: 18
-13
-rotation: L26 dial: 92
-13
-rotation: R440 dial: 32
-17
-rotation: L32 dial: 0
-18
-rotation: R580 dial: 80
-23
-rotation: R959 dial: 39
-32
-rotation: L930 dial: 9
-41
-rotation: L9 dial: 0
-42
-rotation: R76 dial: 76
-42
-rotation: L6 dial: 70
-42
-rotation: L34 dial: 36
-42
-rotation: L612 dial: 24
-48
-rotation: L24 dial: 0
-49
-rotation: L593 dial: 7
-54
-rotation: L7 dial: 0
-55
-rotation: R38 dial: 38
-55
-rotation: R62 dial: 0
-55
-rotation: L66 dial: 34
-55
-rotation: R45 dial: 79
-55
-rotation: L24 dial: 55
-55
-rotation: R14 dial: 69
-55
-rotation: R731 dial: 0
-62
-rotation: R79 dial: 79
-62
-rotation: R19 dial: 98
-62
-rotation: R190 dial: 88
-63
-rotation: R720 dial: 8
-70
-rotation: L43 dial: 65
-70
-rotation: L26 dial: 39
-70
-rotation: R861 dial: 0
-78
-rotation: L863 dial: 37
-86
-rotation: L15 dial: 22
-86
-rotation: L22 dial: 0
-87
-rotation: R67 dial: 67
-87
-rotation: L67 dial: 0
-88
-rotation: L37 dial: 63
-88
-rotation: L485 dial: 78
-92
-rotation: R252 dial: 30
-94
-rotation: R70 dial: 0
-94
-rotation: R10 dial: 10
-94
-rotation: L93 dial: 17
-94
-rotation: L17 dial: 0
-95
-rotation: R36 dial: 36
-95
-rotation: R4 dial: 40
-95
-rotation: L79 dial: 61
-95
-rotation: L955 dial: 6
-104
-rotation: R156 dial: 62
-105
-rotation: L40 dial: 22
-105
-rotation: L22 dial: 0
-106
-rotation: L311 dial: 89
-109
-rotation: R9 dial: 98
-109
-rotation: L82 dial: 16
-109
-rotation: L97 dial: 19
-109
-rotation: R94 dial: 13
-109
-rotation: L58 dial: 55
-109
-rotation: L55 dial: 0
-110
-rotation: R895 dial: 95
-118
-rotation: R53 dial: 48
-118
-rotation: L73 dial: 75
-118
-rotation: L25 dial: 50
-118
-rotation: R734 dial: 84
-125
-rotation: L62 dial: 22
-125
-rotation: L489 dial: 33
-129
-rotation: L33 dial: 0
-130
-rotation: L55 dial: 45
-130
-rotation: L61 dial: 84
-130
-rotation: R356 dial: 40
-133
-rotation: R81 dial: 21
-133
-rotation: R54 dial: 75
-133
-rotation: R847 dial: 22
-141
-rotation: L866 dial: 56
-149
-rotation: R46 dial: 2
-149
-rotation: L42 dial: 60
-149
-rotation: L66 dial: 94
-149
-rotation: L94 dial: 0
-150
-rotation: R180 dial: 80
-151
-rotation: R89 dial: 69
-151
-rotation: R58 dial: 27
-151
-rotation: R425 dial: 52
-155
-rotation: L62 dial: 90
-155
-rotation: L90 dial: 0
-156
-rotation: R23 dial: 23
-156
-rotation: R76 dial: 99
-156
-rotation: L99 dial: 0
-157
-rotation: R61 dial: 61
-157
-rotation: R39 dial: 0
-157
-rotation: R80 dial: 80
-157
-rotation: L21 dial: 59
-157
-rotation: R41 dial: 0
-157
-rotation: R62 dial: 62
-157
-rotation: R85 dial: 47
-157
-rotation: L471 dial: 76
-161
-rotation: L40 dial: 36
-161
-rotation: L80 dial: 56
-161
-rotation: L40 dial: 16
-161
-rotation: R27 dial: 43
-161
-rotation: R57 dial: 0
-161
-rotation: L36 dial: 64
-161
-rotation: L31 dial: 33
-161
-rotation: L95 dial: 38
-161
-rotation: L285 dial: 53
-163
-rotation: L85 dial: 68
-163
-rotation: R32 dial: 0
-163
-rotation: L37 dial: 63
-163
-rotation: R56 dial: 19
-163
-rotation: L392 dial: 27
-166
-rotation: R594 dial: 21
-171
-rotation: L74 dial: 47
-171
-rotation: L59 dial: 88
-171
-rotation: R911 dial: 99
-180
-rotation: R1 dial: 0
-180
-rotation: R43 dial: 43
-180
-rotation: L18 dial: 25
-180
-rotation: R912 dial: 37
-189
-rotation: R863 dial: 0
-197
-rotation: L20 dial: 80
-197
-rotation: L80 dial: 0
-198
-rotation: R87 dial: 87
-198
-rotation: L596 dial: 91
-203
-rotation: R9 dial: 0
-203
-rotation: L69 dial: 31
-203
-rotation: L64 dial: 67
-203
-rotation: R70 dial: 37
-203
-rotation: R98 dial: 35
-203
-rotation: L38 dial: 97
-203
-rotation: R85 dial: 82
-203
-rotation: L26 dial: 56
-203
-rotation: L6 dial: 50
-203
-rotation: R53 dial: 3
-203
-rotation: R97 dial: 0
-203
-rotation: L81 dial: 19
-203
-rotation: L43 dial: 76
-203
-rotation: L70 dial: 6
-203
-rotation: L86 dial: 20
-203
-rotation: L11 dial: 9
-203
-rotation: L25 dial: 84
-203
-rotation: R41 dial: 25
-203
-rotation: L8 dial: 17
-203
-rotation: R383 dial: 0
-206
-rotation: R35 dial: 35
-206
-rotation: L67 dial: 68
-206
-rotation: L90 dial: 78
-206
-rotation: L78 dial: 0
-207
-rotation: L35 dial: 65
-207
-rotation: L65 dial: 0
-208
-rotation: R94 dial: 94
-208
-rotation: R6 dial: 0
-208
-rotation: R60 dial: 60
-208
-rotation: R40 dial: 0
-208
-rotation: R51 dial: 51
-208
-rotation: L84 dial: 67
-208
-rotation: R38 dial: 5
-208
-rotation: L543 dial: 62
-213
-rotation: L72 dial: 90
-213
-rotation: R88 dial: 78
-213
-rotation: L87 dial: 91
-213
-rotation: R9 dial: 0
-213
-rotation: L37 dial: 63
-213
-rotation: R237 dial: 0
-215
-rotation: L67 dial: 33
-215
-rotation: R301 dial: 34
-218
-rotation: L15 dial: 19
-218
-rotation: R81 dial: 0
-218
-rotation: L58 dial: 42
-218
-rotation: R31 dial: 73
-218
-rotation: R2 dial: 75
-218
-rotation: L1 dial: 74
-218
-rotation: L61 dial: 13
-218
-rotation: R38 dial: 51
-218
-rotation: R349 dial: 0
-221
-rotation: L72 dial: 28
-221
-rotation: R72 dial: 0
-221
-rotation: R578 dial: 78
-226
-rotation: R362 dial: 40
-229
-rotation: L40 dial: 0
-230
-rotation: R81 dial: 81
-230
-rotation: R19 dial: 0
-230
-rotation: R54 dial: 54
-230
-rotation: L48 dial: 6
-230
-rotation: L77 dial: 29
-230
-rotation: R71 dial: 0
-230
-rotation: R73 dial: 73
-230
-rotation: L473 dial: 0
-235
-rotation: R110 dial: 10
-236
-rotation: R90 dial: 0
-236
-rotation: R51 dial: 51
-236
-rotation: L51 dial: 0
-237
-rotation: R53 dial: 53
-237
-rotation: L796 dial: 57
-244
-rotation: R43 dial: 0
-244
-rotation: R99 dial: 99
-244
-rotation: L555 dial: 44
-249
-rotation: R204 dial: 48
-251
-rotation: R52 dial: 0
-251
-rotation: R93 dial: 93
-251
-rotation: R7 dial: 0
-251
-rotation: R55 dial: 55
-251
-rotation: R45 dial: 0
-251
-rotation: L218 dial: 82
-253
-rotation: L82 dial: 0
-254
-rotation: L449 dial: 51
-258
-rotation: L70 dial: 81
-258
-rotation: R50 dial: 31
-258
-rotation: R969 dial: 0
-267
-rotation: L665 dial: 35
-273
-rotation: L28 dial: 7
-273
-rotation: R99 dial: 6
-273
-rotation: R51 dial: 57
-273
-rotation: R43 dial: 0
-273
-rotation: R70 dial: 70
-273
-rotation: L19 dial: 51
-273
-rotation: R45 dial: 96
-273
-rotation: L30 dial: 66
-273
-rotation: R434 dial: 0
-277
-rotation: R62 dial: 62
-277
-rotation: L712 dial: 50
-284
-rotation: L50 dial: 0
-285
-rotation: R190 dial: 90
-286
-rotation: R47 dial: 37
-286
-rotation: L341 dial: 96
-289
-rotation: L196 dial: 0
-291
-rotation: R852 dial: 52
-299
-rotation: L54 dial: 98
-299
-rotation: L65 dial: 33
-299
-rotation: R36 dial: 69
-299
-rotation: L69 dial: 0
-300
-rotation: R83 dial: 83
-300
-rotation: L93 dial: 90
-300
-rotation: L190 dial: 0
-302
-rotation: L807 dial: 93
-310
-rotation: R7 dial: 0
-310
-rotation: L2 dial: 98
-310
-rotation: R2 dial: 0
-310
-rotation: R5 dial: 5
-310
-rotation: R82 dial: 87
-310
-rotation: L26 dial: 61
-310
-rotation: R39 dial: 0
-310
-rotation: R95 dial: 95
-310
-rotation: R85 dial: 80
-310
-rotation: L80 dial: 0
-311
-rotation: R11 dial: 11
-311
-rotation: R89 dial: 0
-311
-rotation: L89 dial: 11
-311
-rotation: L25 dial: 86
-311
-rotation: R14 dial: 0
-311
-rotation: L53 dial: 47
-311
-rotation: L218 dial: 29
-313
-rotation: R70 dial: 99
-313
-rotation: R44 dial: 43
-313
-rotation: L32 dial: 11
-313
-rotation: L786 dial: 25
-320
-rotation: R87 dial: 12
-320
-rotation: L33 dial: 79
-320
-rotation: R21 dial: 0
-320
-rotation: L483 dial: 17
-324
-rotation: L17 dial: 0
-325
-rotation: L81 dial: 19
-325
-rotation: L70 dial: 49
-325
-rotation: L40 dial: 9
-325
-rotation: L611 dial: 98
-331
-rotation: L93 dial: 5
-331
-rotation: L5 dial: 0
-332
-rotation: R49 dial: 49
-332
-rotation: R51 dial: 0
-332
-rotation: L61 dial: 39
-332
-rotation: L57 dial: 82
-332
-rotation: R18 dial: 0
-332
-rotation: R62 dial: 62
-332
-rotation: R53 dial: 15
-332
-rotation: R85 dial: 0
-332
-rotation: R40 dial: 40
-332
-rotation: L17 dial: 23
-332
-rotation: R506 dial: 29
-337
-rotation: L49 dial: 80
-337
-rotation: L243 dial: 37
-339
-rotation: R63 dial: 0
-339
-rotation: L49 dial: 51
-339
-rotation: R96 dial: 47
-339
-rotation: L31 dial: 16
-339
-rotation: R52 dial: 68
-339
-rotation: L80 dial: 88
-339
-rotation: L71 dial: 17
-339
-rotation: L44 dial: 73
-339
-rotation: R27 dial: 0
-339
-rotation: R1 dial: 1
-339
-rotation: L1 dial: 0
-340
-rotation: R89 dial: 89
-340
-rotation: L589 dial: 0
-346
-rotation: R40 dial: 40
-346
-rotation: L85 dial: 55
-346
-rotation: R45 dial: 0
-346
-rotation: L25 dial: 75
-346
-rotation: L91 dial: 84
-346
-rotation: L84 dial: 0
-347
-rotation: R43 dial: 43
-347
-rotation: L55 dial: 88
-347
-rotation: L49 dial: 39
-347
-rotation: R993 dial: 32
-356
-rotation: L38 dial: 94
-356
-rotation: R6 dial: 0
-356
-rotation: L47 dial: 53
-356
-rotation: L1 dial: 52
-356
-rotation: L82 dial: 70
-356
-rotation: R32 dial: 2
-356
-rotation: L2 dial: 0
-357
-rotation: L723 dial: 77
-364
-rotation: R48 dial: 25
-364
-rotation: R94 dial: 19
-364
-rotation: R18 dial: 37
-364
-rotation: L863 dial: 74
-372
-rotation: L826 dial: 48
-380
-rotation: L44 dial: 4
-380
-rotation: L4 dial: 0
-381
-rotation: R7 dial: 7
-381
-rotation: R93 dial: 0
-381
-rotation: R78 dial: 78
-381
-rotation: R30 dial: 8
-381
-rotation: L71 dial: 37
-381
-rotation: L37 dial: 0
-382
-rotation: L651 dial: 49
-388
-rotation: L79 dial: 70
-388
-rotation: L58 dial: 12
-388
-rotation: R576 dial: 88
-393
-rotation: L610 dial: 78
-399
-rotation: R22 dial: 0
-399
-rotation: R77 dial: 77
-399
-rotation: L77 dial: 0
-400
-rotation: R430 dial: 30
-404
-rotation: R99 dial: 29
-404
-rotation: L530 dial: 99
-409
-rotation: R5 dial: 4
-409
-rotation: L4 dial: 0
-410
-rotation: L305 dial: 95
-413
-rotation: L95 dial: 0
-414
-rotation: L863 dial: 37
-422
-rotation: L81 dial: 56
-422
-rotation: R44 dial: 0
-422
-rotation: L836 dial: 64
-430
-rotation: L91 dial: 73
-430
-rotation: R12 dial: 85
-430
-rotation: R15 dial: 0
-430
-rotation: R38 dial: 38
-430
-rotation: R689 dial: 27
-436
-rotation: L86 dial: 41
-436
-rotation: R59 dial: 0
-436
-rotation: L27 dial: 73
-436
-rotation: R63 dial: 36
-436
-rotation: R64 dial: 0
-436
-rotation: R67 dial: 67
-436
-rotation: R33 dial: 0
-436
-rotation: R27 dial: 27
-436
-rotation: R264 dial: 91
-438
-rotation: R130 dial: 21
-439
-rotation: R579 dial: 0
-444
-rotation: L95 dial: 5
-444
-rotation: L459 dial: 46
-448
-rotation: L46 dial: 0
-449
-rotation: R411 dial: 11
-453
-rotation: L21 dial: 90
-453
-rotation: R15 dial: 5
-453
-rotation: R1 dial: 6
-453
-rotation: L806 dial: 0
-462
-rotation: L77 dial: 23
-462
-rotation: R85 dial: 8
-462
-rotation: L3 dial: 5
-462
-rotation: L5 dial: 0
-463
-rotation: L654 dial: 46
-469
-rotation: R54 dial: 0
-469
-rotation: L64 dial: 36
-469
-rotation: L285 dial: 51
-471
-rotation: R73 dial: 24
-471
-rotation: L65 dial: 59
-471
-rotation: R41 dial: 0
-471
-rotation: R29 dial: 29
-471
-rotation: L146 dial: 83
-472
-rotation: R417 dial: 0
-476
-rotation: L62 dial: 38
-476
-rotation: L82 dial: 56
-476
-rotation: R32 dial: 88
-476
-rotation: R374 dial: 62
-479
-rotation: R26 dial: 88
-479
-rotation: L457 dial: 31
-483
-rotation: L23 dial: 8
-483
-rotation: L10 dial: 98
-483
-rotation: R34 dial: 32
-483
-rotation: R68 dial: 0
-483
-rotation: L37 dial: 63
-483
-rotation: R33 dial: 96
-483
-rotation: L15 dial: 81
-483
-rotation: L97 dial: 84
-483
-rotation: L40 dial: 44
-483
-rotation: L58 dial: 86
-483
-rotation: L28 dial: 58
-483
-rotation: L9 dial: 49
-483
-rotation: L27 dial: 22
-483
-rotation: R37 dial: 59
-483
-rotation: R8 dial: 67
-483
-rotation: R711 dial: 78
-490
-rotation: R22 dial: 0
-490
-rotation: L373 dial: 27
-493
-rotation: L27 dial: 0
-494
-rotation: L94 dial: 6
-494
-rotation: R21 dial: 27
-494
-rotation: L35 dial: 92
-494
-rotation: L92 dial: 0
-495
-rotation: R33 dial: 33
-495
-rotation: L85 dial: 48
-495
-rotation: R552 dial: 0
-500
-rotation: R17 dial: 17
-500
-rotation: L65 dial: 52
-500
-rotation: R309 dial: 61
-503
-rotation: R39 dial: 0
-503
-rotation: L903 dial: 97
-512
-rotation: R63 dial: 60
-512
-rotation: R83 dial: 43
-512
-rotation: R41 dial: 84
-512
-rotation: L56 dial: 28
-512
-rotation: R10 dial: 38
-512
-rotation: R62 dial: 0
-512
-rotation: L270 dial: 30
-514
-rotation: L22 dial: 8
-514
-rotation: R157 dial: 65
-515
-rotation: L35 dial: 30
-515
-rotation: L30 dial: 0
-516
-rotation: L11 dial: 89
-516
-rotation: R49 dial: 38
-516
-rotation: L5 dial: 33
-516
-rotation: R967 dial: 0
-525
-rotation: R94 dial: 94
-525
-rotation: R46 dial: 40
-525
-rotation: L740 dial: 0
-533
-rotation: R77 dial: 77
-533
-rotation: R23 dial: 0
-533
-rotation: L12 dial: 88
-533
-rotation: L15 dial: 73
-533
-rotation: R27 dial: 0
-533
-rotation: R4 dial: 4
-533
-rotation: L630 dial: 74
-539
-rotation: L16 dial: 58
-539
-rotation: L26 dial: 32
-539
-rotation: R68 dial: 0
-539
-rotation: L50 dial: 50
-539
-rotation: L556 dial: 94
-544
-rotation: R6 dial: 0
-544
-rotation: R639 dial: 39
-550
-rotation: R630 dial: 69
-556
-rotation: L98 dial: 71
-556
-rotation: L71 dial: 0
-557
-rotation: R21 dial: 21
-557
-rotation: L21 dial: 0
-558
-rotation: R75 dial: 75
-558
-rotation: R53 dial: 28
-558
-rotation: L84 dial: 44
-558
-rotation: R56 dial: 0
-558
-rotation: R86 dial: 86
-558
-rotation: R14 dial: 0
-558
-rotation: R55 dial: 55
-558
-rotation: L57 dial: 98
-558
-rotation: R4 dial: 2
-558
-rotation: R98 dial: 0
-558
-rotation: L30 dial: 70
-558
-rotation: R20 dial: 90
-558
-rotation: R10 dial: 0
-558
-rotation: R98 dial: 98
-558
-rotation: R5 dial: 3
-558
-rotation: R56 dial: 59
-558
-rotation: R207 dial: 66
-560
-rotation: R34 dial: 0
-560
-rotation: L7 dial: 93
-560
-rotation: R7 dial: 0
-560
-rotation: L19 dial: 81
-560
-rotation: R92 dial: 73
-560
-rotation: L242 dial: 31
-562
-rotation: R43 dial: 74
-562
-rotation: L19 dial: 55
-562
-rotation: R3 dial: 58
-562
-rotation: L27 dial: 31
-562
-rotation: L31 dial: 0
-563
-rotation: L16 dial: 84
-563
-rotation: R17 dial: 1
-563
-rotation: L48 dial: 53
-563
-rotation: R92 dial: 45
-563
-rotation: L11 dial: 34
-563
-rotation: R32 dial: 66
-563
-rotation: L12 dial: 54
-563
-rotation: L64 dial: 90
-563
-rotation: R10 dial: 0
-563
-rotation: L86 dial: 14
-563
-rotation: L414 dial: 0
-568
-rotation: R676 dial: 76
-574
-rotation: L76 dial: 0
-575
-rotation: L27 dial: 73
-575
-rotation: R16 dial: 89
-575
-rotation: R12 dial: 1
-575
-rotation: R99 dial: 0
-575
-rotation: L83 dial: 17
-575
-rotation: L7 dial: 10
-575
-rotation: R90 dial: 0
-575
-rotation: L82 dial: 18
-575
-rotation: L5 dial: 13
-575
-rotation: R83 dial: 96
-575
-rotation: R30 dial: 26
-575
-rotation: L26 dial: 0
-576
-rotation: L51 dial: 49
-576
-rotation: L594 dial: 55
-581
-rotation: R719 dial: 74
-588
-rotation: L74 dial: 0
-589
-rotation: L7 dial: 93
-589
-rotation: L493 dial: 0
-594
-rotation: L99 dial: 1
-594
-rotation: L44 dial: 57
-594
-rotation: L68 dial: 89
-594
-rotation: L772 dial: 17
-601
-rotation: R83 dial: 0
-601
-rotation: L36 dial: 64
-601
-rotation: L76 dial: 88
-601
-rotation: L28 dial: 60
-601
-rotation: R89 dial: 49
-601
-rotation: L35 dial: 14
-601
-rotation: L44 dial: 70
-601
-rotation: L350 dial: 20
-604
-rotation: L78 dial: 42
-604
-rotation: L45 dial: 97
-604
-rotation: R77 dial: 74
-604
-rotation: R78 dial: 52
-604
-rotation: L52 dial: 0
-605
-rotation: L73 dial: 27
-605
-rotation: L27 dial: 0
-606
-rotation: L73 dial: 27
-606
-rotation: R34 dial: 61
-606
-rotation: L32 dial: 29
-606
-rotation: R57 dial: 86
-606
-rotation: L86 dial: 0
-607
-rotation: L43 dial: 57
-607
-rotation: L4 dial: 53
-607
-rotation: L28 dial: 25
-607
-rotation: R75 dial: 0
-607
-rotation: L4 dial: 96
-607
-rotation: R98 dial: 94
-607
-rotation: R57 dial: 51
-607
-rotation: L51 dial: 0
-608
-rotation: R55 dial: 55
-608
-rotation: L38 dial: 17
-608
-rotation: R83 dial: 0
-608
-rotation: R65 dial: 65
-608
-rotation: R95 dial: 60
-608
-rotation: R40 dial: 0
-608
-rotation: L89 dial: 11
-608
-rotation: L16 dial: 95
-608
-rotation: L44 dial: 51
-608
-rotation: L41 dial: 10
-608
-rotation: L23 dial: 87
-608
-rotation: L987 dial: 0
-618
-rotation: R65 dial: 65
-618
-rotation: L208 dial: 57
-620
-rotation: R198 dial: 55
-621
-rotation: L55 dial: 0
-622
-rotation: R52 dial: 52
-622
-rotation: R36 dial: 88
-622
-rotation: R40 dial: 28
-622
-rotation: L72 dial: 56
-622
-rotation: R44 dial: 0
-622
-rotation: R48 dial: 48
-622
-rotation: R20 dial: 68
-622
-rotation: L68 dial: 0
-623
-rotation: R2 dial: 2
-623
-rotation: L78 dial: 24
-623
-rotation: R96 dial: 20
-623
-rotation: R62 dial: 82
-623
-rotation: L77 dial: 5
-623
-rotation: L305 dial: 0
-627
-rotation: R146 dial: 46
-628
-rotation: R17 dial: 63
-628
-rotation: L63 dial: 0
-629
-rotation: L3 dial: 97
-629
-rotation: R10 dial: 7
-629
-rotation: R693 dial: 0
-635
-rotation: L78 dial: 22
-635
-rotation: L59 dial: 63
-635
-rotation: R5 dial: 68
-635
-rotation: R32 dial: 0
-635
-rotation: L91 dial: 9
-635
-rotation: L34 dial: 75
-635
-rotation: R25 dial: 0
-635
-rotation: L185 dial: 15
-636
-rotation: R15 dial: 30
-636
-rotation: L78 dial: 52
-636
-rotation: L79 dial: 73
-636
-rotation: R69 dial: 42
-636
-rotation: R58 dial: 0
-636
-rotation: R88 dial: 88
-636
-rotation: R12 dial: 0
-636
-rotation: R94 dial: 94
-636
-rotation: R45 dial: 39
-636
-rotation: L91 dial: 48
-636
-rotation: R47 dial: 95
-636
-rotation: L663 dial: 32
-642
-rotation: R868 dial: 0
-650
-rotation: L759 dial: 41
-657
-rotation: L97 dial: 44
-657
-rotation: R60 dial: 4
-657
-rotation: R64 dial: 68
-657
-rotation: L68 dial: 0
-658
-rotation: R87 dial: 87
-658
-rotation: R13 dial: 0
-658
-rotation: R67 dial: 67
-658
-rotation: R92 dial: 59
-658
-rotation: R1 dial: 60
-658
-rotation: R42 dial: 2
-658
-rotation: L402 dial: 0
-663
-rotation: R3 dial: 3
-663
-rotation: R4 dial: 7
-663
-rotation: R90 dial: 97
-663
-rotation: L13 dial: 84
-663
-rotation: R16 dial: 0
-663
-rotation: R89 dial: 89
-663
-rotation: R6 dial: 95
-663
-rotation: L795 dial: 0
-671
-rotation: L26 dial: 74
-671
-rotation: L91 dial: 83
-671
-rotation: R17 dial: 0
-671
-rotation: R88 dial: 88
-671
-rotation: R12 dial: 0
-671
-rotation: R96 dial: 96
-671
-rotation: L96 dial: 0
-672
-rotation: R81 dial: 81
-672
-rotation: R76 dial: 57
-672
-rotation: R43 dial: 0
-672
-rotation: L84 dial: 16
-672
-rotation: R84 dial: 0
-672
-rotation: R96 dial: 96
-672
-rotation: L50 dial: 46
-672
-rotation: R6 dial: 52
-672
-rotation: L15 dial: 37
-672
-rotation: L911 dial: 26
-681
-rotation: L60 dial: 66
-681
-rotation: L66 dial: 0
-682
-rotation: L832 dial: 68
-690
-rotation: R68 dial: 36
-690
-rotation: L36 dial: 0
-691
-rotation: R60 dial: 60
-691
-rotation: R40 dial: 0
-691
-rotation: L753 dial: 47
-698
-rotation: R73 dial: 20
-698
-rotation: L15 dial: 5
-698
-rotation: L71 dial: 34
-698
-rotation: R484 dial: 18
-702
-rotation: R517 dial: 35
-707
-rotation: R66 dial: 1
-707
-rotation: R476 dial: 77
-711
-rotation: L77 dial: 0
-712
-rotation: R22 dial: 22
-712
-rotation: R78 dial: 0
-712
-rotation: R20 dial: 20
-712
-rotation: R2 dial: 22
-712
-rotation: L722 dial: 0
-720
-rotation: L32 dial: 68
-720
-rotation: R41 dial: 9
-720
-rotation: L328 dial: 81
-723
-rotation: L23 dial: 58
-723
-rotation: R42 dial: 0
-723
-rotation: L97 dial: 3
-723
-rotation: R735 dial: 38
-730
-rotation: L807 dial: 31
-738
-rotation: R81 dial: 12
-738
-rotation: R88 dial: 0
-738
-rotation: R58 dial: 58
-738
-rotation: R179 dial: 37
-739
-rotation: R42 dial: 79
-739
-rotation: L79 dial: 0
-740
-rotation: L68 dial: 32
-740
-rotation: R68 dial: 0
-740
-rotation: R1 dial: 1
-740
-rotation: L42 dial: 59
-740
-rotation: R71 dial: 30
-740
-rotation: R72 dial: 2
-740
-rotation: R95 dial: 97
-740
-rotation: L53 dial: 44
-740
-rotation: R56 dial: 0
-740
-rotation: L48 dial: 52
-740
-rotation: L52 dial: 0
-741
-rotation: R449 dial: 49
-745
-rotation: R51 dial: 0
-745
-rotation: L30 dial: 70
-745
-rotation: L70 dial: 0
-746
-rotation: R25 dial: 25
-746
-rotation: L77 dial: 48
-746
-rotation: R52 dial: 0
-746
-rotation: R65 dial: 65
-746
-rotation: R228 dial: 93
-748
-rotation: L93 dial: 0
-749
-rotation: R64 dial: 64
-749
-rotation: R476 dial: 40
-753
-rotation: R46 dial: 86
-753
-rotation: R59 dial: 45
-753
-rotation: R69 dial: 14
-753
-rotation: R45 dial: 59
-753
-rotation: R21 dial: 80
-753
-rotation: R51 dial: 31
-753
-rotation: L16 dial: 15
-753
-rotation: L224 dial: 91
-755
-rotation: L80 dial: 11
-755
-rotation: R301 dial: 12
-758
-rotation: R88 dial: 0
-758
-rotation: R385 dial: 85
-761
-rotation: L30 dial: 55
-761
-rotation: R22 dial: 77
-761
-rotation: L39 dial: 38
-761
-rotation: L38 dial: 0
-762
-rotation: L75 dial: 25
-762
-rotation: R175 dial: 0
-763
-rotation: L74 dial: 26
-763
-rotation: L486 dial: 40
-767
-rotation: L40 dial: 0
-768
-rotation: L1 dial: 99
-768
-rotation: R1 dial: 0
-768
-rotation: L61 dial: 39
-768
-rotation: L72 dial: 67
-768
-rotation: L367 dial: 0
-772
-rotation: R54 dial: 54
-772
-rotation: R46 dial: 0
-772
-rotation: R89 dial: 89
-772
-rotation: L4 dial: 85
-772
-rotation: R15 dial: 0
-772
-rotation: L63 dial: 37
-772
-rotation: R67 dial: 4
-772
-rotation: R62 dial: 66
-772
-rotation: R34 dial: 0
-772
-rotation: R12 dial: 12
-772
-rotation: R95 dial: 7
-772
-rotation: R93 dial: 0
-772
-rotation: R36 dial: 36
-772
-rotation: L95 dial: 41
-772
-rotation: L3 dial: 38
-772
-rotation: R77 dial: 15
-772
-rotation: R29 dial: 44
-772
-rotation: R71 dial: 15
-772
-rotation: L15 dial: 0
-773
-rotation: L581 dial: 19
-778
-rotation: R53 dial: 72
-778
-rotation: R528 dial: 0
-783
-rotation: L20 dial: 80
-783
-rotation: L80 dial: 0
-784
-rotation: L98 dial: 2
-784
-rotation: R98 dial: 0
-784
-rotation: R55 dial: 55
-784
-rotation: L555 dial: 0
-790
-rotation: L866 dial: 34
-798
-rotation: R51 dial: 85
-798
-rotation: R15 dial: 0
-798
-rotation: R899 dial: 99
-806
-rotation: L399 dial: 0
-810
-rotation: R5 dial: 5
-810
-rotation: L758 dial: 47
-817
-rotation: L28 dial: 19
-817
-rotation: R82 dial: 1
-817
-rotation: L401 dial: 0
-822
-rotation: R51 dial: 51
-822
-rotation: L45 dial: 6
-822
-rotation: L6 dial: 0
-823
-rotation: L14 dial: 86
-823
-rotation: R40 dial: 26
-823
-rotation: L253 dial: 73
-825
-rotation: L473 dial: 0
-830
-rotation: R50 dial: 50
-830
-rotation: R150 dial: 0
-831
-rotation: R11 dial: 11
-831
-rotation: R80 dial: 91
-831
-rotation: R612 dial: 3
-837
-rotation: R833 dial: 36
-845
-rotation: L712 dial: 24
-852
-rotation: L89 dial: 35
-852
-rotation: R30 dial: 65
-852
-rotation: R60 dial: 25
-852
-rotation: R75 dial: 0
-852
-rotation: L4 dial: 96
-852
-rotation: L66 dial: 30
-852
-rotation: R22 dial: 52
-852
-rotation: R68 dial: 20
-852
-rotation: L56 dial: 64
-852
-rotation: L93 dial: 71
-852
-rotation: L11 dial: 60
-852
-rotation: R340 dial: 0
-855
-rotation: L926 dial: 74
-864
-rotation: R212 dial: 86
-866
-rotation: L36 dial: 50
-866
-rotation: R51 dial: 1
-866
-rotation: L959 dial: 42
-875
-rotation: R65 dial: 7
-875
-rotation: R93 dial: 0
-875
-rotation: L37 dial: 63
-875
-rotation: L63 dial: 0
-876
-rotation: R12 dial: 12
-876
-rotation: L62 dial: 50
-876
-rotation: R92 dial: 42
-876
-rotation: R20 dial: 62
-876
-rotation: R38 dial: 0
-876
-rotation: R887 dial: 87
-884
-rotation: R13 dial: 0
-884
-rotation: R92 dial: 92
-884
-rotation: R34 dial: 26
-884
-rotation: R818 dial: 44
-892
-rotation: L196 dial: 48
-893
-rotation: R52 dial: 0
-893
-rotation: R6 dial: 6
-893
-rotation: L6 dial: 0
-894
-rotation: L72 dial: 28
-894
-rotation: R19 dial: 47
-894
-rotation: R94 dial: 41
-894
-rotation: L41 dial: 0
-895
-rotation: R413 dial: 13
-899
-rotation: L67 dial: 46
-899
-rotation: R54 dial: 0
-899
-rotation: R719 dial: 19
-906
-rotation: L41 dial: 78
-906
-rotation: R22 dial: 0
-906
-rotation: R96 dial: 96
-906
-rotation: L796 dial: 0
-914
-rotation: R64 dial: 64
-914
-rotation: L84 dial: 80
-914
-rotation: L22 dial: 58
-914
-rotation: L58 dial: 0
-915
-rotation: R56 dial: 56
-915
-rotation: L314 dial: 42
-918
-rotation: R284 dial: 26
-920
-rotation: L194 dial: 32
-921
-rotation: L85 dial: 47
-921
-rotation: R49 dial: 96
-921
-rotation: L896 dial: 0
-930
-rotation: R42 dial: 42
-930
-rotation: R95 dial: 37
-930
-rotation: R63 dial: 0
-930
-rotation: L305 dial: 95
-933
-rotation: R98 dial: 93
-933
-rotation: L42 dial: 51
-933
-rotation: R49 dial: 0
-933
-rotation: L936 dial: 64
-942
-rotation: L10 dial: 54
-942
-rotation: L47 dial: 7
-942
-rotation: R27 dial: 34
-942
-rotation: R66 dial: 0
-942
-rotation: L48 dial: 52
-942
-rotation: R48 dial: 0
-942
-rotation: R34 dial: 34
-942
-rotation: R45 dial: 79
-942
-rotation: R67 dial: 46
-942
-rotation: R54 dial: 0
-942
-rotation: L98 dial: 2
-942
-rotation: L57 dial: 45
-942
-rotation: L66 dial: 79
-942
-rotation: R21 dial: 0
-942
-rotation: L12 dial: 88
-942
-rotation: L577 dial: 11
-947
-rotation: L74 dial: 37
-947
-rotation: R863 dial: 0
-955
-rotation: R66 dial: 66
-955
-rotation: R98 dial: 64
-955
-rotation: L29 dial: 35
-955
-rotation: R420 dial: 55
-959
-rotation: L255 dial: 0
-962
-rotation: R81 dial: 81
-962
-rotation: R53 dial: 34
-962
-rotation: L34 dial: 0
-963
-rotation: L24 dial: 76
-963
-rotation: R226 dial: 2
-965
-rotation: R21 dial: 23
-965
-rotation: L30 dial: 93
-965
-rotation: L43 dial: 50
-965
-rotation: L429 dial: 21
-969
-rotation: R921 dial: 42
-978
-rotation: L23 dial: 19
-978
-rotation: L19 dial: 0
-979
-rotation: L59 dial: 41
-979
-rotation: R57 dial: 98
-979
-rotation: L3 dial: 95
-979
-rotation: L595 dial: 0
-985
-rotation: R111 dial: 11
-986
-rotation: R68 dial: 79
-986
-rotation: L79 dial: 0
-987
-rotation: R1 dial: 1
-987
-rotation: L703 dial: 98
-994
-rotation: R2 dial: 0
-994
-rotation: L5 dial: 95
-994
-rotation: L40 dial: 55
-994
-rotation: L10 dial: 45
-994
-rotation: L79 dial: 66
-994
-rotation: L66 dial: 0
-995
-rotation: L310 dial: 90
-998
-rotation: L90 dial: 0
-999
-rotation: L66 dial: 34
-999
-rotation: L8 dial: 26
-999
-rotation: L44 dial: 82
-999
-rotation: R6 dial: 88
-999
-rotation: L31 dial: 57
-999
-rotation: R43 dial: 0
-999
-rotation: R14 dial: 14
-999
-rotation: R86 dial: 0
-999
-rotation: R79 dial: 79
-999
-rotation: L438 dial: 41
-1003
-rotation: R59 dial: 0
-1003
-rotation: R81 dial: 81
-1003
-rotation: R83 dial: 64
-1003
-rotation: L894 dial: 70
-1011
-rotation: L3 dial: 67
-1011
-rotation: L99 dial: 68
-1011
-rotation: L841 dial: 27
-1019
-rotation: R92 dial: 19
-1019
-rotation: R623 dial: 42
-1025
-rotation: L151 dial: 91
-1026
-rotation: R77 dial: 68
-1026
-rotation: R32 dial: 0
-1026
-rotation: L64 dial: 36
-1026
-rotation: L99 dial: 37
-1026
-rotation: L8 dial: 29
-1026
-rotation: L29 dial: 0
-1027
-rotation: L85 dial: 15
-1027
-rotation: R97 dial: 12
-1027
-rotation: R49 dial: 61
-1027
-rotation: L61 dial: 0
-1028
-rotation: L56 dial: 44
-1028
-rotation: R32 dial: 76
-1028
-rotation: L76 dial: 0
-1029
-rotation: L36 dial: 64
-1029
-rotation: R36 dial: 0
-1029
-rotation: R474 dial: 74
-1033
-rotation: R26 dial: 0
-1033
-rotation: L825 dial: 75
-1041
-rotation: R67 dial: 42
-1041
-rotation: L49 dial: 93
-1041
-rotation: R7 dial: 0
-1041
-rotation: R51 dial: 51
-1041
-rotation: L12 dial: 39
-1041
-rotation: L83 dial: 56
-1041
-rotation: L9 dial: 47
-1041
-rotation: L77 dial: 70
-1041
-rotation: L62 dial: 8
-1041
-rotation: R92 dial: 0
-1041
-rotation: L73 dial: 27
-1041
-rotation: L706 dial: 21
-1048
-rotation: R19 dial: 40
-1048
-rotation: L55 dial: 85
-1048
-rotation: R70 dial: 55
-1048
-rotation: L72 dial: 83
-1048
-rotation: L83 dial: 0
-1049
-rotation: L38 dial: 62
-1049
-rotation: L58 dial: 4
-1049
-rotation: L804 dial: 0
-1058
-rotation: L692 dial: 8
-1064
-rotation: R92 dial: 0
-1064
-rotation: R54 dial: 54
-1064
-rotation: R27 dial: 81
-1064
-rotation: L876 dial: 5
-1072
-rotation: R607 dial: 12
-1078
-rotation: R49 dial: 61
-1078
-rotation: L9 dial: 52
-1078
-rotation: R38 dial: 90
-1078
-rotation: R819 dial: 9
-1086
-rotation: R48 dial: 57
-1086
-rotation: L57 dial: 0
-1087
-rotation: L188 dial: 12
-1088
-rotation: R88 dial: 0
-1088
-rotation: R26 dial: 26
-1088
-rotation: L26 dial: 0
-1089
-rotation: L76 dial: 24
-1089
-rotation: R72 dial: 96
-1089
-rotation: R22 dial: 18
-1089
-rotation: R97 dial: 15
-1089
-rotation: L22 dial: 93
-1089
-rotation: R596 dial: 89
-1094
-rotation: L70 dial: 19
-1094
-rotation: R81 dial: 0
-1094
-rotation: L37 dial: 63
-1094
-rotation: L33 dial: 30
-1094
-rotation: R26 dial: 56
-1094
-rotation: L43 dial: 13
-1094
-rotation: R87 dial: 0
-1094
-rotation: R67 dial: 67
-1094
-rotation: L55 dial: 12
-1094
-rotation: R107 dial: 19
-1095
-rotation: L73 dial: 46
-1095
-rotation: R54 dial: 0
-1095
-rotation: R17 dial: 17
-1095
-rotation: R81 dial: 98
-1095
-rotation: L41 dial: 57
-1095
-rotation: L57 dial: 0
-1096
-rotation: R49 dial: 49
-1096
-rotation: L42 dial: 7
-1096
-rotation: R293 dial: 0
-1098
-rotation: R85 dial: 85
-1098
-rotation: L85 dial: 0
-1099
-rotation: R25 dial: 25
-1099
-rotation: R832 dial: 57
-1107
-rotation: R65 dial: 22
-1107
-rotation: L48 dial: 74
-1107
-rotation: L99 dial: 75
-1107
-rotation: L96 dial: 79
-1107
-rotation: L79 dial: 0
-1108
-rotation: R93 dial: 93
-1108
-rotation: R79 dial: 72
-1108
-rotation: R30 dial: 2
-1108
-rotation: L183 dial: 19
-1109
-rotation: L36 dial: 83
-1109
-rotation: L22 dial: 61
-1109
-rotation: L29 dial: 32
-1109
-rotation: R845 dial: 77
-1117
-rotation: L25 dial: 52
-1117
-rotation: R637 dial: 89
-1123
-rotation: R11 dial: 0
-1123
-rotation: R15 dial: 15
-1123
-rotation: L43 dial: 72
-1123
-rotation: R28 dial: 0
-1123
-rotation: R99 dial: 99
-1123
-rotation: R28 dial: 27
-1123
-rotation: R19 dial: 46
-1123
-rotation: R28 dial: 74
-1123
-rotation: R326 dial: 0
-1126
-rotation: L76 dial: 24
-1126
-rotation: L924 dial: 0
-1136
-rotation: R61 dial: 61
-1136
-rotation: R50 dial: 11
-1136
-rotation: L27 dial: 84
-1136
-rotation: R16 dial: 0
-1136
-rotation: R757 dial: 57
-1143
-rotation: R373 dial: 30
-1146
-rotation: L30 dial: 0
-1147
-rotation: R57 dial: 57
-1147
-rotation: R68 dial: 25
-1147
-rotation: R72 dial: 97
-1147
-rotation: L811 dial: 86
-1155
-rotation: R47 dial: 33
-1155
-rotation: L12 dial: 21
-1155
-rotation: L21 dial: 0
-1156
-rotation: L56 dial: 44
-1156
-rotation: L541 dial: 3
-1161
-rotation: R7 dial: 10
-1161
-rotation: L10 dial: 0
-1162
-rotation: L211 dial: 89
-1164
-rotation: L89 dial: 0
-1165
-rotation: R67 dial: 67
-1165
-rotation: R25 dial: 92
-1165
-rotation: R80 dial: 72
-1165
-rotation: R38 dial: 10
-1165
-rotation: L17 dial: 93
-1165
-rotation: R85 dial: 78
-1165
-rotation: R61 dial: 39
-1165
-rotation: R95 dial: 34
-1165
-rotation: R66 dial: 0
-1165
-rotation: L319 dial: 81
-1168
-rotation: R61 dial: 42
-1168
-rotation: L2 dial: 40
-1168
-rotation: R960 dial: 0
-1177
-rotation: L89 dial: 11
-1177
-rotation: R71 dial: 82
-1177
-rotation: R19 dial: 1
-1177
-rotation: R20 dial: 21
-1177
-rotation: L21 dial: 0
-1178
-rotation: L186 dial: 14
-1179
-rotation: R47 dial: 61
-1179
-rotation: R39 dial: 0
-1179
-rotation: R71 dial: 71
-1179
-rotation: R14 dial: 85
-1179
-rotation: R15 dial: 0
-1179
-rotation: L26 dial: 74
-1179
-rotation: R84 dial: 58
-1179
-rotation: L58 dial: 0
-1180
-rotation: L51 dial: 49
-1180
-rotation: L49 dial: 0
-1181
-rotation: L99 dial: 1
-1181
-rotation: L1 dial: 0
-1182
-rotation: L65 dial: 35
-1182
-rotation: L135 dial: 0
-1184
-rotation: R27 dial: 27
-1184
-rotation: L827 dial: 0
-1193
-rotation: L47 dial: 53
-1193
-rotation: L321 dial: 32
-1196
-rotation: L32 dial: 0
-1197
-rotation: L79 dial: 21
-1197
-rotation: L29 dial: 92
-1197
-rotation: L34 dial: 58
-1197
-rotation: R96 dial: 54
-1197
-rotation: L54 dial: 0
-1198
-rotation: R63 dial: 63
-1198
-rotation: R2 dial: 65
-1198
-rotation: L44 dial: 21
-1198
-rotation: R181 dial: 2
-1199
-rotation: R982 dial: 84
-1208
-rotation: L78 dial: 6
-1208
-rotation: L6 dial: 0
-1209
-rotation: L72 dial: 28
-1209
-rotation: R69 dial: 97
-1209
-rotation: R603 dial: 0
-1215
-rotation: L19 dial: 81
-1215
-rotation: R19 dial: 0
-1215
-rotation: R41 dial: 41
-1215
-rotation: L73 dial: 68
-1215
-rotation: R465 dial: 33
-1219
-rotation: R20 dial: 53
-1219
-rotation: L69 dial: 84
-1219
-rotation: R590 dial: 74
-1224
-rotation: R93 dial: 67
-1224
-rotation: R6 dial: 73
-1224
-rotation: R12 dial: 85
-1224
-rotation: L9 dial: 76
-1224
-rotation: L84 dial: 92
-1224
-rotation: L389 dial: 3
-1227
-rotation: R97 dial: 0
-1227
-rotation: R494 dial: 94
-1231
-rotation: L88 dial: 6
-1231
-rotation: L106 dial: 0
-1233
-rotation: L21 dial: 79
-1233
-rotation: L79 dial: 0
-1234
-rotation: R11 dial: 11
-1234
-rotation: R33 dial: 44
-1234
-rotation: L439 dial: 5
-1238
-rotation: R612 dial: 17
-1244
-rotation: L90 dial: 27
-1244
-rotation: R73 dial: 0
-1244
-rotation: L675 dial: 25
-1250
-rotation: L87 dial: 38
-1250
-rotation: R65 dial: 3
-1250
-rotation: L36 dial: 67
-1250
-rotation: L67 dial: 0
-1251
-rotation: R66 dial: 66
-1251
-rotation: L96 dial: 70
-1251
-rotation: L388 dial: 82
-1254
-rotation: L89 dial: 93
-1254
-rotation: R6 dial: 99
-1254
-rotation: L99 dial: 0
-1255
-rotation: R71 dial: 71
-1255
-rotation: R982 dial: 53
-1264
-rotation: L9 dial: 44
-1264
-rotation: L533 dial: 11
-1269
-rotation: L111 dial: 0
-1271
-rotation: L37 dial: 63
-1271
-rotation: R923 dial: 86
-1280
-rotation: L72 dial: 14
-1280
-rotation: R86 dial: 0
-1280
-rotation: R16 dial: 16
-1280
-rotation: R33 dial: 49
-1280
-rotation: L72 dial: 77
-1280
-rotation: L67 dial: 10
-1280
-rotation: R90 dial: 0
-1280
-rotation: L42 dial: 58
-1280
-rotation: R4 dial: 62
-1280
-rotation: R735 dial: 97
-1287
-rotation: R9 dial: 6
-1287
-rotation: R94 dial: 0
-1287
-rotation: L4 dial: 96
-1287
-rotation: L96 dial: 0
-1288
-rotation: L36 dial: 64
-1288
-rotation: R31 dial: 95
-1288
-rotation: R20 dial: 15
-1288
-rotation: R37 dial: 52
-1288
-rotation: L452 dial: 0
-1293
-rotation: L63 dial: 37
-1293
-rotation: L40 dial: 97
-1293
-rotation: L88 dial: 9
-1293
-rotation: R88 dial: 97
-1293
-rotation: L82 dial: 15
-1293
-rotation: R92 dial: 7
-1293
-rotation: L7 dial: 0
-1294
-rotation: R35 dial: 35
-1294
-rotation: R27 dial: 62
-1294
-rotation: R51 dial: 13
-1294
-rotation: R87 dial: 0
-1294
-rotation: R45 dial: 45
-1294
-rotation: R29 dial: 74
-1294
-rotation: L74 dial: 0
-1295
-rotation: R311 dial: 11
-1298
-rotation: R89 dial: 0
-1298
-rotation: L62 dial: 38
-1298
-rotation: R94 dial: 32
-1298
-rotation: L37 dial: 95
-1298
-rotation: L95 dial: 0
-1299
-rotation: R545 dial: 45
-1304
-rotation: R14 dial: 59
-1304
-rotation: R41 dial: 0
-1304
-rotation: R82 dial: 82
-1304
-rotation: L82 dial: 0
-1305
-rotation: L55 dial: 45
-1305
-rotation: L345 dial: 0
-1309
-rotation: R1 dial: 1
-1309
-rotation: L59 dial: 42
-1309
-rotation: R238 dial: 80
-1311
-rotation: L30 dial: 50
-1311
-rotation: R50 dial: 0
-1311
-rotation: R275 dial: 75
-1313
-rotation: L66 dial: 9
-1313
-rotation: R90 dial: 99
-1313
-rotation: L56 dial: 43
-1313
-rotation: R99 dial: 42
-1313
-rotation: L188 dial: 54
-1314
-rotation: R829 dial: 83
-1322
-rotation: R17 dial: 0
-1322
-rotation: L421 dial: 79
-1326
-rotation: R21 dial: 0
-1326
-rotation: R46 dial: 46
-1326
-rotation: R68 dial: 14
-1326
-rotation: R13 dial: 27
-1326
-rotation: R49 dial: 76
-1326
-rotation: R424 dial: 0
-1330
-rotation: R93 dial: 93
-1330
-rotation: R7 dial: 0
-1330
-rotation: R74 dial: 74
-1330
-rotation: L974 dial: 0
-1340
-rotation: L93 dial: 7
-1340
-rotation: R81 dial: 88
-1340
-rotation: L94 dial: 94
-1340
-rotation: L66 dial: 28
-1340
-rotation: L26 dial: 2
-1340
-rotation: R40 dial: 42
-1340
-rotation: R58 dial: 0
-1340
-rotation: R23 dial: 23
-1340
-rotation: R18 dial: 41
-1340
-rotation: R59 dial: 0
-1340
-rotation: R43 dial: 43
-1340
-rotation: L46 dial: 97
-1340
-rotation: R63 dial: 60
-1340
-rotation: L81 dial: 79
-1340
-rotation: R21 dial: 0
-1340
-rotation: L62 dial: 38
-1340
-rotation: R62 dial: 0
-1340
-rotation: R697 dial: 97
-1346
-rotation: L97 dial: 0
-1347
-rotation: R80 dial: 80
-1347
-rotation: L766 dial: 14
-1354
-rotation: R45 dial: 59
-1354
-rotation: L59 dial: 0
-1355
-rotation: R291 dial: 91
-1357
-rotation: R9 dial: 0
-1357
-rotation: L68 dial: 32
-1357
-rotation: R58 dial: 90
-1357
-rotation: L94 dial: 96
-1357
-rotation: R50 dial: 46
-1357
-rotation: R718 dial: 64
-1364
-rotation: L35 dial: 29
-1364
-rotation: L29 dial: 0
-1365
-rotation: L73 dial: 27
-1365
-rotation: R581 dial: 8
-1370
-rotation: L708 dial: 0
-1378
-rotation: R88 dial: 88
-1378
-rotation: R12 dial: 0
-1378
-rotation: R73 dial: 73
-1378
-rotation: L77 dial: 96
-1378
-rotation: R81 dial: 77
-1378
-rotation: R97 dial: 74
-1378
-rotation: L542 dial: 32
-1383
-rotation: R17 dial: 49
-1383
-rotation: R1 dial: 50
-1383
-rotation: L94 dial: 56
-1383
-rotation: L56 dial: 0
-1384
-rotation: L48 dial: 52
-1384
-rotation: L57 dial: 95
-1384
-rotation: R5 dial: 0
-1384
-rotation: L9 dial: 91
-1384
-rotation: R20 dial: 11
-1384
-rotation: L763 dial: 48
-1391
-rotation: L56 dial: 92
-1391
-rotation: L24 dial: 68
-1391
-rotation: L368 dial: 0
-1395
-rotation: L22 dial: 78
-1395
-rotation: L40 dial: 38
-1395
-rotation: R62 dial: 0
-1395
-rotation: R30 dial: 30
-1395
-rotation: R70 dial: 0
-1395
-rotation: L51 dial: 49
-1395
-rotation: R33 dial: 82
-1395
-rotation: L82 dial: 0
-1396
-rotation: R75 dial: 75
-1396
-rotation: L60 dial: 15
-1396
-rotation: L70 dial: 45
-1396
-rotation: R3 dial: 48
-1396
-rotation: L61 dial: 87
-1396
-rotation: R613 dial: 0
-1402
-rotation: R792 dial: 92
-1409
-rotation: R108 dial: 0
-1410
-rotation: L37 dial: 63
-1410
-rotation: R37 dial: 0
-1410
-rotation: L69 dial: 31
-1410
-rotation: R34 dial: 65
-1410
-rotation: R835 dial: 0
-1418
-rotation: R67 dial: 67
-1418
-rotation: R33 dial: 0
-1418
-rotation: L157 dial: 43
-1419
-rotation: L43 dial: 0
-1420
-rotation: R816 dial: 16
-1428
-rotation: L44 dial: 72
-1428
-rotation: L72 dial: 0
-1429
-rotation: R58 dial: 58
-1429
-rotation: L58 dial: 0
-1430
-rotation: R28 dial: 28
-1430
-rotation: L3 dial: 25
-1430
-rotation: L72 dial: 53
-1430
-rotation: L73 dial: 80
-1430
-rotation: L80 dial: 0
-1431
-rotation: L26 dial: 74
-1431
-rotation: L39 dial: 35
-1431
-rotation: L81 dial: 54
-1431
-rotation: L754 dial: 0
-1439
-rotation: L96 dial: 4
-1439
-rotation: L85 dial: 19
-1439
-rotation: R50 dial: 69
-1439
-rotation: L258 dial: 11
-1441
-rotation: L27 dial: 84
-1441
-rotation: R16 dial: 0
-1441
-rotation: L84 dial: 16
-1441
-rotation: R12 dial: 28
-1441
-rotation: R672 dial: 0
-1447
-rotation: L99 dial: 1
-1447
-rotation: R230 dial: 31
-1449
-rotation: R70 dial: 1
-1449
-rotation: R99 dial: 0
-1449
-rotation: L83 dial: 17
-1449
-rotation: R583 dial: 0
-1454
-rotation: L82 dial: 18
-1454
-rotation: L14 dial: 4
-1454
-rotation: R96 dial: 0
-1454
-rotation: R343 dial: 43
-1457
-rotation: L577 dial: 66
-1462
-rotation: R93 dial: 59
-1462
-rotation: R41 dial: 0
-1462
-rotation: L894 dial: 6
-1470
-rotation: R28 dial: 34
-1470
-rotation: R66 dial: 0
-1470
-rotation: R76 dial: 76
-1470
-rotation: L76 dial: 0
-1471
-rotation: L677 dial: 23
-1477
-rotation: L23 dial: 0
-1478
-rotation: L35 dial: 65
-1478
-rotation: L41 dial: 24
-1478
-rotation: R98 dial: 22
-1478
-rotation: L103 dial: 19
-1479
-rotation: L688 dial: 31
-1485
-rotation: R18 dial: 49
-1485
-rotation: R34 dial: 83
-1485
-rotation: R82 dial: 65
-1485
-rotation: R46 dial: 11
-1485
-rotation: L11 dial: 0
-1486
-rotation: L14 dial: 86
-1486
-rotation: L5 dial: 81
-1486
-rotation: L81 dial: 0
-1487
-rotation: R35 dial: 35
-1487
-rotation: L53 dial: 82
-1487
-rotation: L82 dial: 0
-1488
-rotation: L5 dial: 95
-1488
-rotation: L44 dial: 51
-1488
-rotation: L37 dial: 14
-1488
-rotation: L64 dial: 50
-1488
-rotation: L17 dial: 33
-1488
-rotation: L87 dial: 46
-1488
-rotation: L46 dial: 0
-1489
-rotation: R876 dial: 76
-1497
-rotation: R224 dial: 0
-1499
-rotation: L799 dial: 1
-1506
-rotation: L63 dial: 38
-1506
-rotation: R62 dial: 0
-1506
-rotation: L65 dial: 35
-1506
-rotation: L65 dial: 70
-1506
-rotation: L70 dial: 0
-1507
-rotation: R46 dial: 46
-1507
-rotation: R24 dial: 70
-1507
-rotation: R30 dial: 0
-1507
-rotation: L63 dial: 37
-1507
-rotation: L24 dial: 13
-1507
-rotation: R387 dial: 0
-1510
-rotation: L71 dial: 29
-1510
-rotation: R71 dial: 0
-1510
-rotation: L94 dial: 6
-1510
-rotation: L36 dial: 70
-1510
-rotation: L70 dial: 0
-1511
-rotation: L32 dial: 68
-1511
-rotation: L77 dial: 91
-1511
-rotation: L762 dial: 29
-1518
-rotation: L29 dial: 0
-1519
-rotation: L17 dial: 83
-1519
-rotation: R225 dial: 8
-1521
-rotation: L32 dial: 76
-1521
-rotation: R96 dial: 72
-1521
-rotation: L72 dial: 0
-1522
-rotation: R77 dial: 77
-1522
-rotation: R16 dial: 93
-1522
-rotation: R7 dial: 0
-1522
-rotation: L51 dial: 49
-1522
-rotation: R445 dial: 94
-1526
-rotation: R6 dial: 0
-1526
-rotation: L32 dial: 68
-1526
-rotation: L77 dial: 91
-1526
-rotation: R9 dial: 0
-1526
-rotation: L5 dial: 95
-1526
-rotation: L95 dial: 0
-1527
-rotation: R20 dial: 20
-1527
-rotation: L59 dial: 61
-1527
-rotation: L18 dial: 43
-1527
-rotation: L32 dial: 11
-1527
-rotation: L329 dial: 82
-1530
-rotation: L723 dial: 59
-1537
-rotation: R41 dial: 0
-1537
-rotation: L69 dial: 31
-1537
-rotation: L12 dial: 19
-1537
-rotation: R922 dial: 41
-1546
-rotation: L67 dial: 74
-1546
-rotation: L950 dial: 24
-1555
-rotation: R476 dial: 0
-1559
-rotation: R27 dial: 27
-1559
-rotation: R173 dial: 0
-1560
-rotation: R83 dial: 83
-1560
-rotation: L962 dial: 21
-1569
-rotation: L56 dial: 65
-1569
-rotation: R59 dial: 24
-1569
-rotation: R60 dial: 84
-1569
-rotation: R513 dial: 97
-1574
-rotation: L97 dial: 0
-1575
-rotation: R70 dial: 70
-1575
-rotation: R54 dial: 24
-1575
-rotation: L24 dial: 0
-1576
-rotation: R416 dial: 16
-1580
-rotation: R484 dial: 0
-1584
-rotation: R57 dial: 57
-1584
-rotation: R21 dial: 78
-1584
-rotation: R22 dial: 0
-1584
-rotation: L57 dial: 43
-1584
-rotation: R71 dial: 14
-1584
-rotation: R686 dial: 0
-1590
-rotation: R93 dial: 93
-1590
-rotation: L616 dial: 77
-1596
-rotation: R747 dial: 24
-1603
-rotation: R81 dial: 5
-1603
-rotation: L323 dial: 82
-1606
-rotation: R418 dial: 0
-1610
-rotation: R32 dial: 32
-1610
-rotation: R97 dial: 29
-1610
-rotation: R28 dial: 57
-1610
-rotation: R460 dial: 17
-1614
-rotation: L58 dial: 59
-1614
-rotation: R73 dial: 32
-1614
-rotation: L26 dial: 6
-1614
-rotation: L6 dial: 0
-1615
-rotation: R6 dial: 6
-1615
-rotation: L21 dial: 85
-1615
-rotation: R76 dial: 61
-1615
-rotation: L286 dial: 75
-1617
-rotation: R629 dial: 4
-1623
-rotation: L4 dial: 0
-1624
-rotation: L52 dial: 48
-1624
-rotation: R10 dial: 58
-1624
-rotation: R87 dial: 45
-1624
-rotation: R55 dial: 0
-1624
-rotation: R55 dial: 55
-1624
-rotation: L76 dial: 79
-1624
-rotation: L26 dial: 53
-1624
-rotation: L35 dial: 18
-1624
-rotation: R82 dial: 0
-1624
-rotation: R715 dial: 15
-1631
-rotation: R85 dial: 0
-1631
-rotation: R78 dial: 78
-1631
-rotation: L34 dial: 44
-1631
-rotation: L27 dial: 17
-1631
-rotation: L8 dial: 9
-1631
-rotation: R26 dial: 35
-1631
-rotation: L35 dial: 0
-1632
-rotation: R93 dial: 93
-1632
-rotation: R7 dial: 0
-1632
-rotation: R48 dial: 48
-1632
-rotation: R62 dial: 10
-1632
-rotation: R84 dial: 94
-1632
-rotation: L94 dial: 0
-1633
-rotation: R96 dial: 96
-1633
-rotation: L89 dial: 7
-1633
-rotation: L29 dial: 78
-1633
-rotation: R2 dial: 80
-1633
-rotation: L80 dial: 0
-1634
-rotation: R933 dial: 33
-1643
-rotation: L33 dial: 0
-1644
-rotation: L59 dial: 41
-1644
-rotation: L77 dial: 64
-1644
-rotation: R111 dial: 75
-1645
-rotation: R25 dial: 0
-1645
-rotation: R76 dial: 76
-1645
-rotation: L76 dial: 0
-1646
-rotation: R56 dial: 56
-1646
-rotation: L37 dial: 19
-1646
-rotation: R84 dial: 3
-1646
-rotation: R97 dial: 0
-1646
-rotation: L25 dial: 75
-1646
-rotation: L79 dial: 96
-1646
-rotation: R4 dial: 0
-1646
-rotation: R92 dial: 92
-1646
-rotation: R96 dial: 88
-1646
-rotation: L67 dial: 21
-1646
-rotation: R42 dial: 63
-1646
-rotation: R46 dial: 9
-1646
-rotation: R28 dial: 37
-1646
-rotation: L37 dial: 0
-1647
-rotation: R29 dial: 29
-1647
-rotation: L29 dial: 0
-1648
-rotation: R34 dial: 34
-1648
-rotation: R93 dial: 27
-1648
-rotation: R19 dial: 46
-1648
-rotation: R84 dial: 30
-1648
-rotation: R770 dial: 0
-1655
-rotation: L56 dial: 44
-1655
-rotation: R689 dial: 33
-1661
-rotation: L74 dial: 59
-1661
-rotation: L1 dial: 58
-1661
-rotation: R42 dial: 0
-1661
-rotation: L72 dial: 28
-1661
-rotation: R72 dial: 0
-1661
-rotation: L609 dial: 91
-1667
-rotation: R945 dial: 36
-1676
-rotation: R15 dial: 51
-1676
-rotation: R49 dial: 0
-1676
-rotation: R8 dial: 8
-1676
-rotation: R492 dial: 0
-1680
-rotation: R58 dial: 58
-1680
-rotation: R42 dial: 0
-1680
-rotation: R470 dial: 70
-1684
-rotation: R34 dial: 4
-1684
-rotation: R17 dial: 21
-1684
-rotation: R94 dial: 15
-1684
-rotation: R5 dial: 20
-1684
-rotation: R4 dial: 24
-1684
-rotation: R82 dial: 6
-1684
-rotation: L85 dial: 21
-1684
-rotation: L62 dial: 59
-1684
-rotation: R41 dial: 0
-1684
-rotation: R37 dial: 37
-1684
-rotation: R63 dial: 0
-1684
-rotation: L50 dial: 50
-1684
-rotation: R17 dial: 67
-1684
-rotation: R41 dial: 8
-1684
-rotation: R92 dial: 0
-1684
-rotation: R995 dial: 95
-1693
-rotation: R5 dial: 0
-1693
-rotation: L63 dial: 37
-1693
-rotation: R63 dial: 0
-1693
-rotation: R23 dial: 23
-1693
-rotation: L41 dial: 82
-1693
-rotation: R55 dial: 37
-1693
-rotation: L601 dial: 36
-1699
-rotation: L40 dial: 96
-1699
-rotation: L14 dial: 82
-1699
-rotation: L87 dial: 95
-1699
-rotation: L221 dial: 74
-1701
-rotation: R24 dial: 98
-1701
-rotation: R49 dial: 47
-1701
-rotation: R712 dial: 59
-1708
-rotation: L359 dial: 0
-1712
-rotation: L28 dial: 72
-1712
-rotation: R28 dial: 0
-1712
-rotation: L844 dial: 56
-1720
-rotation: R79 dial: 35
-1720
-rotation: R90 dial: 25
-1720
-rotation: R75 dial: 0
-1720
-rotation: L46 dial: 54
-1720
-rotation: L64 dial: 90
-1720
-rotation: L14 dial: 76
-1720
-rotation: R97 dial: 73
-1720
-rotation: L655 dial: 18
-1726
-rotation: R90 dial: 8
-1726
-rotation: L20 dial: 88
-1726
-rotation: R12 dial: 0
-1726
-rotation: R79 dial: 79
-1726
-rotation: L1 dial: 78
-1726
-rotation: L78 dial: 0
-1727
-rotation: R72 dial: 72
-1727
-rotation: L99 dial: 73
-1727
-rotation: L1 dial: 72
-1727
-rotation: R602 dial: 74
-1733
-rotation: L19 dial: 55
-1733
-rotation: R72 dial: 27
-1733
-rotation: R8 dial: 35
-1733
-rotation: L78 dial: 57
-1733
-rotation: L36 dial: 21
-1733
-rotation: R87 dial: 8
-1733
-rotation: L23 dial: 85
-1733
-rotation: R23 dial: 8
-1733
-rotation: L408 dial: 0
-1738
-rotation: R57 dial: 57
-1738
-rotation: R590 dial: 47
-1743
-rotation: R66 dial: 13
-1743
-rotation: R339 dial: 52
-1746
-rotation: R53 dial: 5
-1746
-rotation: L5 dial: 0
-1747
-rotation: L90 dial: 10
-1747
-rotation: L6 dial: 4
-1747
-rotation: L76 dial: 28
-1747
-rotation: R31 dial: 59
-1747
-rotation: R854 dial: 13
-1755
-rotation: L13 dial: 0
-1756
-rotation: R43 dial: 43
-1756
-rotation: L65 dial: 78
-1756
-rotation: R122 dial: 0
-1757
-rotation: L592 dial: 8
-1762
-rotation: L75 dial: 33
-1762
-rotation: L61 dial: 72
-1762
-rotation: L82 dial: 90
-1762
-rotation: L90 dial: 0
-1763
-rotation: R86 dial: 86
-1763
-rotation: L86 dial: 0
-1764
-rotation: R64 dial: 64
-1764
-rotation: R97 dial: 61
-1764
-rotation: L57 dial: 4
-1764
-rotation: R44 dial: 48
-1764
-rotation: L88 dial: 60
-1764
-rotation: L94 dial: 66
-1764
-rotation: R279 dial: 45
-1766
-rotation: L10 dial: 35
-1766
-rotation: R13 dial: 48
-1766
-rotation: R56 dial: 4
-1766
-rotation: R12 dial: 16
-1766
-rotation: R84 dial: 0
-1766
-rotation: R59 dial: 59
-1766
-rotation: L75 dial: 84
-1766
-rotation: L84 dial: 0
-1767
-rotation: R80 dial: 80
-1767
-rotation: R20 dial: 0
-1767
-rotation: L18 dial: 82
-1767
-rotation: L1 dial: 81
-1767
-rotation: L267 dial: 14
-1769
-rotation: R786 dial: 0
-1776
-rotation: L197 dial: 3
-1777
-rotation: R597 dial: 0
-1782
-rotation: R10 dial: 10
-1782
-rotation: L99 dial: 11
-1782
-rotation: R89 dial: 0
-1782
-rotation: L19 dial: 81
-1782
-rotation: L81 dial: 0
-1783
-rotation: L877 dial: 23
-1791
-rotation: L23 dial: 0
-1792
-rotation: L35 dial: 65
-1792
-rotation: R82 dial: 47
-1792
-rotation: L47 dial: 0
-1793
-rotation: R37 dial: 37
-1793
-rotation: R63 dial: 0
-1793
-rotation: R43 dial: 43
-1793
-rotation: R57 dial: 0
-1793
-rotation: R38 dial: 38
-1793
-rotation: R62 dial: 0
-1793
-rotation: R36 dial: 36
-1793
-rotation: R52 dial: 88
-1793
-rotation: L9 dial: 79
-1793
-rotation: R321 dial: 0
-1796
-rotation: R92 dial: 92
-1796
-rotation: R73 dial: 65
-1796
-rotation: R53 dial: 18
-1796
-rotation: L37 dial: 81
-1796
-rotation: R19 dial: 0
-1796
-rotation: R36 dial: 36
-1796
-rotation: L36 dial: 0
-1797
-rotation: R121 dial: 21
-1798
-rotation: R665 dial: 86
-1804
-rotation: L621 dial: 65
-1810
-rotation: R92 dial: 57
-1810
-rotation: L57 dial: 0
-1811
-rotation: L52 dial: 48
-1811
-rotation: R86 dial: 34
-1811
-rotation: R72 dial: 6
-1811
-rotation: R12 dial: 18
-1811
-rotation: R358 dial: 76
-1814
-rotation: L809 dial: 67
-1822
-rotation: L6 dial: 61
-1822
-rotation: R39 dial: 0
-1822
-rotation: R11 dial: 11
-1822
-rotation: L52 dial: 59
-1822
-rotation: R95 dial: 54
-1822
-rotation: R95 dial: 49
-1822
-rotation: L12 dial: 37
-1822
-rotation: R33 dial: 70
-1822
-rotation: R30 dial: 0
-1822
-rotation: R53 dial: 53
-1822
-rotation: R41 dial: 94
-1822
-rotation: R10 dial: 4
-1822
-rotation: R96 dial: 0
-1822
-rotation: L87 dial: 13
-1822
-rotation: L13 dial: 0
-1823
-rotation: L33 dial: 67
-1823
-rotation: L90 dial: 77
-1823
-rotation: L77 dial: 0
-1824
-rotation: L89 dial: 11
-1824
-rotation: L11 dial: 0
-1825
-rotation: R51 dial: 51
-1825
-rotation: R43 dial: 94
-1825
-rotation: L45 dial: 49
-1825
-rotation: L92 dial: 57
-1825
-rotation: L857 dial: 0
-1834
-rotation: L86 dial: 14
-1834
-rotation: L82 dial: 32
-1834
-rotation: L29 dial: 3
-1834
-rotation: L26 dial: 77
-1834
-rotation: R1 dial: 78
-1834
-rotation: R507 dial: 85
-1839
-rotation: R94 dial: 79
-1839
-rotation: L90 dial: 89
-1839
-rotation: L89 dial: 0
-1840
-rotation: L55 dial: 45
-1840
-rotation: L3 dial: 42
-1840
-rotation: L62 dial: 80
-1840
-rotation: R20 dial: 0
-1840
-rotation: R36 dial: 36
-1840
-rotation: R164 dial: 0
-1841
-rotation: L14 dial: 86
-1841
-rotation: R62 dial: 48
-1841
-rotation: L42 dial: 6
-1841
-rotation: L27 dial: 79
-1841
-rotation: L56 dial: 23
-1841
-rotation: L50 dial: 73
-1841
-rotation: R27 dial: 0
-1841
-rotation: L47 dial: 53
-1841
-rotation: R32 dial: 85
-1841
-rotation: L11 dial: 74
-1841
-rotation: R64 dial: 38
-1841
-rotation: L738 dial: 0
-1849
-rotation: L41 dial: 59
-1849
-rotation: R518 dial: 77
-1854
-rotation: R67 dial: 44
-1854
-rotation: L16 dial: 28
-1854
-rotation: L28 dial: 0
-1855
-rotation: L451 dial: 49
-1859
-rotation: L264 dial: 85
-1861
-rotation: R15 dial: 0
-1861
-rotation: R57 dial: 57
-1861
-rotation: L398 dial: 59
-1864
-rotation: L705 dial: 54
-1871
-rotation: R481 dial: 35
-1875
-rotation: L35 dial: 0
-1876
-rotation: L23 dial: 77
-1876
-rotation: R58 dial: 35
-1876
-rotation: R6 dial: 41
-1876
-rotation: R88 dial: 29
-1876
-rotation: R79 dial: 8
-1876
-rotation: R92 dial: 0
-1876
-rotation: L99 dial: 1
-1876
-rotation: L94 dial: 7
-1876
-rotation: L24 dial: 83
-1876
-rotation: L58 dial: 25
-1876
-rotation: L20 dial: 5
-1876
-rotation: L63 dial: 42
-1876
-rotation: L42 dial: 0
-1877
-rotation: R95 dial: 95
-1877
-rotation: L42 dial: 53
-1877
-rotation: R92 dial: 45
-1877
-rotation: L999 dial: 46
-1886
-rotation: L85 dial: 61
-1886
-rotation: R362 dial: 23
-1889
-rotation: L23 dial: 0
-1890
-rotation: L23 dial: 77
-1890
-rotation: R82 dial: 59
-1890
-rotation: R41 dial: 0
-1890
-rotation: R79 dial: 79
-1890
-rotation: R21 dial: 0
-1890
-rotation: R720 dial: 20
-1897
-rotation: L43 dial: 77
-1897
-rotation: L530 dial: 47
-1902
-rotation: R8 dial: 55
-1902
-rotation: R45 dial: 0
-1902
-rotation: L3 dial: 97
-1902
-rotation: R3 dial: 0
-1902
-rotation: L66 dial: 34
-1902
-rotation: L34 dial: 0
-1903
-rotation: R727 dial: 27
-1910
-rotation: R509 dial: 36
-1915
-rotation: R93 dial: 29
-1915
-rotation: L29 dial: 0
-1916
-rotation: R97 dial: 97
-1916
-rotation: R61 dial: 58
-1916
-rotation: L58 dial: 0
-1917
-rotation: R82 dial: 82
-1917
-rotation: R32 dial: 14
-1917
-rotation: R29 dial: 43
-1917
-rotation: R57 dial: 0
-1917
-rotation: L13 dial: 87
-1917
-rotation: L87 dial: 0
-1918
-rotation: R385 dial: 85
-1921
-rotation: L23 dial: 62
-1921
-rotation: L408 dial: 54
-1925
-rotation: R46 dial: 0
-1925
-rotation: R59 dial: 59
-1925
-rotation: L59 dial: 0
-1926
-rotation: L23 dial: 77
-1926
-rotation: R521 dial: 98
-1931
-rotation: R46 dial: 44
-1931
-rotation: R54 dial: 98
-1931
-rotation: R902 dial: 0
-1940
-rotation: L634 dial: 66
-1946
-rotation: L75 dial: 91
-1946
-rotation: R9 dial: 0
-1946
-rotation: R655 dial: 55
-1952
-rotation: L29 dial: 26
-1952
-rotation: L30 dial: 96
-1952
-rotation: R93 dial: 89
-1952
-rotation: R84 dial: 73
-1952
-rotation: R66 dial: 39
-1952
-rotation: L540 dial: 99
-1957
-rotation: R10 dial: 9
-1957
-rotation: R91 dial: 0
-1957
-rotation: L910 dial: 90
-1966
-rotation: R97 dial: 87
-1966
-rotation: R46 dial: 33
-1966
-rotation: L33 dial: 0
-1967
-rotation: L2 dial: 98
-1967
-rotation: L60 dial: 38
-1967
-rotation: L93 dial: 45
-1967
-rotation: L45 dial: 0
-1968
-rotation: R73 dial: 73
-1968
-rotation: R27 dial: 0
-1968
-rotation: R20 dial: 20
-1968
-rotation: L720 dial: 0
-1976
-rotation: L90 dial: 10
-1976
-rotation: R90 dial: 0
-1976
-rotation: L76 dial: 24
-1976
-rotation: L655 dial: 69
-1982
-rotation: R31 dial: 0
-1982
-rotation: L2 dial: 98
-1982
-rotation: L498 dial: 0
-1987
-rotation: R41 dial: 41
-1987
-rotation: R71 dial: 12
-1987
-rotation: L12 dial: 0
-1988
-rotation: R378 dial: 78
-1991
-rotation: R222 dial: 0
-1993
-rotation: R37 dial: 37
-1993
-rotation: R98 dial: 35
-1993
-rotation: R26 dial: 61
-1993
-rotation: L61 dial: 0
-1994
-rotation: L490 dial: 10
-1998
-rotation: L10 dial: 0
-1999
-rotation: L66 dial: 34
-1999
-rotation: R66 dial: 0
-1999
-rotation: L48 dial: 52
-1999
-rotation: R82 dial: 34
-1999
-rotation: L41 dial: 93
-1999
-rotation: L393 dial: 0
-2003
-rotation: L52 dial: 48
-2003
-rotation: R652 dial: 0
-2009
-rotation: R483 dial: 83
-2013
-rotation: L83 dial: 0
-2014
-rotation: R75 dial: 75
-2014
-rotation: L788 dial: 87
-2021
-rotation: R38 dial: 25
-2021
-rotation: L62 dial: 63
-2021
-rotation: R37 dial: 0
-2021
-rotation: R56 dial: 56
-2021
-rotation: R71 dial: 27
-2021
-rotation: L21 dial: 6
-2021
-rotation: R19 dial: 25
-2021
-rotation: R75 dial: 0
-2021
-rotation: R92 dial: 92
-2021
-rotation: L17 dial: 75
-2021
-rotation: L75 dial: 0
-2022
-rotation: R44 dial: 44
-2022
-rotation: R356 dial: 0
-2025
-rotation: L95 dial: 5
-2025
-rotation: L5 dial: 0
-2026
-rotation: L140 dial: 60
-2027
-rotation: L52 dial: 8
-2027
-rotation: R41 dial: 49
-2027
-rotation: R43 dial: 92
-2027
-rotation: R78 dial: 70
-2027
-rotation: L13 dial: 57
-2027
-rotation: R64 dial: 21
-2027
-rotation: R73 dial: 94
-2027
-rotation: L994 dial: 0
-2037
-rotation: R861 dial: 61
-2045
-rotation: L7 dial: 54
-2045
-rotation: R46 dial: 0
-2045
-rotation: L842 dial: 58
-2053
-rotation: L406 dial: 52
-2057
-rotation: L15 dial: 37
-2057
-rotation: R863 dial: 0
-2065
-rotation: L812 dial: 88
-2073
-rotation: R3 dial: 91
-2073
-rotation: L26 dial: 65
-2073
-rotation: R35 dial: 0
-2073
-rotation: L15 dial: 85
-2073
-rotation: R15 dial: 0
-2073
-rotation: R87 dial: 87
-2073
-rotation: L29 dial: 58
-2073
-rotation: L54 dial: 4
-2073
-rotation: L95 dial: 9
-2073
-rotation: L9 dial: 0
-2074
-rotation: L5 dial: 95
-2074
-rotation: R423 dial: 18
-2078
-rotation: R38 dial: 56
-2078
-rotation: L18 dial: 38
-2078
-rotation: R701 dial: 39
-2085
-rotation: R61 dial: 0
-2085
-rotation: L20 dial: 80
-2085
-rotation: R20 dial: 0
-2085
-rotation: R11 dial: 11
-2085
-rotation: R61 dial: 72
-2085
-rotation: L225 dial: 47
-2087
-rotation: R78 dial: 25
-2087
-rotation: R17 dial: 42
-2087
-rotation: L43 dial: 99
-2087
-rotation: L32 dial: 67
-2087
-rotation: L64 dial: 3
-2087
-rotation: R372 dial: 75
-2090
-rotation: L75 dial: 0
-2091
-rotation: L41 dial: 59
-2091
-rotation: R94 dial: 53
-2091
-rotation: R47 dial: 0
-2091
-rotation: L11 dial: 89
-2091
-rotation: L89 dial: 0
-2092
-rotation: L87 dial: 13
-2092
-rotation: L59 dial: 54
-2092
-rotation: R46 dial: 0
-2092
-rotation: R127 dial: 27
-2093
-rotation: L676 dial: 51
-2099
-rotation: R48 dial: 99
-2099
-rotation: R1 dial: 0
-2099
-rotation: L268 dial: 32
-2101
-rotation: R68 dial: 0
-2101
-rotation: L54 dial: 46
-2101
-rotation: R76 dial: 22
-2101
-rotation: L22 dial: 0
-2102
-rotation: L52 dial: 48
-2102
-rotation: L53 dial: 95
-2102
-rotation: R906 dial: 1
-2111
-rotation: R99 dial: 0
-2111
-rotation: L82 dial: 18
-2111
-rotation: R382 dial: 0
-2114
-rotation: R87 dial: 87
-2114
-rotation: R13 dial: 0
-2114
-rotation: R806 dial: 6
-2122
-rotation: R36 dial: 42
-2122
-rotation: R78 dial: 20
-2122
-rotation: L20 dial: 0
-2123
-rotation: L762 dial: 38
-2130
-rotation: R62 dial: 0
-2130
-rotation: L66 dial: 34
-2130
-rotation: L34 dial: 0
-2131
-rotation: R49 dial: 49
-2131
-rotation: R51 dial: 0
-2131
-rotation: L65 dial: 35
-2131
-rotation: R65 dial: 0
-2131
-rotation: L21 dial: 79
-2131
-rotation: L62 dial: 17
-2131
-rotation: R32 dial: 49
-2131
-rotation: L770 dial: 79
-2138
-rotation: R98 dial: 77
-2138
-rotation: L723 dial: 54
-2145
-rotation: L543 dial: 11
-2150
-rotation: R89 dial: 0
-2150
-rotation: L47 dial: 53
-2150
-rotation: L53 dial: 0
-2151
-rotation: L59 dial: 41
-2151
-rotation: R12 dial: 53
-2151
-rotation: L53 dial: 0
-2152
-rotation: R85 dial: 85
-2152
-rotation: L945 dial: 40
-2161
-rotation: L82 dial: 58
-2161
-rotation: R27 dial: 85
-2161
-rotation: L58 dial: 27
-2161
-rotation: L97 dial: 30
-2161
-rotation: L883 dial: 47
-2169
-rotation: R53 dial: 0
-2169
-rotation: R21 dial: 21
-2169
-rotation: L62 dial: 59
-2169
-rotation: R526 dial: 85
-2174
-rotation: R15 dial: 0
-2174
-rotation: L89 dial: 11
-2174
-rotation: L30 dial: 81
-2174
-rotation: R365 dial: 46
-2177
-rotation: R70 dial: 16
-2177
-rotation: L16 dial: 0
-2178
-rotation: R142 dial: 42
-2179
-rotation: L89 dial: 53
-2179
-rotation: L88 dial: 65
-2179
-rotation: R35 dial: 0
-2179
-rotation: R24 dial: 24
-2179
-rotation: R776 dial: 0
-2186
-rotation: R21 dial: 21
-2186
-rotation: L38 dial: 83
-2186
-rotation: L83 dial: 0
-2187
-rotation: L21 dial: 79
-2187
-rotation: R22 dial: 1
-2187
-rotation: L60 dial: 41
-2187
-rotation: R53 dial: 94
-2187
-rotation: L613 dial: 81
-2193
-rotation: L81 dial: 0
-2194
-rotation: R569 dial: 69
-2199
-rotation: L33 dial: 36
-2199
-rotation: R64 dial: 0
-2199
-rotation: R89 dial: 89
-2199
-rotation: L64 dial: 25
-2199
-rotation: R64 dial: 89
-2199
-rotation: R11 dial: 0
-2199
-rotation: R64 dial: 64
-2199
-rotation: L64 dial: 0
-2200
-rotation: R15 dial: 15
-2200
-rotation: R96 dial: 11
-2200
-rotation: L35 dial: 76
-2200
-rotation: L85 dial: 91
-2200
-rotation: R9 dial: 0
-2200
-rotation: L29 dial: 71
-2200
-rotation: L61 dial: 10
-2200
-rotation: L83 dial: 27
-2200
-rotation: R36 dial: 63
-2200
-rotation: L14 dial: 49
-2200
-rotation: L64 dial: 85
-2200
-rotation: R15 dial: 0
-2200
-rotation: R16 dial: 16
-2200
-rotation: L204 dial: 12
-2202
-rotation: L408 dial: 4
-2206
-rotation: L4 dial: 0
-2207
-rotation: R21 dial: 21
-2207
-rotation: L11 dial: 10
-2207
-rotation: R690 dial: 0
-2213
-rotation: L23 dial: 77
-2213
-rotation: R423 dial: 0
-2217
-rotation: R376 dial: 76
-2220
-rotation: L446 dial: 30
-2224
-rotation: L45 dial: 85
-2224
-rotation: R15 dial: 0
-2224
-rotation: L65 dial: 35
-2224
-rotation: R7 dial: 42
-2224
-rotation: L2 dial: 40
-2224
-rotation: L48 dial: 92
-2224
-rotation: L92 dial: 0
-2225
-rotation: L54 dial: 46
-2225
-rotation: R33 dial: 79
-2225
-rotation: L53 dial: 26
-2225
-rotation: R41 dial: 67
-2225
-rotation: R33 dial: 0
-2225
-rotation: R2 dial: 2
-2225
-rotation: L69 dial: 33
-2225
-rotation: R933 dial: 66
-2234
-rotation: L66 dial: 0
-2235
-rotation: L20 dial: 80
-2235
-rotation: R90 dial: 70
-2235
-rotation: R20 dial: 90
-2235
-rotation: R310 dial: 0
-2238
-rotation: L893 dial: 7
-2246
-rotation: L56 dial: 51
-2246
-rotation: L63 dial: 88
-2246
-rotation: L57 dial: 31
-2246
-rotation: R57 dial: 88
-2246
-rotation: R41 dial: 29
-2246
-rotation: R10 dial: 39
-2246
-rotation: R61 dial: 0
-2246
-rotation: L65 dial: 35
-2246
-rotation: R98 dial: 33
-2246
-rotation: R25 dial: 58
-2246
-rotation: R41 dial: 99
-2246
-rotation: L57 dial: 42
-2246
-rotation: R82 dial: 24
-2246
-rotation: L124 dial: 0
-2248
-rotation: R57 dial: 57
-2248
-rotation: L5 dial: 52
-2248
-rotation: R24 dial: 76
-2248
-rotation: R85 dial: 61
-2248
-rotation: L24 dial: 37
-2248
-rotation: L80 dial: 57
-2248
-rotation: R212 dial: 69
-2250
-rotation: R28 dial: 97
-2250
-rotation: L97 dial: 0
-2251
-rotation: L4 dial: 96
-2251
-rotation: R12 dial: 8
-2251
-rotation: R41 dial: 49
-2251
-rotation: L49 dial: 0
-2252
-rotation: R795 dial: 95
-2259
-rotation: R5 dial: 0
-2259
-rotation: L31 dial: 69
-2259
-rotation: L8 dial: 61
-2259
-rotation: R88 dial: 49
-2259
-rotation: R92 dial: 41
-2259
-rotation: R16 dial: 57
-2259
-rotation: L157 dial: 0
-2261
-rotation: L92 dial: 8
-2261
-rotation: R71 dial: 79
-2261
-rotation: L79 dial: 0
-2262
-rotation: L352 dial: 48
-2265
-rotation: R45 dial: 93
-2265
-rotation: R45 dial: 38
-2265
-rotation: L38 dial: 0
-2266
-rotation: R83 dial: 83
-2266
-rotation: L61 dial: 22
-2266
-rotation: R78 dial: 0
-2266
-rotation: R64 dial: 64
-2266
-rotation: L64 dial: 0
-2267
-rotation: L41 dial: 59
-2267
-rotation: L59 dial: 0
-2268
-rotation: R247 dial: 47
-2270
-rotation: R53 dial: 0
-2270
-rotation: L80 dial: 20
-2270
-rotation: L20 dial: 0
-2271
-rotation: L23 dial: 77
-2271
-rotation: R89 dial: 66
-2271
-rotation: R34 dial: 0
-2271
-rotation: L323 dial: 77
-2274
-rotation: R723 dial: 0
-2281
-rotation: L799 dial: 1
-2288
-rotation: R75 dial: 76
-2288
-rotation: R50 dial: 26
-2288
-rotation: R40 dial: 66
-2288
-rotation: R9 dial: 75
-2288
-rotation: L807 dial: 68
-2296
-rotation: R36 dial: 4
-2296
-rotation: R56 dial: 60
-2296
-rotation: R40 dial: 0
-2296
-rotation: R590 dial: 90
-2301
-rotation: R88 dial: 78
-2301
-rotation: R9 dial: 87
-2301
-rotation: R13 dial: 0
-2301
-rotation: L38 dial: 62
-2301
-rotation: R38 dial: 0
-2301
-rotation: R20 dial: 20
-2301
-rotation: R76 dial: 96
-2301
-rotation: R2 dial: 98
-2301
-rotation: R2 dial: 0
-2301
-rotation: R32 dial: 32
-2301
-rotation: L38 dial: 94
-2301
-rotation: L194 dial: 0
-2303
-rotation: R77 dial: 77
-2303
-rotation: R14 dial: 91
-2303
-rotation: R94 dial: 85
-2303
-rotation: L85 dial: 0
-2304
-rotation: L8 dial: 92
-2304
-rotation: R58 dial: 50
-2304
-rotation: R2 dial: 52
-2304
-rotation: R25 dial: 77
-2304
-rotation: R23 dial: 0
-2304
-rotation: R86 dial: 86
-2304
-rotation: L32 dial: 54
-2304
-rotation: R85 dial: 39
-2304
-rotation: L3 dial: 36
-2304
-rotation: L91 dial: 45
-2304
-rotation: L45 dial: 0
-2305
-rotation: R75 dial: 75
-2305
-rotation: R27 dial: 2
-2305
-rotation: L50 dial: 52
-2305
-rotation: R9 dial: 61
-2305
-rotation: L61 dial: 0
-2306
-rotation: L32 dial: 68
-2306
-rotation: R94 dial: 62
-2306
-rotation: L762 dial: 0
-2314
-rotation: R42 dial: 42
-2314
-rotation: L33 dial: 9
-2314
-rotation: R47 dial: 56
-2314
-rotation: L56 dial: 0
-2315
-rotation: L91 dial: 9
-2315
-rotation: L9 dial: 0
-2316
-rotation: L13 dial: 87
-2316
-rotation: L87 dial: 0
-2317
-rotation: L88 dial: 12
-2317
-rotation: R688 dial: 0
-2323
-rotation: L94 dial: 6
-2323
-rotation: L36 dial: 70
-2323
-rotation: R71 dial: 41
-2323
-rotation: R82 dial: 23
-2323
-rotation: R77 dial: 0
-2323
-rotation: R24 dial: 24
-2323
-rotation: L205 dial: 19
-2325
-rotation: R15 dial: 34
-2325
-rotation: L34 dial: 0
-2326
-rotation: R69 dial: 69
-2326
-rotation: L90 dial: 79
-2326
-rotation: R18 dial: 97
-2326
-rotation: L14 dial: 83
-2326
-rotation: L92 dial: 91
-2326
-rotation: L43 dial: 48
-2326
-rotation: R52 dial: 0
-2326
-rotation: R66 dial: 66
-2326
-rotation: R175 dial: 41
-2327
-rotation: L26 dial: 15
-2327
-rotation: L15 dial: 0
-2328
-rotation: L18 dial: 82
-2328
-rotation: R46 dial: 28
-2328
-rotation: R66 dial: 94
-2328
-rotation: R24 dial: 18
-2328
-rotation: L18 dial: 0
-2329
-rotation: R91 dial: 91
-2329
-rotation: L54 dial: 37
-2329
-rotation: L84 dial: 53
-2329
-rotation: L2 dial: 51
-2329
-rotation: R534 dial: 85
-2334
-rotation: R82 dial: 67
-2334
-rotation: L185 dial: 82
-2335
-rotation: L6 dial: 76
-2335
-rotation: L48 dial: 28
-2335
-rotation: L28 dial: 0
-2336
-rotation: R8 dial: 8
-2336
-rotation: R292 dial: 0
-2338
-rotation: R88 dial: 88
-2338
-rotation: R516 dial: 4
-2343
-rotation: R76 dial: 80
-2343
-rotation: R132 dial: 12
-2344
-rotation: L87 dial: 25
-2344
-rotation: R75 dial: 0
-2344
-rotation: L22 dial: 78
-2344
-rotation: L66 dial: 12
-2344
-rotation: R55 dial: 67
-2344
-rotation: L67 dial: 0
-2345
-rotation: L36 dial: 64
-2345
-rotation: L56 dial: 8
-2345
-rotation: R92 dial: 0
-2345
-rotation: L83 dial: 17
-2345
-rotation: R98 dial: 15
-2345
-rotation: L24 dial: 91
-2345
-rotation: R62 dial: 53
-2345
-rotation: R71 dial: 24
-2345
-rotation: R44 dial: 68
-2345
-rotation: L68 dial: 0
-2346
-rotation: R52 dial: 52
-2346
-rotation: L48 dial: 4
-2346
-rotation: R3 dial: 7
-2346
-rotation: R93 dial: 0
-2346
-rotation: R68 dial: 68
-2346
-rotation: L68 dial: 0
-2347
-rotation: R95 dial: 95
-2347
-rotation: R69 dial: 64
-2347
-rotation: L951 dial: 13
-2356
-rotation: L69 dial: 44
-2356
-rotation: R56 dial: 0
-2356
-rotation: L482 dial: 18
-2360
-rotation: R82 dial: 0
-2360
-rotation: R34 dial: 34
-2360
-rotation: R59 dial: 93
-2360
-rotation: R507 dial: 0
-2365
-rotation: L47 dial: 53
-2365
-rotation: R94 dial: 47
-2365
-rotation: R63 dial: 10
-2365
-rotation: L49 dial: 61
-2365
-rotation: R39 dial: 0
-2365
-rotation: R55 dial: 55
-2365
-rotation: L444 dial: 11
-2369
-rotation: R89 dial: 0
-2369
-rotation: R5 dial: 5
-2369
-rotation: R95 dial: 0
-2369
-rotation: R44 dial: 44
-2369
-rotation: L33 dial: 11
-2369
-rotation: L11 dial: 0
-2370
-rotation: L311 dial: 89
-2373
-rotation: L89 dial: 0
-2374
-rotation: L63 dial: 37
-2374
-rotation: R75 dial: 12
-2374
-rotation: L49 dial: 63
-2374
-rotation: L88 dial: 75
-2374
-rotation: L98 dial: 77
-2374
-rotation: L549 dial: 28
-2379
-rotation: L533 dial: 95
-2384
-rotation: R5 dial: 0
-2384
-rotation: L54 dial: 46
-2384
-rotation: R94 dial: 40
-2384
-rotation: R60 dial: 0
-2384
-rotation: R63 dial: 63
-2384
-rotation: L563 dial: 0
-2390
-rotation: R77 dial: 77
-2390
-rotation: R23 dial: 0
-2390
-rotation: L44 dial: 56
-2390
-rotation: L42 dial: 14
-2390
-rotation: R886 dial: 0
-2398
-rotation: L51 dial: 49
-2398
-rotation: R51 dial: 0
-2398
-rotation: R967 dial: 67
-2407
-rotation: L67 dial: 0
-2408
-rotation: R71 dial: 71
-2408
-rotation: R73 dial: 44
-2408
-rotation: L548 dial: 96
-2413
-rotation: L23 dial: 73
-2413
-rotation: L19 dial: 54
-2413
-rotation: L61 dial: 93
-2413
-rotation: R7 dial: 0
-2413
-rotation: R52 dial: 52
-2413
-rotation: R31 dial: 83
-2413
-rotation: R18 dial: 1
-2413
-rotation: L39 dial: 62
-2413
-rotation: R77 dial: 39
-2413
-rotation: R4 dial: 43
-2413
-rotation: R6 dial: 49
-2413
-rotation: L81 dial: 68
-2413
-rotation: R29 dial: 97
-2413
-rotation: L476 dial: 21
-2417
-rotation: L979 dial: 42
-2426
-rotation: L42 dial: 0
-2427
-rotation: L90 dial: 10
-2427
-rotation: R90 dial: 0
-2427
-rotation: R843 dial: 43
-2435
-rotation: R74 dial: 17
-2435
-rotation: L83 dial: 34
-2435
-rotation: L34 dial: 0
-2436
-rotation: L668 dial: 32
-2442
-rotation: R50 dial: 82
-2442
-rotation: R462 dial: 44
-2446
-rotation: R53 dial: 97
-2446
-rotation: R3 dial: 0
-2446
-rotation: R679 dial: 79
-2452
-rotation: R821 dial: 0
-2460
-rotation: L238 dial: 62
-2462
-rotation: R67 dial: 29
-2462
-rotation: R11 dial: 40
-2462
-rotation: L30 dial: 10
-2462
-rotation: R56 dial: 66
-2462
-rotation: L73 dial: 93
-2462
-rotation: L410 dial: 83
-2466
-rotation: R91 dial: 74
-2466
-rotation: L95 dial: 79
-2466
-rotation: R21 dial: 0
-2466
-rotation: L87 dial: 13
-2466
-rotation: L35 dial: 78
-2466
-rotation: R90 dial: 68
-2466
-rotation: L52 dial: 16
-2466
-rotation: L17 dial: 99
-2466
-rotation: L27 dial: 72
-2466
-rotation: R28 dial: 0
-2466
-rotation: R53 dial: 53
-2466
-rotation: L33 dial: 20
-2466
-rotation: R702 dial: 22
-2473
-rotation: R78 dial: 0
-2473
-rotation: R614 dial: 14
-2479
-rotation: L52 dial: 62
-2479
-rotation: R59 dial: 21
-2479
-rotation: L6 dial: 15
-2479
-rotation: R85 dial: 0
-2479
-rotation: R56 dial: 56
-2479
-rotation: R58 dial: 14
-2479
-rotation: R32 dial: 46
-2479
-rotation: L94 dial: 52
-2479
-rotation: L82 dial: 70
-2479
-rotation: R629 dial: 99
-2485
-rotation: L603 dial: 96
-2491
-rotation: L96 dial: 0
-2492
-rotation: L54 dial: 46
-2492
-rotation: R43 dial: 89
-2492
-rotation: R11 dial: 0
-2492
-rotation: R15 dial: 15
-2492
-rotation: R85 dial: 0
-2492
-rotation: L35 dial: 65
-2492
-rotation: L65 dial: 0
-2493
-rotation: L13 dial: 87
-2493
-rotation: R74 dial: 61
-2493
-rotation: R88 dial: 49
-2493
-rotation: L349 dial: 0
-2497
-rotation: R83 dial: 83
-2497
-rotation: L74 dial: 9
-2497
-rotation: L83 dial: 26
-2497
-rotation: R74 dial: 0
-2497
-rotation: L93 dial: 7
-2497
-rotation: R61 dial: 68
-2497
-rotation: R83 dial: 51
-2497
-rotation: L52 dial: 99
-2497
-rotation: L99 dial: 0
-2498
-rotation: L83 dial: 17
-2498
-rotation: R15 dial: 32
-2498
-rotation: R38 dial: 70
-2498
-rotation: L759 dial: 11
-2505
-rotation: L711 dial: 0
-2513
-rotation: R54 dial: 54
-2513
-rotation: R46 dial: 0
-2513
-rotation: L301 dial: 99
-2516
-rotation: L99 dial: 0
-2517
-rotation: L32 dial: 68
-2517
-rotation: L548 dial: 20
-2522
-rotation: R22 dial: 42
-2522
-rotation: L39 dial: 3
-2522
-rotation: R24 dial: 27
-2522
-rotation: L7 dial: 20
-2522
-rotation: L58 dial: 62
-2522
-rotation: R32 dial: 94
-2522
-rotation: L94 dial: 0
-2523
-rotation: R309 dial: 9
-2526
-rotation: R80 dial: 89
-2526
-rotation: L89 dial: 0
-2527
-rotation: R47 dial: 47
-2527
-rotation: R53 dial: 0
-2527
-rotation: L49 dial: 51
-2527
-rotation: L51 dial: 0
-2528
-rotation: L91 dial: 9
-2528
-rotation: L429 dial: 80
-2532
-rotation: L80 dial: 0
-2533
-rotation: R72 dial: 72
-2533
-rotation: L45 dial: 27
-2533
-rotation: R935 dial: 62
-2542
-rotation: R30 dial: 92
-2542
-rotation: R638 dial: 30
-2548
-rotation: R372 dial: 2
-2551
-rotation: R98 dial: 0
-2551
-rotation: L94 dial: 6
-2551
-rotation: R74 dial: 80
-2551
-rotation: L93 dial: 87
-2551
-rotation: L663 dial: 24
-2557
-rotation: L73 dial: 51
-2557
-rotation: L51 dial: 0
-2558
-rotation: R444 dial: 44
-2562
-rotation: L799 dial: 45
-2569
-rotation: L61 dial: 84
-2569
-rotation: R43 dial: 27
-2569
-rotation: L35 dial: 92
-2569
-rotation: L18 dial: 74
-2569
-rotation: R68 dial: 42
-2569
-rotation: R25 dial: 67
-2569
-rotation: L524 dial: 43
-2574
-rotation: L41 dial: 2
-2574
-rotation: L2 dial: 0
-2575
-rotation: R61 dial: 61
-2575
-rotation: R51 dial: 12
-2575
-rotation: R55 dial: 67
-2575
-rotation: L67 dial: 0
-2576
-rotation: L755 dial: 45
-2583
-rotation: L945 dial: 0
-2593
-rotation: R52 dial: 52
-2593
-rotation: L60 dial: 92
-2593
-rotation: L42 dial: 50
-2593
-rotation: R80 dial: 30
-2593
-rotation: R167 dial: 97
-2594
-rotation: L119 dial: 78
-2595
-rotation: L278 dial: 0
-2598
-rotation: R94 dial: 94
-2598
-rotation: L92 dial: 2
-2598
-rotation: L77 dial: 25
-2598
-rotation: R51 dial: 76
-2598
-rotation: R84 dial: 60
-2598
-rotation: L19 dial: 41
-2598
-rotation: R10 dial: 51
-2598
-rotation: L51 dial: 0
-2599
-rotation: L95 dial: 5
-2599
-rotation: L59 dial: 46
-2599
-rotation: L46 dial: 0
-2600
-rotation: L79 dial: 21
-2600
-rotation: L54 dial: 67
-2600
-rotation: L34 dial: 33
-2600
-rotation: L33 dial: 0
-2601
-rotation: R69 dial: 69
-2601
-rotation: L175 dial: 94
-2602
-rotation: L410 dial: 84
-2606
-rotation: R61 dial: 45
-2606
-rotation: R11 dial: 56
-2606
-rotation: L56 dial: 0
-2607
-rotation: L34 dial: 66
-2607
-rotation: R878 dial: 44
-2615
-rotation: L56 dial: 88
-2615
-rotation: R65 dial: 53
-2615
-rotation: L43 dial: 10
-2615
-rotation: R90 dial: 0
-2615
-rotation: R89 dial: 89
-2615
-rotation: L89 dial: 0
-2616
-rotation: L5 dial: 95
-2616
-rotation: L56 dial: 39
-2616
-rotation: L7 dial: 32
-2616
-rotation: L756 dial: 76
-2623
-rotation: R71 dial: 47
-2623
-rotation: R53 dial: 0
-2623
-rotation: R441 dial: 41
-2627
-rotation: R59 dial: 0
-2627
-rotation: L114 dial: 86
-2628
-rotation: L47 dial: 39
-2628
-rotation: R33 dial: 72
-2628
-rotation: R72 dial: 44
-2628
-rotation: R856 dial: 0
-2636
-rotation: R6 dial: 6
-2636
-rotation: L320 dial: 86
-2639
-rotation: L86 dial: 0
-2640
-rotation: L202 dial: 98
-2642
-rotation: L62 dial: 36
-2642
-rotation: L36 dial: 0
-2643
-rotation: R78 dial: 78
-2643
-rotation: L78 dial: 0
-2644
-rotation: R23 dial: 23
-2644
-rotation: L915 dial: 8
-2653
-rotation: L91 dial: 17
-2653
-rotation: L17 dial: 0
-2654
-rotation: L70 dial: 30
-2654
-rotation: R11 dial: 41
-2654
-rotation: R59 dial: 0
-2654
-rotation: L42 dial: 58
-2654
-rotation: L51 dial: 7
-2654
-rotation: R17 dial: 24
-2654
-rotation: L26 dial: 98
-2654
-rotation: L798 dial: 0
-2662
-rotation: R49 dial: 49
-2662
-rotation: R997 dial: 46
-2671
-rotation: R87 dial: 33
-2671
-rotation: R28 dial: 61
-2671
-rotation: L84 dial: 77
-2671
-rotation: L10 dial: 67
-2671
-rotation: L12 dial: 55
-2671
-rotation: L55 dial: 0
-2672
-rotation: L753 dial: 47
-2679
-rotation: R553 dial: 0
-2684
-rotation: R75 dial: 75
-2684
-rotation: L69 dial: 6
-2684
-rotation: R649 dial: 55
-2690
-rotation: L55 dial: 0
-2691
-rotation: R79 dial: 79
-2691
-rotation: R21 dial: 0
-2691
-rotation: L57 dial: 43
-2691
-rotation: R41 dial: 84
-2691
-rotation: L84 dial: 0
-2692
-rotation: R38 dial: 38
-2692
-rotation: R18 dial: 56
-2692
-rotation: R434 dial: 90
-2696
-rotation: L190 dial: 0
-2698
-rotation: R41 dial: 41
-2698
-rotation: L41 dial: 0
-2699
-rotation: L140 dial: 60
-2700
-rotation: R75 dial: 35
-2700
-rotation: R65 dial: 0
-2700
-rotation: R50 dial: 50
-2700
-rotation: L50 dial: 0
-2701
-rotation: R71 dial: 71
-2701
-rotation: R59 dial: 30
-2701
-rotation: L619 dial: 11
-2707
-rotation: R43 dial: 54
-2707
-rotation: R94 dial: 48
-2707
-rotation: L43 dial: 5
-2707
-rotation: L95 dial: 10
-2707
-rotation: R3 dial: 13
-2707
-rotation: R248 dial: 61
-2709
-rotation: R39 dial: 0
-2709
-rotation: R38 dial: 38
-2709
-rotation: L33 dial: 5
-2709
-rotation: R95 dial: 0
-2709
-rotation: L90 dial: 10
-2709
-rotation: R20 dial: 30
-2709
-rotation: L30 dial: 0
-2710
-rotation: R404 dial: 4
-2714
-rotation: R96 dial: 0
-2714
-rotation: L59 dial: 41
-2714
-rotation: L12 dial: 29
-2714
-rotation: L629 dial: 0
-2721
-rotation: L48 dial: 52
-2721
-rotation: L854 dial: 98
-2729
-rotation: R97 dial: 95
-2729
-rotation: R54 dial: 49
-2729
-rotation: L46 dial: 3
-2729
-rotation: R97 dial: 0
-2729
-rotation: L39 dial: 61
-2729
-rotation: L90 dial: 71
-2729
-rotation: R6 dial: 77
-2729
-rotation: L77 dial: 0
-2730
-rotation: R2 dial: 2
-2730
-rotation: R11 dial: 13
-2730
-rotation: R39 dial: 52
-2730
-rotation: L287 dial: 65
-2732
-rotation: R735 dial: 0
-2739
-rotation: R99 dial: 99
-2739
-rotation: R76 dial: 75
-2739
-rotation: R925 dial: 0
-2748
-rotation: R665 dial: 65
-2754
-rotation: R35 dial: 0
-2754
-rotation: R150 dial: 50
-2755
-rotation: R3 dial: 53
-2755
-rotation: R47 dial: 0
-2755
-rotation: R17 dial: 17
-2755
-rotation: R83 dial: 0
-2755
-rotation: R469 dial: 69
-2759
-rotation: R34 dial: 3
-2759
-rotation: R97 dial: 0
-2759
-rotation: R2 dial: 2
-2759
-rotation: R98 dial: 0
-2759
-rotation: L39 dial: 61
-2759
-rotation: L69 dial: 92
-2759
-rotation: R8 dial: 0
-2759
-rotation: L399 dial: 1
-2762
-rotation: L69 dial: 32
-2762
-rotation: L44 dial: 88
-2762
-rotation: L2 dial: 86
-2762
-rotation: L586 dial: 0
-2768
-rotation: R21 dial: 21
-2768
-rotation: L57 dial: 64
-2768
-rotation: L64 dial: 0
-2769
-rotation: L28 dial: 72
-2769
-rotation: R28 dial: 0
-2769
-rotation: L69 dial: 31
-2769
-rotation: L89 dial: 42
-2769
-rotation: L74 dial: 68
-2769
-rotation: R32 dial: 0
-2769
-rotation: L283 dial: 17
-2771
-rotation: R73 dial: 90
-2771
-rotation: L12 dial: 78
-2771
-rotation: R22 dial: 0
-2771
-rotation: R617 dial: 17
-2777
-rotation: R25 dial: 42
-2777
-rotation: R558 dial: 0
-2782
-rotation: L78 dial: 22
-2782
-rotation: R78 dial: 0
-2782
-rotation: R34 dial: 34
-2782
-rotation: R69 dial: 3
-2782
-rotation: L612 dial: 91
-2788
-rotation: L91 dial: 0
-2789
-rotation: L14 dial: 86
-2789
-rotation: R14 dial: 0
-2789
-rotation: R91 dial: 91
-2789
-rotation: L75 dial: 16
-2789
-rotation: R84 dial: 0
-2789
-rotation: L35 dial: 65
-2789
-rotation: L13 dial: 52
-2789
-rotation: R676 dial: 28
-2795
-rotation: R182 dial: 10
-2796
-rotation: R48 dial: 58
-2796
-rotation: L62 dial: 96
-2796
-rotation: L85 dial: 11
-2796
-rotation: R2 dial: 13
-2796
-rotation: R71 dial: 84
-2796
-rotation: R79 dial: 63
-2796
-rotation: L74 dial: 89
-2796
-rotation: L938 dial: 51
-2805
-rotation: L32 dial: 19
-2805
-rotation: R81 dial: 0
-2805
-rotation: R6 dial: 6
-2805
-rotation: L19 dial: 87
-2805
-rotation: R13 dial: 0
-2805
-rotation: L609 dial: 91
-2811
-rotation: L26 dial: 65
-2811
-rotation: L85 dial: 80
-2811
-rotation: L654 dial: 26
-2817
-rotation: R74 dial: 0
-2817
-rotation: R597 dial: 97
-2822
-rotation: L97 dial: 0
-2823
-rotation: L721 dial: 79
-2830
-rotation: R21 dial: 0
-2830
-rotation: L70 dial: 30
-2830
-rotation: L87 dial: 43
-2830
-rotation: L75 dial: 68
-2830
-rotation: R34 dial: 2
-2830
-rotation: L32 dial: 70
-2830
-rotation: R80 dial: 50
-2830
-rotation: R59 dial: 9
-2830
-rotation: R91 dial: 0
-2830
-rotation: L51 dial: 49
-2830
-rotation: L81 dial: 68
-2830
-rotation: R10 dial: 78
-2830
-rotation: R39 dial: 17
-2830
-rotation: R35 dial: 52
-2830
-rotation: L74 dial: 78
-2830
-rotation: R822 dial: 0
-2838
-rotation: R932 dial: 32
-2847
-rotation: R875 dial: 7
-2855
-rotation: L151 dial: 56
-2856
-rotation: R58 dial: 14
-2856
-rotation: L914 dial: 0
-2866
-rotation: R11 dial: 11
-2866
-rotation: L17 dial: 94
-2866
-rotation: R69 dial: 63
-2866
-rotation: R791 dial: 54
-2873
-rotation: L69 dial: 85
-2873
-rotation: L94 dial: 91
-2873
-rotation: L40 dial: 51
-2873
-rotation: R23 dial: 74
-2873
-rotation: R93 dial: 67
-2873
-rotation: R90 dial: 57
-2873
-rotation: L2 dial: 55
-2873
-rotation: R59 dial: 14
-2873
-rotation: L814 dial: 0
-2882
-rotation: L79 dial: 21
-2882
-rotation: L13 dial: 8
-2882
-rotation: L44 dial: 64
-2882
-rotation: L64 dial: 0
-2883
-rotation: R57 dial: 57
-2883
-rotation: R5 dial: 62
-2883
-rotation: R26 dial: 88
-2883
-rotation: R1 dial: 89
-2883
-rotation: R1 dial: 90
-2883
-rotation: R21 dial: 11
-2883
-rotation: R89 dial: 0
-2883
-rotation: R2 dial: 2
-2883
-rotation: L89 dial: 13
-2883
-rotation: R32 dial: 45
-2883
-rotation: L45 dial: 0
-2884
-rotation: L28 dial: 72
-2884
-rotation: R64 dial: 36
-2884
-rotation: L36 dial: 0
-2885
-rotation: L97 dial: 3
-2885
-rotation: L30 dial: 73
-2885
-rotation: L73 dial: 0
-2886
-rotation: L17 dial: 83
-2886
-rotation: L883 dial: 0
-2895
-rotation: L62 dial: 38
-2895
-rotation: R69 dial: 7
-2895
-rotation: R119 dial: 26
-2896
-rotation: R74 dial: 0
-2896
-rotation: L17 dial: 83
-2896
-rotation: L83 dial: 0
-2897
-rotation: L381 dial: 19
-2900
-rotation: R25 dial: 44
-2900
-rotation: L44 dial: 0
-2901
-rotation: L80 dial: 20
-2901
-rotation: L92 dial: 28
-2901
-rotation: R64 dial: 92
-2901
-rotation: R949 dial: 41
-2910
-rotation: L871 dial: 70
-2918
-rotation: L827 dial: 43
-2926
-rotation: R57 dial: 0
-2926
-rotation: L197 dial: 3
-2927
-rotation: L4 dial: 99
-2927
-rotation: L2 dial: 97
-2927
-rotation: R88 dial: 85
-2927
-rotation: R59 dial: 44
-2927
-rotation: R788 dial: 32
-2934
-rotation: L37 dial: 95
-2934
-rotation: L95 dial: 0
-2935
-rotation: R38 dial: 38
-2935
-rotation: R27 dial: 65
-2935
-rotation: R35 dial: 0
-2935
-rotation: R23 dial: 23
-2935
-rotation: L17 dial: 6
-2935
-rotation: R194 dial: 0
-2936
-rotation: L69 dial: 31
-2936
-rotation: L71 dial: 60
-2936
-rotation: R26 dial: 86
-2936
-rotation: R83 dial: 69
-2936
-rotation: R31 dial: 0
-2936
-rotation: R18 dial: 18
-2936
-rotation: R39 dial: 57
-2936
-rotation: L57 dial: 0
-2937
-rotation: L65 dial: 35
-2937
-rotation: R89 dial: 24
-2937
-rotation: R133 dial: 57
-2938
-rotation: L57 dial: 0
-2939
-rotation: R98 dial: 98
-2939
-rotation: L644 dial: 54
-2945
-rotation: L50 dial: 4
-2945
-rotation: R980 dial: 84
-2954
-rotation: R85 dial: 69
-2954
-rotation: R962 dial: 31
-2963
-rotation: L34 dial: 97
-2963
-rotation: L61 dial: 36
-2963
-rotation: R77 dial: 13
-2963
-rotation: R339 dial: 52
-2966
-rotation: R48 dial: 0
-2966
-rotation: L81 dial: 19
-2966
-rotation: L58 dial: 61
-2966
-rotation: L780 dial: 81
-2973
-rotation: R19 dial: 0
-2973
-rotation: R48 dial: 48
-2973
-rotation: R52 dial: 0
-2973
-rotation: L240 dial: 60
-2975
-rotation: R82 dial: 42
-2975
-rotation: R658 dial: 0
-2981
-rotation: R28 dial: 28
-2981
-rotation: R39 dial: 67
-2981
-rotation: R88 dial: 55
-2981
-rotation: R45 dial: 0
-2981
-rotation: R8 dial: 8
-2981
-rotation: L79 dial: 29
-2981
-rotation: R21 dial: 50
-2981
-rotation: L50 dial: 0
-2982
-rotation: R82 dial: 82
-2982
-rotation: L82 dial: 0
-2983
-rotation: R710 dial: 10
-2990
-rotation: R87 dial: 97
-2990
-rotation: L397 dial: 0
-2994
-rotation: R430 dial: 30
-2998
-rotation: L30 dial: 0
-2999
-rotation: R44 dial: 44
-2999
-rotation: L31 dial: 13
-2999
-rotation: R96 dial: 9
-2999
-rotation: L27 dial: 82
-2999
-rotation: R18 dial: 0
-2999
-rotation: L94 dial: 6
-2999
-rotation: L676 dial: 30
-3005
-rotation: L116 dial: 14
-3006
-rotation: R61 dial: 75
-3006
-rotation: R50 dial: 25
-3006
-rotation: L68 dial: 57
-3006
-rotation: R43 dial: 0
-3006
-rotation: L1 dial: 99
-3006
-rotation: L99 dial: 0
-3007
-rotation: R783 dial: 83
-3014
-rotation: R209 dial: 92
-3016
-rotation: L39 dial: 53
-3016
-rotation: L46 dial: 7
-3016
-rotation: R36 dial: 43
-3016
-rotation: L54 dial: 89
-3016
-rotation: R211 dial: 0
-3018
-rotation: L46 dial: 54
-3018
-rotation: L395 dial: 59
-3021
-rotation: R17 dial: 76
-3021
-rotation: R393 dial: 69
-3024
-rotation: L36 dial: 33
-3024
-rotation: L633 dial: 0
-3031
-rotation: L29 dial: 71
-3031
-rotation: R43 dial: 14
-3031
-rotation: L75 dial: 39
-3031
-rotation: L939 dial: 0
-3041
-rotation: L59 dial: 41
-3041
-rotation: L74 dial: 67
-3041
-rotation: R148 dial: 15
-3042
-rotation: L26 dial: 89
-3042
-rotation: R11 dial: 0
-3042
-rotation: L45 dial: 55
-3042
-rotation: L98 dial: 57
-3042
-rotation: L87 dial: 70
-3042
-rotation: R18 dial: 88
-3042
-rotation: R12 dial: 0
-3042
-rotation: R13 dial: 13
-3042
-rotation: R87 dial: 0
-3042
-rotation: L83 dial: 17
-3042
-rotation: R83 dial: 0
-3042
-rotation: R49 dial: 49
-3042
-rotation: L49 dial: 0
-3043
-rotation: L46 dial: 54
-3043
-rotation: L24 dial: 30
-3043
-rotation: L21 dial: 9
-3043
-rotation: L32 dial: 77
-3043
-rotation: R90 dial: 67
-3043
-rotation: R33 dial: 0
-3043
-rotation: R85 dial: 85
-3043
-rotation: L85 dial: 0
-3044
-rotation: R23 dial: 23
-3044
-rotation: R77 dial: 0
-3044
-rotation: L34 dial: 66
-3044
-rotation: L66 dial: 0
-3045
-rotation: L85 dial: 15
-3045
-rotation: L15 dial: 0
-3046
-rotation: R3 dial: 3
-3046
-rotation: L3 dial: 0
-3047
-rotation: L454 dial: 46
-3051
-rotation: R579 dial: 25
-3056
-rotation: L78 dial: 47
-3056
-rotation: L47 dial: 0
-3057
-rotation: R50 dial: 50
-3057
-rotation: L32 dial: 18
-3057
-rotation: L18 dial: 0
-3058
-rotation: R39 dial: 39
-3058
-rotation: R91 dial: 30
-3058
-rotation: L40 dial: 90
-3058
-rotation: R10 dial: 0
-3058
-rotation: R84 dial: 84
-3058
-rotation: L35 dial: 49
-3058
-rotation: R751 dial: 0
-3065
-rotation: R67 dial: 67
-3065
-rotation: R64 dial: 31
-3065
-rotation: L31 dial: 0
-3066
-rotation: R8 dial: 8
-3066
-rotation: R8 dial: 16
-3066
-rotation: L83 dial: 33
-3066
-rotation: L33 dial: 0
-3067
-rotation: L50 dial: 50
-3067
-rotation: L50 dial: 0
-3068
-rotation: R64 dial: 64
-3068
-rotation: R36 dial: 0
-3068
-rotation: R71 dial: 71
-3068
-rotation: L70 dial: 1
-3068
-rotation: R56 dial: 57
-3068
-rotation: R43 dial: 0
-3068
-rotation: L23 dial: 77
-3068
-rotation: R523 dial: 0
-3073
-rotation: L295 dial: 5
-3075
-rotation: L457 dial: 48
-3079
-rotation: R52 dial: 0
-3079
-rotation: R4 dial: 4
-3079
-rotation: R47 dial: 51
-3079
-rotation: L51 dial: 0
-3080
-rotation: R35 dial: 35
-3080
-rotation: R98 dial: 33
-3080
-rotation: R87 dial: 20
-3080
-rotation: R80 dial: 0
-3080
-rotation: R24 dial: 24
-3080
-rotation: R50 dial: 74
-3080
-rotation: L39 dial: 35
-3080
-rotation: L9 dial: 26
-3080
-rotation: L71 dial: 55
-3080
-rotation: R45 dial: 0
-3080
-rotation: R10 dial: 10
-3080
-rotation: L24 dial: 86
-3080
-rotation: L986 dial: 0
-3090
-rotation: R373 dial: 73
-3093
-rotation: R99 dial: 72
-3093
-rotation: L472 dial: 0
-3098
-rotation: L26 dial: 74
-3098
-rotation: R26 dial: 0
-3098
-rotation: L1 dial: 99
-3098
-rotation: R85 dial: 84
-3098
-rotation: R22 dial: 6
-3098
-rotation: L6 dial: 0
-3099
-rotation: L35 dial: 65
-3099
-rotation: L65 dial: 0
-3100
-rotation: L37 dial: 63
-3100
-rotation: L99 dial: 64
-3100
-rotation: L664 dial: 0
-3107
-rotation: R56 dial: 56
-3107
-rotation: R64 dial: 20
-3107
-rotation: L20 dial: 0
-3108
-rotation: L1 dial: 99
-3108
-rotation: L65 dial: 34
-3108
-rotation: R68 dial: 2
-3108
-rotation: L2 dial: 0
-3109
-rotation: L558 dial: 42
-3114
-rotation: L42 dial: 0
-3115
-rotation: L87 dial: 13
-3115
-rotation: R887 dial: 0
-3123
-rotation: L18 dial: 82
-3123
-rotation: R92 dial: 74
-3123
-rotation: R26 dial: 0
-3123
-rotation: L24 dial: 76
-3123
-rotation: L43 dial: 33
-3123
-rotation: L50 dial: 83
-3123
-rotation: L29 dial: 54
-3123
-rotation: R446 dial: 0
-3127
-rotation: R539 dial: 39
-3132
-rotation: R61 dial: 0
-3132
-rotation: L947 dial: 53
-3141
-rotation: R829 dial: 82
-3149
-rotation: L806 dial: 76
-3157
-rotation: L76 dial: 0
-3158
-rotation: R830 dial: 30
-3166
-rotation: L91 dial: 39
-3166
-rotation: R34 dial: 73
-3166
-rotation: L77 dial: 96
-3166
-rotation: R86 dial: 82
-3166
-rotation: L94 dial: 88
-3166
-rotation: R12 dial: 0
-3166
-rotation: L446 dial: 54
-3170
-rotation: L77 dial: 77
-3170
-rotation: L533 dial: 44
-3175
-rotation: L39 dial: 5
-3175
-rotation: R92 dial: 97
-3175
-rotation: L7 dial: 90
-3175
-rotation: L74 dial: 16
-3175
-rotation: R68 dial: 84
-3175
-rotation: R116 dial: 0
-3176
-rotation: R88 dial: 88
-3176
-rotation: L88 dial: 0
-3177
-rotation: L31 dial: 69
-3177
-rotation: L20 dial: 49
-3177
-rotation: R83 dial: 32
-3177
-rotation: L32 dial: 0
-3178
-rotation: L71 dial: 29
-3178
-rotation: R784 dial: 13
-3185
-rotation: L13 dial: 0
-3186
-rotation: L9 dial: 91
-3186
-rotation: L304 dial: 87
-3189
-rotation: L87 dial: 0
-3190
-rotation: R665 dial: 65
-3196
-rotation: L53 dial: 12
-3196
-rotation: L12 dial: 0
-3197
-rotation: L76 dial: 24
-3197
-rotation: L87 dial: 37
-3197
-rotation: R125 dial: 62
-3198
-rotation: R33 dial: 95
-3198
-rotation: L772 dial: 23
-3205
-rotation: R77 dial: 0
-3205
-rotation: L89 dial: 11
-3205
-rotation: L11 dial: 0
-3206
-rotation: L70 dial: 30
-3206
-rotation: L30 dial: 0
-3207
-rotation: R26 dial: 26
-3207
-rotation: L965 dial: 61
-3216
-rotation: R39 dial: 0
-3216
-rotation: R153 dial: 53
-3217
-rotation: R47 dial: 0
-3217
-rotation: R648 dial: 48
-3223
-rotation: R52 dial: 0
-3223
-rotation: R108 dial: 8
-3224
-rotation: L71 dial: 37
-3224
-rotation: R63 dial: 0
-3224
-rotation: L17 dial: 83
-3224
-rotation: R17 dial: 0
-3224
-rotation: L63 dial: 37
-3224
-rotation: L74 dial: 63
-3224
-rotation: L16 dial: 47
-3224
-rotation: R21 dial: 68
-3224
-rotation: L68 dial: 0
-3225
-rotation: L93 dial: 7
-3225
-rotation: L46 dial: 61
-3225
-rotation: R539 dial: 0
-3230
-rotation: R60 dial: 60
-3230
-rotation: R269 dial: 29
-3232
-rotation: L84 dial: 45
-3232
-rotation: R37 dial: 82
-3232
-rotation: L287 dial: 95
-3234
-rotation: L83 dial: 12
-3234
-rotation: L31 dial: 81
-3234
-rotation: R4 dial: 85
-3234
-rotation: L85 dial: 0
-3235
-rotation: L82 dial: 18
-3235
-rotation: R84 dial: 2
-3235
-rotation: L28 dial: 74
-3235
-rotation: R136 dial: 10
-3236
-rotation: R90 dial: 0
-3236
-rotation: L86 dial: 14
-3236
-rotation: L945 dial: 69
-3245
-rotation: R28 dial: 97
-3245
-rotation: R49 dial: 46
-3245
-rotation: R79 dial: 25
-3245
-rotation: R142 dial: 67
-3246
-rotation: R831 dial: 98
-3254
-rotation: R24 dial: 22
-3254
-rotation: L491 dial: 31
-3258
-rotation: L42 dial: 89
-3258
-rotation: R1 dial: 90
-3258
-rotation: L52 dial: 38
-3258
-rotation: R68 dial: 6
-3258
-rotation: L2 dial: 4
-3258
-rotation: R96 dial: 0
-3258
-rotation: R69 dial: 69
-3258
-rotation: R28 dial: 97
-3258
-rotation: L544 dial: 53
-3263
-rotation: R323 dial: 76
-3266
-rotation: L76 dial: 0
-3267
-rotation: L74 dial: 26
-3267
-rotation: R74 dial: 0
-3267
-rotation: L76 dial: 24
-3267
-rotation: R154 dial: 78
-3268
-rotation: L78 dial: 0
-3269
-rotation: R2 dial: 2
-3269
-rotation: L981 dial: 21
-3278
-rotation: L21 dial: 0
-3279
-rotation: R46 dial: 46
-3279
-rotation: R91 dial: 37
-3279
-rotation: L37 dial: 0
-3280
-rotation: L92 dial: 8
-3280
-rotation: R92 dial: 0
-3280
-rotation: R76 dial: 76
-3280
-rotation: R88 dial: 64
-3280
-rotation: L64 dial: 0
-3281
-rotation: R56 dial: 56
-3281
-rotation: L82 dial: 74
-3281
-rotation: L674 dial: 0
-3288
-rotation: R63 dial: 63
-3288
-rotation: R87 dial: 50
-3288
-rotation: R50 dial: 0
-3288
-rotation: L65 dial: 35
-3288
-rotation: L8 dial: 27
-3288
-rotation: L47 dial: 80
-3288
-rotation: L587 dial: 93
-3293
-rotation: R11 dial: 4
-3293
-rotation: L4 dial: 0
-3294
-rotation: R80 dial: 80
-3294
-rotation: L80 dial: 0
-3295
-rotation: R391 dial: 91
-3298
-rotation: R888 dial: 79
-3306
-rotation: R23 dial: 2
-3306
-rotation: R19 dial: 21
-3306
-rotation: L370 dial: 51
-3309
-rotation: L760 dial: 91
-3316
-rotation: L491 dial: 0
-3321
-rotation: L873 dial: 27
-3329
-rotation: L72 dial: 55
-3329
-rotation: L89 dial: 66
-3329
-rotation: R34 dial: 0
-3329
-rotation: R23 dial: 23
-3329
-rotation: R70 dial: 93
-3329
-rotation: R943 dial: 36
-3338
-rotation: L36 dial: 0
-3339
-rotation: R42 dial: 42
-3339
-rotation: L27 dial: 15
-3339
-rotation: L62 dial: 53
-3339
-rotation: L78 dial: 75
-3339
-rotation: L26 dial: 49
-3339
-rotation: L11 dial: 38
-3339
-rotation: L538 dial: 0
-3345
-rotation: R534 dial: 34
-3350
-rotation: L34 dial: 0
-3351
-rotation: L282 dial: 18
-3353
-rotation: R30 dial: 48
-3353
-rotation: R33 dial: 81
-3353
-rotation: L77 dial: 4
-3353
-rotation: R96 dial: 0
-3353
-rotation: L853 dial: 47
-3361
-rotation: L80 dial: 67
-3361
-rotation: R8 dial: 75
-3361
-rotation: R37 dial: 12
-3361
-rotation: L40 dial: 72
-3361
-rotation: L30 dial: 42
-3361
-rotation: L142 dial: 0
-3363
-rotation: L701 dial: 99
-3370
-rotation: L58 dial: 41
-3370
-rotation: R53 dial: 94
-3370
-rotation: L94 dial: 0
-3371
-rotation: R73 dial: 73
-3371
-rotation: R127 dial: 0
-3372
-rotation: R42 dial: 42
-3372
-rotation: L42 dial: 0
-3373
-rotation: R329 dial: 29
-3376
-rotation: L516 dial: 13
-3381
-rotation: L76 dial: 37
-3381
-rotation: L154 dial: 83
-3382
-rotation: R930 dial: 13
-3391
-rotation: L97 dial: 16
-3391
-rotation: L16 dial: 0
-3392
-rotation: L63 dial: 37
-3392
-rotation: R28 dial: 65
-3392
-rotation: L365 dial: 0
-3396
-rotation: R796 dial: 96
-3403
-rotation: L96 dial: 0
-3404
-rotation: L81 dial: 19
-3404
-rotation: R92 dial: 11
-3404
-rotation: R8 dial: 19
-3404
-rotation: L1 dial: 18
-3404
-rotation: L86 dial: 32
-3404
-rotation: R254 dial: 86
-3406
-rotation: R51 dial: 37
-3406
-rotation: R63 dial: 0
-3406
-rotation: L71 dial: 29
-3406
-rotation: R54 dial: 83
-3406
-rotation: L54 dial: 29
-3406
-rotation: L16 dial: 13
-3406
-rotation: L107 dial: 6
-3407
-rotation: L406 dial: 0
-3412
-rotation: R80 dial: 80
-3412
-rotation: L71 dial: 9
-3412
-rotation: R579 dial: 88
-3417
-rotation: R24 dial: 12
-3417
-rotation: R188 dial: 0
-3418
-rotation: R69 dial: 69
-3418
-rotation: L69 dial: 0
-3419
-rotation: L92 dial: 8
-3419
-rotation: R92 dial: 0
-3419
-rotation: R328 dial: 28
-3422
-rotation: R72 dial: 0
-3422
-rotation: L70 dial: 30
-3422
-rotation: R35 dial: 65
-3422
-rotation: L43 dial: 22
-3422
-rotation: L282 dial: 40
-3424
-rotation: R425 dial: 65
-3428
-rotation: L7 dial: 58
-3428
-rotation: L69 dial: 89
-3428
-rotation: R99 dial: 88
-3428
-rotation: L36 dial: 52
-3428
-rotation: R82 dial: 34
-3428
-rotation: R65 dial: 99
-3428
-rotation: L488 dial: 11
-3432
-rotation: L80 dial: 31
-3432
-rotation: L1 dial: 30
-3432
-rotation: R63 dial: 93
-3432
-rotation: R7 dial: 0
-3432
-rotation: L51 dial: 49
-3432
-rotation: R651 dial: 0
-3438
-rotation: L25 dial: 75
-3438
-rotation: R402 dial: 77
-3442
-rotation: R23 dial: 0
-3442
-rotation: L18 dial: 82
-3442
-rotation: R77 dial: 59
-3442
-rotation: R41 dial: 0
-3442
-rotation: R15 dial: 15
-3442
-rotation: L7 dial: 8
-3442
-rotation: L632 dial: 76
-3448
-rotation: R94 dial: 70
-3448
-rotation: R12 dial: 82
-3448
-rotation: R18 dial: 0
-3448
-rotation: R89 dial: 89
-3448
-rotation: R58 dial: 47
-3448
-rotation: L595 dial: 52
-3453
-rotation: L70 dial: 82
-3453
-rotation: L15 dial: 67
-3453
-rotation: R86 dial: 53
-3453
-rotation: L2 dial: 51
-3453
-rotation: L61 dial: 90
-3453
-rotation: L190 dial: 0
-3455
-rotation: R358 dial: 58
-3458
-rotation: L45 dial: 13
-3458
-rotation: R75 dial: 88
-3458
-rotation: L88 dial: 0
-3459
-rotation: L24 dial: 76
-3459
-rotation: L76 dial: 0
-3460
-rotation: L89 dial: 11
-3460
-rotation: L85 dial: 26
-3460
-rotation: R72 dial: 98
-3460
-rotation: L98 dial: 0
-3461
-rotation: L82 dial: 18
-3461
-rotation: L89 dial: 29
-3461
-rotation: L29 dial: 0
-3462
-rotation: R62 dial: 62
-3462
-rotation: L42 dial: 20
-3462
-rotation: R84 dial: 4
-3462
-rotation: L184 dial: 20
-3463
-rotation: R1 dial: 21
-3463
-rotation: R87 dial: 8
-3463
-rotation: R92 dial: 0
-3463
-rotation: R261 dial: 61
-3465
-rotation: R87 dial: 48
-3465
-rotation: R52 dial: 0
-3465
-rotation: L44 dial: 56
-3465
-rotation: R28 dial: 84
-3465
-rotation: L97 dial: 87
-3465
-rotation: R80 dial: 67
-3465
-rotation: L967 dial: 0
-3475
-rotation: R98 dial: 98
-3475
-rotation: R18 dial: 16
-3475
-rotation: R88 dial: 4
-3475
-rotation: L69 dial: 35
-3475
-rotation: L87 dial: 48
-3475
-rotation: R918 dial: 66
-3484
-rotation: R1 dial: 67
-3484
-rotation: R33 dial: 0
-3484
-rotation: R50 dial: 50
-3484
-rotation: L13 dial: 37
-3484
-rotation: R21 dial: 58
-3484
-rotation: L55 dial: 3
-3484
-rotation: L3 dial: 0
-3485
-rotation: L390 dial: 10
-3488
-rotation: R90 dial: 0
-3488
-rotation: L70 dial: 30
-3488
-rotation: L95 dial: 35
-3488
-rotation: L35 dial: 0
-3489
-rotation: L64 dial: 36
-3489
-rotation: R64 dial: 0
-3489
-rotation: L86 dial: 14
-3489
-rotation: R16 dial: 30
-3489
-rotation: L73 dial: 57
-3489
-rotation: L57 dial: 0
-3490
-rotation: L12 dial: 88
-3490
-rotation: R12 dial: 0
-3490
-rotation: R693 dial: 93
-3496
-rotation: L16 dial: 77
-3496
-rotation: L82 dial: 95
-3496
-rotation: L99 dial: 96
-3496
-rotation: L18 dial: 78
-3496
-rotation: R779 dial: 57
-3503
-rotation: R22 dial: 79
-3503
-rotation: L453 dial: 26
-3507
-rotation: L14 dial: 12
-3507
-rotation: L12 dial: 0
-3508
-rotation: L43 dial: 57
-3508
-rotation: L257 dial: 0
-3511
-rotation: R30 dial: 30
-3511
-rotation: R52 dial: 82
-3511
-rotation: L82 dial: 0
-3512
-rotation: R2 dial: 2
-3512
-rotation: R74 dial: 76
-3512
-rotation: L92 dial: 84
-3512
-rotation: R592 dial: 76
-3517
-rotation: L76 dial: 0
-3518
-rotation: L80 dial: 20
-3518
-rotation: R80 dial: 0
-3518
-rotation: R40 dial: 40
-3518
-rotation: R60 dial: 0
-3518
-rotation: L56 dial: 44
-3518
-rotation: R24 dial: 68
-3518
-rotation: L86 dial: 82
-3518
-rotation: L607 dial: 75
-3524
-rotation: R25 dial: 0
-3524
-rotation: L56 dial: 44
-3524
-rotation: R56 dial: 0
-3524
-rotation: L84 dial: 16
-3524
-rotation: L52 dial: 64
-3524
-rotation: L40 dial: 24
-3524
-rotation: L24 dial: 0
-3525
-rotation: R51 dial: 51
-3525
-rotation: R49 dial: 0
-3525
-rotation: R58 dial: 58
-3525
-rotation: R94 dial: 52
-3525
-rotation: R84 dial: 36
-3525
-rotation: L474 dial: 62
-3529
-rotation: R57 dial: 19
-3529
-rotation: L19 dial: 0
-3530
-rotation: L55 dial: 45
-3530
-rotation: R921 dial: 66
-3539
-rotation: L366 dial: 0
-3543
-rotation: R88 dial: 88
-3543
-rotation: R5 dial: 93
-3543
-rotation: R7 dial: 0
-3543
-rotation: L419 dial: 81
-3547
-rotation: R23 dial: 4
-3547
-rotation: R78 dial: 82
-3547
-rotation: L82 dial: 0
-3548
-rotation: R81 dial: 81
-3548
-rotation: R15 dial: 96
-3548
-rotation: R78 dial: 74
-3548
-rotation: L74 dial: 0
-3549
-rotation: L29 dial: 71
-3549
-rotation: R29 dial: 0
-3549
-rotation: R35 dial: 35
-3549
-rotation: L72 dial: 63
-3549
-rotation: L63 dial: 0
-3550
-rotation: L378 dial: 22
-3553
-rotation: L95 dial: 27
-3553
-rotation: L27 dial: 0
-3554
-rotation: R69 dial: 69
-3554
-rotation: R78 dial: 47
-3554
-rotation: R29 dial: 76
-3554
-rotation: L58 dial: 18
-3554
-rotation: L41 dial: 77
-3554
-rotation: R23 dial: 0
-3554
-rotation: L265 dial: 35
-3556
-rotation: L276 dial: 59
-3558
-rotation: L59 dial: 0
-3559
-rotation: L41 dial: 59
-3559
-rotation: L859 dial: 0
-3568
-rotation: R16 dial: 16
-3568
-rotation: L97 dial: 19
-3568
-rotation: L84 dial: 35
-3568
-rotation: L64 dial: 71
-3568
-rotation: L78 dial: 93
-3568
-rotation: R71 dial: 64
-3568
-rotation: L41 dial: 23
-3568
-rotation: R55 dial: 78
-3568
-rotation: R52 dial: 30
-3568
-rotation: L41 dial: 89
-3568
-rotation: R90 dial: 79
-3568
-rotation: R15 dial: 94
-3568
-rotation: R12 dial: 6
-3568
-rotation: R22 dial: 28
-3568
-rotation: L28 dial: 0
-3569
-rotation: R17 dial: 17
-3569
-rotation: R75 dial: 92
-3569
-rotation: R8 dial: 0
-3569
-rotation: R61 dial: 61
-3569
-rotation: R47 dial: 8
-3569
-rotation: R28 dial: 36
-3569
-rotation: L36 dial: 0
-3570
-rotation: R89 dial: 89
-3570
-rotation: R5 dial: 94
-3570
-rotation: R6 dial: 0
-3570
-rotation: R79 dial: 79
-3570
-rotation: L879 dial: 0
-3579
-rotation: L91 dial: 9
-3579
-rotation: R62 dial: 71
-3579
-rotation: L68 dial: 3
-3579
-rotation: R49 dial: 52
-3579
-rotation: R45 dial: 97
-3579
-rotation: L92 dial: 5
-3579
-rotation: R15 dial: 20
-3579
-rotation: R58 dial: 78
-3579
-rotation: L31 dial: 47
-3579
-rotation: R53 dial: 0
-3579
-rotation: L45 dial: 55
-3579
-rotation: R3 dial: 58
-3579
-rotation: L789 dial: 69
-3586
-rotation: L9 dial: 60
-3586
-rotation: L70 dial: 90
-3586
-rotation: L978 dial: 12
-3595
-rotation: R5 dial: 17
-3595
-rotation: L9 dial: 8
-3595
-rotation: R75 dial: 83
-3595
-rotation: L77 dial: 6
-3595
-rotation: R9 dial: 15
-3595
-rotation: L76 dial: 39
-3595
-rotation: R87 dial: 26
-3595
-rotation: L55 dial: 71
-3595
-rotation: L29 dial: 42
-3595
-rotation: R358 dial: 0
-3598
-rotation: L287 dial: 13
-3600
-rotation: L47 dial: 66
-3600
-rotation: L27 dial: 39
-3600
-rotation: R61 dial: 0
-3600
-rotation: R36 dial: 36
-3600
-rotation: R478 dial: 14
-3604
-rotation: L53 dial: 61
-3604
-rotation: R62 dial: 23
-3604
-rotation: L54 dial: 69
-3604
-rotation: L69 dial: 0
-3605
-rotation: R61 dial: 61
-3605
-rotation: R53 dial: 14
-3605
-rotation: R79 dial: 93
-3605
-rotation: R42 dial: 35
-3605
-rotation: R46 dial: 81
-3605
-rotation: L81 dial: 0
-3606
-rotation: R73 dial: 73
-3606
-rotation: R27 dial: 0
-3606
-rotation: L2 dial: 98
-3606
-rotation: R2 dial: 0
-3606
-rotation: R69 dial: 69
-3606
-rotation: L77 dial: 92
-3606
-rotation: R7 dial: 99
-3606
-rotation: L73 dial: 26
-3606
-rotation: R81 dial: 7
-3606
-rotation: L807 dial: 0
-3615
-rotation: L8 dial: 92
-3615
-rotation: R61 dial: 53
-3615
-rotation: L64 dial: 89
-3615
-rotation: R11 dial: 0
-3615
-rotation: L43 dial: 57
-3615
-rotation: R99 dial: 56
-3615
-rotation: L56 dial: 0
-3616
-rotation: L97 dial: 3
-3616
-rotation: L95 dial: 8
-3616
-rotation: R92 dial: 0
-3616
-rotation: R45 dial: 45
-3616
-rotation: R55 dial: 0
-3616
-rotation: R84 dial: 84
-3616
-rotation: R47 dial: 31
-3616
-rotation: L597 dial: 34
-3621
-rotation: R66 dial: 0
-3621
-rotation: L86 dial: 14
-3621
-rotation: R786 dial: 0
-3628
-rotation: R12 dial: 12
-3628
-rotation: R35 dial: 47
-3628
-rotation: L47 dial: 0
-3629
-rotation: R59 dial: 59
-3629
-rotation: L559 dial: 0
-3635
-rotation: L66 dial: 34
-3635
-rotation: R19 dial: 53
-3635
-rotation: L87 dial: 66
-3635
-rotation: L91 dial: 75
-3635
-rotation: L275 dial: 0
-3638
-rotation: L86 dial: 14
-3638
-rotation: R99 dial: 13
-3638
-rotation: R902 dial: 15
-3647
-rotation: L515 dial: 0
-3653
-rotation: L44 dial: 56
-3653
-rotation: R314 dial: 70
-3656
-rotation: L71 dial: 99
-3656
-rotation: R80 dial: 79
-3656
-rotation: L231 dial: 48
-3658
-rotation: L46 dial: 2
-3658
-rotation: R675 dial: 77
-3664
-rotation: R23 dial: 0
-3664
-rotation: L67 dial: 33
-3664
-rotation: R167 dial: 0
-3665
-rotation: R123 dial: 23
-3666
-rotation: L49 dial: 74
-3666
-rotation: L268 dial: 6
-3668
-rotation: L410 dial: 96
-3672
-rotation: R605 dial: 1
-3678
-rotation: L75 dial: 26
-3678
-rotation: R43 dial: 69
-3678
-rotation: R43 dial: 12
-3678
-rotation: R68 dial: 80
-3678
-rotation: R20 dial: 0
-3678
-rotation: L596 dial: 4
-3683
-rotation: R96 dial: 0
-3683
-rotation: L53 dial: 47
-3683
-rotation: R92 dial: 39
-3683
-rotation: R65 dial: 4
-3683
-rotation: L4 dial: 0
-3684
-rotation: R12 dial: 12
-3684
-rotation: L97 dial: 15
-3684
-rotation: R85 dial: 0
-3684
-rotation: L49 dial: 51
-3684
-rotation: L4 dial: 47
-3684
-rotation: L947 dial: 0
-3694
-rotation: L83 dial: 17
-3694
-rotation: R386 dial: 3
-3697
-rotation: L83 dial: 20
-3697
-rotation: R53 dial: 73
-3697
-rotation: L94 dial: 79
-3697
-rotation: L151 dial: 28
-3698
-rotation: R40 dial: 68
-3698
-rotation: L71 dial: 97
-3698
-rotation: R47 dial: 44
-3698
-rotation: R56 dial: 0
-3698
-rotation: R89 dial: 89
-3698
-rotation: R11 dial: 0
-3698
-rotation: L54 dial: 46
-3698
-rotation: R88 dial: 34
-3698
-rotation: R66 dial: 0
-3698
-rotation: R816 dial: 16
-3706
-rotation: L816 dial: 0
-3715
-rotation: R7 dial: 7
-3715
-rotation: L903 dial: 4
-3724
-rotation: L44 dial: 60
-3724
-rotation: L60 dial: 0
-3725
-rotation: R16 dial: 16
-3725
-rotation: R84 dial: 0
-3725
-rotation: L23 dial: 77
-3725
-rotation: R23 dial: 0
-3725
-rotation: R78 dial: 78
-3725
-rotation: L574 dial: 4
-3730
-rotation: L4 dial: 0
-3731
-rotation: R31 dial: 31
-3731
-rotation: L62 dial: 69
-3731
-rotation: L69 dial: 0
-3732
-rotation: L64 dial: 36
-3732
-rotation: L97 dial: 39
-3732
-rotation: L32 dial: 7
-3732
-rotation: R93 dial: 0
-3732
-rotation: R22 dial: 22
-3732
-rotation: L22 dial: 0
-3733
-rotation: L9 dial: 91
-3733
-rotation: R870 dial: 61
-3741
-rotation: R56 dial: 17
-3741
-rotation: L102 dial: 15
-3742
-rotation: R85 dial: 0
-3742
-rotation: L23 dial: 77
-3742
-rotation: R75 dial: 52
-3742
-rotation: R221 dial: 73
-3744
-rotation: R2 dial: 75
-3744
-rotation: R75 dial: 50
-3744
-rotation: R146 dial: 96
-3745
-rotation: R6 dial: 2
-3745
-rotation: R3 dial: 5
-3745
-rotation: L5 dial: 0
-3746
-rotation: R13 dial: 13
-3746
-rotation: L94 dial: 19
-3746
-rotation: L51 dial: 68
-3746
-rotation: L68 dial: 0
-3747
-rotation: R34 dial: 34
-3747
-rotation: R46 dial: 80
-3747
-rotation: L80 dial: 0
-3748
-rotation: L43 dial: 57
-3748
-rotation: R43 dial: 0
-3748
-rotation: R88 dial: 88
-3748
-rotation: R96 dial: 84
-3748
-rotation: R74 dial: 58
-3748
-rotation: L9 dial: 49
-3748
-rotation: R2 dial: 51
-3748
-rotation: L218 dial: 33
-3750
-rotation: R467 dial: 0
-3754
-rotation: R44 dial: 44
-3754
-rotation: R36 dial: 80
-3754
-rotation: R620 dial: 0
-3760
-rotation: L16 dial: 84
-3760
-rotation: L50 dial: 34
-3760
-rotation: L34 dial: 0
-3761
-rotation: L209 dial: 91
-3763
-rotation: R9 dial: 0
-3763
-rotation: R40 dial: 40
-3763
-rotation: L40 dial: 0
-3764
-rotation: R817 dial: 17
-3772
-rotation: L64 dial: 53
-3772
-rotation: L53 dial: 0
-3773
-rotation: R659 dial: 59
-3779
-rotation: L429 dial: 30
-3783
-rotation: R22 dial: 52
-3783
-rotation: L33 dial: 19
-3783
-rotation: R98 dial: 17
-3783
-rotation: R4 dial: 21
-3783
-rotation: R36 dial: 57
-3783
-rotation: R66 dial: 23
-3783
-rotation: L723 dial: 0
-3791
-rotation: R83 dial: 83
-3791
-rotation: R781 dial: 64
-3798
-rotation: R494 dial: 58
-3802
-rotation: R91 dial: 49
-3802
-rotation: R51 dial: 0
-3802
-rotation: R61 dial: 61
-3802
-rotation: R86 dial: 47
-3802
-rotation: R11 dial: 58
-3802
-rotation: L968 dial: 90
-3811
-rotation: R3 dial: 93
-3811
-rotation: R707 dial: 0
-3818
-rotation: R39 dial: 39
-3818
-rotation: L39 dial: 0
-3819
-rotation: L69 dial: 31
-3819
-rotation: R11 dial: 42
-3819
-rotation: R85 dial: 27
-3819
-rotation: R41 dial: 68
-3819
-rotation: R75 dial: 43
-3819
-rotation: L89 dial: 54
-3819
-rotation: R55 dial: 9
-3819
-rotation: R36 dial: 45
-3819
-rotation: R83 dial: 28
-3819
-rotation: L28 dial: 0
-3820
-rotation: L45 dial: 55
-3820
-rotation: L55 dial: 0
-3821
-rotation: L66 dial: 34
-3821
-rotation: R66 dial: 0
-3821
-rotation: R12 dial: 12
-3821
-rotation: L72 dial: 40
-3821
-rotation: L66 dial: 74
-3821
-rotation: R13 dial: 87
-3821
-rotation: L787 dial: 0
-3829
-rotation: L586 dial: 14
-3834
-rotation: R1 dial: 15
-3834
-rotation: R85 dial: 0
-3834
-rotation: R53 dial: 53
-3834
-rotation: L996 dial: 57
-3843
-rotation: R237 dial: 94
-3845
-rotation: L194 dial: 0
-3847
-rotation: L90 dial: 10
-3847
-rotation: L53 dial: 57
-3847
-rotation: R37 dial: 94
-3847
-rotation: L438 dial: 56
-3851
-rotation: R33 dial: 89
-3851
-rotation: R911 dial: 0
-3860
-rotation: L94 dial: 6
-3860
-rotation: R173 dial: 79
-3861
-rotation: L39 dial: 40
-3861
-rotation: R84 dial: 24
-3861
-rotation: L24 dial: 0
-3862
-rotation: L16 dial: 84
-3862
-rotation: L84 dial: 0
-3863
-rotation: L534 dial: 66
-3868
-rotation: R4 dial: 70
-3868
-rotation: L70 dial: 0
-3869
-rotation: L81 dial: 19
-3869
-rotation: L37 dial: 82
-3869
-rotation: L30 dial: 52
-3869
-rotation: R355 dial: 7
-3872
-rotation: R93 dial: 0
-3872
-rotation: L21 dial: 79
-3872
-rotation: R75 dial: 54
-3872
-rotation: L97 dial: 57
-3872
-rotation: L27 dial: 30
-3872
-rotation: L30 dial: 0
-3873
-rotation: L58 dial: 42
-3873
-rotation: L96 dial: 46
-3873
-rotation: R54 dial: 0
-3873
-rotation: R41 dial: 41
-3873
-rotation: L734 dial: 7
-3880
-rotation: R42 dial: 49
-3880
-rotation: L49 dial: 0
-3881
-rotation: L53 dial: 47
-3881
-rotation: L72 dial: 75
-3881
-rotation: L43 dial: 32
-3881
-rotation: L32 dial: 0
-3882
-rotation: R97 dial: 97
-3882
-rotation: L497 dial: 0
-3887
-rotation: R21 dial: 21
-3887
-rotation: R6 dial: 27
-3887
-rotation: L857 dial: 70
-3895
-rotation: R569 dial: 39
-3900
-rotation: L684 dial: 55
-3906
-rotation: L64 dial: 91
-3906
-rotation: L896 dial: 95
-3914
-rotation: L95 dial: 0
-3915
-rotation: R33 dial: 33
-3915
-rotation: L77 dial: 56
-3915
-rotation: R44 dial: 0
-3915
-rotation: R84 dial: 84
-3915
-rotation: R38 dial: 22
-3915
-rotation: R78 dial: 0
-3915
-rotation: R67 dial: 67
-3915
-rotation: R33 dial: 0
-3915
-rotation: R81 dial: 81
-3915
-rotation: R19 dial: 0
-3915
-rotation: L364 dial: 36
-3918
-rotation: R81 dial: 17
-3918
-rotation: R39 dial: 56
-3918
-rotation: L56 dial: 0
-3919
-rotation: L88 dial: 12
-3919
-rotation: L936 dial: 76
-3928
-rotation: R734 dial: 10
-3935
-rotation: L43 dial: 67
-3935
-rotation: L67 dial: 0
-3936
-rotation: L675 dial: 25
-3942
-rotation: L25 dial: 0
-3943
-rotation: L68 dial: 32
-3943
-rotation: R53 dial: 85
-3943
-rotation: L4 dial: 81
-3943
-rotation: R41 dial: 22
-3943
-rotation: L22 dial: 0
-3944
-rotation: L15 dial: 85
-3944
-rotation: L46 dial: 39
-3944
-rotation: L15 dial: 24
-3944
-rotation: R19 dial: 43
-3944
-rotation: L43 dial: 0
-3945
-rotation: R56 dial: 56
-3945
-rotation: R19 dial: 75
-3945
-rotation: L28 dial: 47
-3945
-rotation: R553 dial: 0
-3950
-rotation: L68 dial: 32
-3950
-rotation: L819 dial: 13
-3958
-rotation: L50 dial: 63
-3958
-rotation: L663 dial: 0
-3965
-rotation: L82 dial: 18
-3965
-rotation: L58 dial: 60
-3965
-rotation: R40 dial: 0
-3965
-rotation: R53 dial: 53
-3965
-rotation: L24 dial: 29
-3965
-rotation: L29 dial: 0
-3966
-rotation: R53 dial: 53
-3966
-rotation: L53 dial: 0
-3967
-rotation: L542 dial: 58
-3972
-rotation: R42 dial: 0
-3972
-rotation: L76 dial: 24
-3972
-rotation: R76 dial: 0
-3972
-rotation: L833 dial: 67
-3980
-rotation: L82 dial: 85
-3980
-rotation: L85 dial: 0
-3981
-rotation: L49 dial: 51
-3981
-rotation: L851 dial: 0
-3990
-rotation: L64 dial: 36
-3990
-rotation: L69 dial: 67
-3990
-rotation: L67 dial: 0
-3991
-rotation: R21 dial: 21
-3991
-rotation: R68 dial: 89
-3991
-rotation: R21 dial: 10
-3991
-rotation: R713 dial: 23
-3998
-rotation: L23 dial: 0
-3999
-rotation: L56 dial: 44
-3999
-rotation: L44 dial: 0
-4000
-rotation: R233 dial: 33
-4002
-rotation: L54 dial: 79
-4002
-rotation: L79 dial: 0
-4003
-rotation: L55 dial: 45
-4003
-rotation: R83 dial: 28
-4003
-rotation: R65 dial: 93
-4003
-rotation: L84 dial: 9
-4003
-rotation: L37 dial: 72
-4003
-rotation: L396 dial: 76
-4006
-rotation: R324 dial: 0
-4009
-rotation: R77 dial: 77
-4009
-rotation: L77 dial: 0
-4010
-rotation: L855 dial: 45
-4018
-rotation: R9 dial: 54
-4018
-rotation: L44 dial: 10
-4018
-rotation: R90 dial: 0
-4018
-rotation: R73 dial: 73
-4018
-rotation: L254 dial: 19
-4020
-rotation: R81 dial: 0
-4020
-rotation: R80 dial: 80
-4020
-rotation: L63 dial: 17
-4020
-rotation: L264 dial: 53
-4022
-rotation: R71 dial: 24
-4022
-rotation: R63 dial: 87
-4022
-rotation: R13 dial: 0
-4022
-rotation: L86 dial: 14
-4022
-rotation: R34 dial: 48
-4022
-rotation: R52 dial: 0
-4022
-rotation: R20 dial: 20
-4022
-rotation: R90 dial: 10
-4022
-rotation: L462 dial: 48
-4026
-rotation: R561 dial: 9
-4031
-rotation: L609 dial: 0
-4038
-rotation: R12 dial: 12
-4038
-rotation: L57 dial: 55
-4038
-rotation: L55 dial: 0
-4039
-rotation: R92 dial: 92
-4039
-rotation: L61 dial: 31
-4039
-rotation: R69 dial: 0
-4039
-rotation: R6 dial: 6
-4039
-rotation: L6 dial: 0
-4040
-rotation: L18 dial: 82
-4040
-rotation: L82 dial: 0
-4041
-rotation: R23 dial: 23
-4041
-rotation: R73 dial: 96
-4041
-rotation: R78 dial: 74
-4041
-rotation: L74 dial: 0
-4042
-rotation: R99 dial: 99
-4042
-rotation: L30 dial: 69
-4042
-rotation: R88 dial: 57
-4042
-rotation: L38 dial: 19
-4042
-rotation: L19 dial: 0
-4043
-rotation: R1 dial: 1
-4043
-rotation: R82 dial: 83
-4043
-rotation: R54 dial: 37
-4043
-rotation: L737 dial: 0
-4051
-rotation: R26 dial: 26
-4051
-rotation: R74 dial: 0
-4051
-rotation: R92 dial: 92
-4051
-rotation: R21 dial: 13
-4051
-rotation: R87 dial: 0
-4051
-rotation: R5 dial: 5
-4051
-rotation: L11 dial: 94
-4051
-rotation: R31 dial: 25
-4051
-rotation: R875 dial: 0
-4059
-rotation: L72 dial: 28
-4059
-rotation: L28 dial: 0
-4060
-rotation: L11 dial: 89
-4060
-rotation: L50 dial: 39
-4060
-rotation: R61 dial: 0
-4060
-rotation: L166 dial: 34
-4061
-rotation: R306 dial: 40
-4064
-rotation: L165 dial: 75
-4065
-rotation: L69 dial: 6
-4065
-rotation: L59 dial: 47
-4065
-rotation: L257 dial: 90
-4067
-rotation: L182 dial: 8
-4068
-rotation: L81 dial: 27
-4068
-rotation: R73 dial: 0
-4068
-rotation: L54 dial: 46
-4068
-rotation: R8 dial: 54
-4068
-rotation: L1 dial: 53
-4068
-rotation: R21 dial: 74
-4068
-rotation: L23 dial: 51
-4068
-rotation: L22 dial: 29
-4068
-rotation: R71 dial: 0
-4068
-rotation: R14 dial: 14
-4068
-rotation: L14 dial: 0
-4069
-rotation: R9 dial: 9
-4069
-rotation: L95 dial: 14
-4069
-rotation: R86 dial: 0
-4069
-rotation: R65 dial: 65
-4069
-rotation: R92 dial: 57
-4069
-rotation: R49 dial: 6
-4069
-rotation: L48 dial: 58
-4069
-rotation: L158 dial: 0
-4071
-rotation: L37 dial: 63
-4071
-rotation: L63 dial: 0
-4072
-rotation: L78 dial: 22
-4072
-rotation: R18 dial: 40
-4072
-rotation: L940 dial: 0
-4082
-rotation: L36 dial: 64
-4082
-rotation: R8 dial: 72
-4082
-rotation: L72 dial: 0
-4083
-rotation: L742 dial: 58
-4090
-rotation: L5 dial: 53
-4090
-rotation: R990 dial: 43
-4099
-rotation: R251 dial: 94
-4101
-rotation: R42 dial: 36
-4101
-rotation: L30 dial: 6
-4101
-rotation: L31 dial: 75
-4101
-rotation: R25 dial: 0
-4101
-rotation: L32 dial: 68
-4101
-rotation: L468 dial: 0
-4106
-rotation: R97 dial: 97
-4106
-rotation: L23 dial: 74
-4106
-rotation: L265 dial: 9
-4108
-rotation: L778 dial: 31
-4115
-rotation: L52 dial: 79
-4115
-rotation: L29 dial: 50
-4115
-rotation: R50 dial: 0
-4115
-rotation: R8 dial: 8
-4115
-rotation: R92 dial: 0
-4115
-rotation: L793 dial: 7
-4122
-rotation: L4 dial: 3
-4122
-rotation: L3 dial: 0
-4123
-rotation: L63 dial: 37
-4123
-rotation: L30 dial: 7
-4123
-rotation: L34 dial: 73
-4123
-rotation: L73 dial: 0
-4124
-rotation: L58 dial: 42
-4124
-rotation: L642 dial: 0
-4131
-rotation: R83 dial: 83
-4131
-rotation: L62 dial: 21
-4131
-rotation: R59 dial: 80
-4131
-rotation: R15 dial: 95
-4131
-rotation: R5 dial: 0
-4131
-rotation: R67 dial: 67
-4131
-rotation: L67 dial: 0
-4132
-rotation: R55 dial: 55
-4132
-rotation: R45 dial: 0
-4132
-rotation: L99 dial: 1
-4132
-rotation: R46 dial: 47
-4132
-rotation: L747 dial: 0
-4140
-rotation: R620 dial: 20
-4146
-rotation: L20 dial: 0
-4147
-rotation: L94 dial: 6
-4147
-rotation: L9 dial: 97
-4147
-rotation: L797 dial: 0
-4155
-rotation: R105 dial: 5
-4156
-rotation: R64 dial: 69
-4156
-rotation: L69 dial: 0
-4157
-rotation: R354 dial: 54
-4160
-rotation: R63 dial: 17
-4160
-rotation: R84 dial: 1
-4160
-rotation: R11 dial: 12
-4160
-rotation: R85 dial: 97
-4160
-rotation: R99 dial: 96
-4160
-rotation: L42 dial: 54
-4160
-rotation: L54 dial: 0
-4161
-rotation: L47 dial: 53
-4161
-rotation: L578 dial: 75
-4166
-rotation: L475 dial: 0
-4171
-rotation: R21 dial: 21
-4171
-rotation: L35 dial: 86
-4171
-rotation: R96 dial: 82
-4171
-rotation: R85 dial: 67
-4171
-rotation: L69 dial: 98
-4171
-rotation: L48 dial: 50
-4171
-rotation: L40 dial: 10
-4171
-rotation: R90 dial: 0
-4171
-rotation: R40 dial: 40
-4171
-rotation: R254 dial: 94
-4173
-rotation: R531 dial: 25
-4178
-rotation: L446 dial: 79
-4182
-rotation: R960 dial: 39
-4191
-rotation: R90 dial: 29
-4191
-rotation: R67 dial: 96
-4191
-rotation: R839 dial: 35
-4199
-rotation: R65 dial: 0
-4199
-rotation: R25 dial: 25
-4199
-rotation: L68 dial: 57
-4199
-rotation: L557 dial: 0
-4205
-rotation: R34 dial: 34
-4205
-rotation: R936 dial: 70
-4214
-rotation: L68 dial: 2
-4214
-rotation: R81 dial: 83
-4214
-rotation: R96 dial: 79
-4214
-rotation: L79 dial: 0
-4215
-rotation: L20 dial: 80
-4215
-rotation: L80 dial: 0
-4216
-rotation: R511 dial: 11
-4221
-rotation: R89 dial: 0
-4221
-rotation: L84 dial: 16
-4221
-rotation: R83 dial: 99
-4221
-rotation: L95 dial: 4
-4221
-rotation: L10 dial: 94
-4221
-rotation: R93 dial: 87
-4221
-rotation: R713 dial: 0
-4228
-rotation: L9 dial: 91
-4228
-rotation: R74 dial: 65
-4228
-rotation: L81 dial: 84
-4228
-rotation: R716 dial: 0
-4235
-rotation: L35 dial: 65
-4235
-rotation: L965 dial: 0
-4245
-rotation: L66 dial: 34
-4245
-rotation: R66 dial: 0
-4245
-rotation: R786 dial: 86
-4252
-rotation: R14 dial: 0
-4252
-rotation: R76 dial: 76
-4252
-rotation: L51 dial: 25
-4252
-rotation: L25 dial: 0
-4253
-rotation: R85 dial: 85
-4253
-rotation: R79 dial: 64
-4253
-rotation: L64 dial: 0
-4254
-rotation: R88 dial: 88
-4254
-rotation: L788 dial: 0
-4262
-rotation: L78 dial: 22
-4262
-rotation: R1 dial: 23
-4262
-rotation: L74 dial: 49
-4262
-rotation: L549 dial: 0
-4268
-rotation: L643 dial: 57
-4274
-rotation: R43 dial: 0
-4274
-rotation: R42 dial: 42
-4274
-rotation: L42 dial: 0
-4275
-rotation: L34 dial: 66
-4275
-rotation: R34 dial: 0
-4275
-rotation: L147 dial: 53
-4276
-rotation: L53 dial: 0
-4277
-rotation: R3 dial: 3
-4277
-rotation: R934 dial: 37
-4286
-rotation: L97 dial: 40
-4286
-rotation: L740 dial: 0
-4294
-rotation: L33 dial: 67
-4294
-rotation: R33 dial: 0
-4294
-rotation: R30 dial: 30
-4294
-rotation: L430 dial: 0
-4299
-rotation: R189 dial: 89
-4300
-rotation: R3 dial: 92
-4300
-rotation: R29 dial: 21
-4300
-rotation: R79 dial: 0
-4300
-rotation: L609 dial: 91
-4306
-rotation: L11 dial: 80
-4306
-rotation: R730 dial: 10
-4313
-rotation: R290 dial: 0
-4315
-rotation: L4 dial: 96
-4315
-rotation: L72 dial: 24
-4315
-rotation: L28 dial: 96
-4315
-rotation: R53 dial: 49
-4315
-rotation: R51 dial: 0
-4315
-rotation: L64 dial: 36
-4315
-rotation: L88 dial: 48
-4315
-rotation: R80 dial: 28
-4315
-rotation: R72 dial: 0
-4315
-rotation: L50 dial: 50
-4315
-rotation: L65 dial: 85
-4315
-rotation: R81 dial: 66
-4315
-rotation: L8 dial: 58
-4315
-rotation: R344 dial: 2
-4318
-rotation: L2 dial: 0
-4319
-rotation: R92 dial: 92
-4319
-rotation: R8 dial: 0
-4319
-rotation: L562 dial: 38
-4324
-rotation: R62 dial: 0
-4324
-rotation: R724 dial: 24
-4331
-rotation: L65 dial: 59
-4331
-rotation: R31 dial: 90
-4331
-rotation: R66 dial: 56
-4331
-rotation: R58 dial: 14
-4331
-rotation: L23 dial: 91
-4331
-rotation: R69 dial: 60
-4331
-rotation: L147 dial: 13
-4332
-rotation: L513 dial: 0
-4338
-rotation: L30 dial: 70
-4338
-rotation: R39 dial: 9
-4338
-rotation: R51 dial: 60
-4338
-rotation: R40 dial: 0
-4338
-rotation: L997 dial: 3
-4347
-rotation: R64 dial: 67
-4347
-rotation: R65 dial: 32
-4347
-rotation: R68 dial: 0
-4347
-rotation: R42 dial: 42
-4347
-rotation: R89 dial: 31
-4347
-rotation: R32 dial: 63
-4347
-rotation: R85 dial: 48
-4347
-rotation: R52 dial: 0
-4347
-rotation: R90 dial: 90
-4347
-rotation: L86 dial: 4
-4347
-rotation: L26 dial: 78
-4347
-rotation: R356 dial: 34
-4350
-rotation: L7 dial: 27
-4350
-rotation: L266 dial: 61
-4352
-rotation: R17 dial: 78
-4352
-rotation: L47 dial: 31
-4352
-rotation: L54 dial: 77
-4352
-rotation: L26 dial: 51
-4352
-rotation: R83 dial: 34
-4352
-rotation: L34 dial: 0
-4353
-rotation: L95 dial: 5
-4353
-rotation: R2 dial: 7
-4353
-rotation: L42 dial: 65
-4353
-rotation: R75 dial: 40
-4353
-rotation: R462 dial: 2
-4357
-rotation: L302 dial: 0
-4361
-rotation: R67 dial: 67
-4361
-rotation: R33 dial: 0
-4361
-rotation: R33 dial: 33
-4361
-rotation: R8 dial: 41
-4361
-rotation: R603 dial: 44
-4367
-rotation: L44 dial: 0
-4368
-rotation: R51 dial: 51
-4368
-rotation: R1 dial: 52
-4368
-rotation: R14 dial: 66
-4368
-rotation: L966 dial: 0
-4378
-rotation: L50 dial: 50
-4378
-rotation: L39 dial: 11
-4378
-rotation: L11 dial: 0
-4379
-rotation: R361 dial: 61
-4382
-rotation: R99 dial: 60
-4382
-rotation: L288 dial: 72
-4384
-rotation: L35 dial: 37
-4384
-rotation: R63 dial: 0
-4384
-rotation: L30 dial: 70
-4384
-rotation: L20 dial: 50
-4384
-rotation: L846 dial: 4
-4392
-rotation: R747 dial: 51
-4399
-rotation: L14 dial: 37
-4399
-rotation: R153 dial: 90
-4400
-rotation: L64 dial: 26
-4400
-rotation: R59 dial: 85
-4400
-rotation: R115 dial: 0
-4401
-rotation: R46 dial: 46
-4401
-rotation: R38 dial: 84
-4401
-rotation: L30 dial: 54
-4401
-rotation: L88 dial: 66
-4401
-rotation: R102 dial: 68
-4402
-rotation: L520 dial: 48
-4407
-rotation: L48 dial: 0
-4408
-rotation: R3 dial: 3
-4408
-rotation: R497 dial: 0
-4412
-rotation: R93 dial: 93
-4412
-rotation: L510 dial: 83
-4417
-rotation: R70 dial: 53
-4417
-rotation: L52 dial: 1
-4417
-rotation: R86 dial: 87
-4417
-rotation: R13 dial: 0
-4417
-rotation: R43 dial: 43
-4417
-rotation: R39 dial: 82
-4417
-rotation: R73 dial: 55
-4417
-rotation: L623 dial: 32
-4423
-rotation: R40 dial: 72
-4423
-rotation: R19 dial: 91
-4423
-rotation: R11 dial: 2
-4423
-rotation: L96 dial: 6
-4423
-rotation: R794 dial: 0
-4430
-rotation: R188 dial: 88
-4431
-rotation: L46 dial: 42
-4431
-rotation: L64 dial: 78
-4431
-rotation: L87 dial: 91
-4431
-rotation: R253 dial: 44
-4433
-rotation: R26 dial: 70
-4433
-rotation: L70 dial: 0
-4434
-rotation: R66 dial: 66
-4434
-rotation: L98 dial: 68
-4434
-rotation: R24 dial: 92
-4434
-rotation: L92 dial: 0
-4435
-rotation: R45 dial: 45
-4435
-rotation: L73 dial: 72
-4435
-rotation: L15 dial: 57
-4435
-rotation: L75 dial: 82
-4435
-rotation: R44 dial: 26
-4435
-rotation: L726 dial: 0
-4443
-rotation: L78 dial: 22
-4443
-rotation: R1 dial: 23
-4443
-rotation: R215 dial: 38
-4445
-rotation: R162 dial: 0
-4446
-rotation: R71 dial: 71
-4446
-rotation: L10 dial: 61
-4446
-rotation: R39 dial: 0
-4446
-rotation: L65 dial: 35
-4446
-rotation: L2 dial: 33
-4446
-rotation: L77 dial: 56
-4446
-rotation: R90 dial: 46
-4446
-rotation: L46 dial: 0
-4447
-rotation: L88 dial: 12
-4447
-rotation: L9 dial: 3
-4447
-rotation: R481 dial: 84
-4451
-rotation: R41 dial: 25
-4451
-rotation: L25 dial: 0
-4452
-rotation: R41 dial: 41
-4452
-rotation: L40 dial: 1
-4452
-rotation: R99 dial: 0
-4452
-rotation: L98 dial: 2
-4452
-rotation: L12 dial: 90
-4452
-rotation: L66 dial: 24
-4452
-rotation: R22 dial: 46
-4452
-rotation: L58 dial: 88
-4452
-rotation: L88 dial: 0
-4453
-rotation: R13 dial: 13
-4453
-rotation: L28 dial: 85
-4453
-rotation: L103 dial: 82
-4454
-rotation: R245 dial: 27
-4456
-rotation: R96 dial: 23
-4456
-rotation: R65 dial: 88
-4456
-rotation: R1 dial: 89
-4456
-rotation: R18 dial: 7
-4456
-rotation: R85 dial: 92
-4456
-rotation: L19 dial: 73
-4456
-rotation: R27 dial: 0
-4456
-rotation: L34 dial: 66
-4456
-rotation: L940 dial: 26
-4465
-rotation: L877 dial: 49
-4473
-rotation: R51 dial: 0
-4473
-rotation: L67 dial: 33
-4473
-rotation: L597 dial: 36
-4478
-rotation: R58 dial: 94
-4478
-rotation: L99 dial: 95
-4478
-rotation: L92 dial: 3
-4478
-rotation: L601 dial: 2
-4484
-rotation: R569 dial: 71
-4489
-rotation: L71 dial: 0
-4490
-rotation: R767 dial: 67
-4497
-rotation: L12 dial: 55
-4497
-rotation: R554 dial: 9
-4502
-rotation: R27 dial: 36
-4502
-rotation: R81 dial: 17
-4502
-rotation: R83 dial: 0
-4502
-rotation: R59 dial: 59
-4502
-rotation: L26 dial: 33
-4502
-rotation: L93 dial: 40
-4502
-rotation: L52 dial: 88
-4502
-rotation: R33 dial: 21
-4502
-rotation: L21 dial: 0
-4503
-rotation: L662 dial: 38
-4509
-rotation: L93 dial: 45
-4509
-rotation: L45 dial: 0
-4510
-rotation: L77 dial: 23
-4510
-rotation: R970 dial: 93
-4519
-rotation: L30 dial: 63
-4519
-rotation: L63 dial: 0
-4520
-rotation: R843 dial: 43
-4528
-rotation: R68 dial: 11
-4528
-rotation: L11 dial: 0
-4529
-rotation: R246 dial: 46
-4531
-rotation: L25 dial: 21
-4531
-rotation: L90 dial: 31
-4531
-rotation: L31 dial: 0
-4532
-rotation: L8 dial: 92
-4532
-rotation: L718 dial: 74
-4539
-rotation: R26 dial: 0
-4539
-rotation: L860 dial: 40
-4547
-rotation: L22 dial: 18
-4547
-rotation: R93 dial: 11
-4547
-rotation: R50 dial: 61
-4547
-rotation: R39 dial: 0
-4547
-rotation: L392 dial: 8
-4550
-rotation: R14 dial: 22
-4550
-rotation: L87 dial: 35
-4550
-rotation: R1 dial: 36
-4550
-rotation: R50 dial: 86
-4550
-rotation: L86 dial: 0
-4551
-rotation: L48 dial: 52
-4551
-rotation: L52 dial: 0
-4552
-rotation: R77 dial: 77
-4552
-rotation: R23 dial: 0
-4552
-rotation: R58 dial: 58
-4552
-rotation: R42 dial: 0
-4552
-rotation: R745 dial: 45
-4559
-rotation: L20 dial: 25
-4559
-rotation: L25 dial: 0
-4560
-rotation: R55 dial: 55
-4560
-rotation: R19 dial: 74
-4560
-rotation: L12 dial: 62
-4560
-rotation: R8 dial: 70
-4560
-rotation: L18 dial: 52
-4560
-rotation: R28 dial: 80
-4560
-rotation: L80 dial: 0
-4561
-rotation: L78 dial: 22
-4561
-rotation: L81 dial: 41
-4561
-rotation: R59 dial: 0
-4561
-rotation: R65 dial: 65
-4561
-rotation: L82 dial: 83
-4561
-rotation: L83 dial: 0
-4562
-rotation: L32 dial: 68
-4562
-rotation: L31 dial: 37
-4562
-rotation: L29 dial: 8
-4562
-rotation: R86 dial: 94
-4562
-rotation: L94 dial: 0
-4563
-rotation: R6 dial: 6
-4563
-rotation: L4 dial: 2
-4563
-rotation: L80 dial: 22
-4563
-rotation: R78 dial: 0
-4563
-rotation: R38 dial: 38
-4563
-rotation: L96 dial: 42
-4563
-rotation: R658 dial: 0
-4569
-rotation: R92 dial: 92
-4569
-rotation: R308 dial: 0
-4572
-rotation: R97 dial: 97
-4572
-rotation: R203 dial: 0
-4574
-rotation: R30 dial: 30
-4574
-rotation: R170 dial: 0
-4575
-rotation: R194 dial: 94
-4576
-rotation: R60 dial: 54
-4576
-rotation: L134 dial: 20
-4577
-rotation: L86 dial: 34
-4577
-rotation: L21 dial: 13
-4577
-rotation: R87 dial: 0
-4577
-rotation: R17 dial: 17
-4577
-rotation: L57 dial: 60
-4577
-rotation: L40 dial: 20
-4577
-rotation: R21 dial: 41
-4577
-rotation: L24 dial: 17
-4577
-rotation: R83 dial: 0
-4577
-rotation: R718 dial: 18
-4584
-rotation: L52 dial: 66
-4584
-rotation: R275 dial: 41
-4586
-rotation: L694 dial: 47
-4592
-rotation: L86 dial: 61
-4592
-rotation: R51 dial: 12
-4592
-rotation: R88 dial: 0
-4592
-rotation: L9 dial: 91
-4592
-rotation: R9 dial: 0
-4592
-rotation: L80 dial: 20
-4592
-rotation: L20 dial: 0
-4593
-rotation: R682 dial: 82
-4599
-rotation: R18 dial: 0
-4599
-rotation: R236 dial: 36
-4601
-rotation: L94 dial: 42
-4601
-rotation: L42 dial: 0
-4602
-rotation: R82 dial: 82
-4602
-rotation: R18 dial: 0
-4602
-rotation: L41 dial: 59
-4602
-rotation: R41 dial: 0
-4602
-rotation: L51 dial: 49
-4602
-rotation: L24 dial: 25
-4602
-rotation: L25 dial: 0
-4603
-rotation: R67 dial: 67
-4603
-rotation: L190 dial: 77
-4604
-rotation: L31 dial: 46
-4604
-rotation: R79 dial: 25
-4604
-rotation: L32 dial: 93
-4604
-rotation: L93 dial: 0
-4605
-rotation: R16 dial: 16
-4605
-rotation: R19 dial: 35
-4605
-rotation: L135 dial: 0
-4607
-rotation: L60 dial: 40
-4607
-rotation: L240 dial: 0
-4610
-rotation: L102 dial: 98
-4611
-rotation: R828 dial: 26
-4619
-rotation: R566 dial: 92
-4624
-rotation: L36 dial: 56
-4624
-rotation: L656 dial: 0
-4631
-rotation: R11 dial: 11
-4631
-rotation: L62 dial: 49
-4631
-rotation: R94 dial: 43
-4631
-rotation: R64 dial: 7
-4631
-rotation: L21 dial: 86
-4631
-rotation: R44 dial: 30
-4631
-rotation: R67 dial: 97
-4631
-rotation: L97 dial: 0
-4632
-rotation: L658 dial: 42
-4638
-rotation: L11 dial: 31
-4638
-rotation: L162 dial: 69
-4639
-rotation: L69 dial: 0
-4640
-rotation: L557 dial: 43
-4645
-rotation: L30 dial: 13
-4645
-rotation: L57 dial: 56
-4645
-rotation: R483 dial: 39
-4649
-rotation: R605 dial: 44
-4655
-rotation: L44 dial: 0
-4656
-rotation: R22 dial: 22
-4656
-rotation: L622 dial: 0
-4663
-rotation: L686 dial: 14
-4669
-rotation: L14 dial: 0
-4670
-rotation: R97 dial: 97
-4670
-rotation: L60 dial: 37
-4670
-rotation: L53 dial: 84
-4670
-rotation: L52 dial: 32
-4670
-rotation: R974 dial: 6
-4679
-rotation: L78 dial: 28
-4679
-rotation: L680 dial: 48
-4685
-rotation: L48 dial: 0
-4686
-rotation: L31 dial: 69
-4686
-rotation: R731 dial: 0
-4693
-rotation: L12 dial: 88
-4693
-rotation: L50 dial: 38
-4693
-rotation: R62 dial: 0
-4693
-rotation: R55 dial: 55
-4693
-rotation: L31 dial: 24
-4693
-rotation: L99 dial: 25
-4693
-rotation: L732 dial: 93
-4700
-rotation: L37 dial: 56
-4700
-rotation: R616 dial: 72
-4706
-rotation: R17 dial: 89
-4706
-rotation: R28 dial: 17
-4706
-rotation: R53 dial: 70
-4706
-rotation: L56 dial: 14
-4706
-rotation: R7 dial: 21
-4706
-rotation: L13 dial: 8
-4706
-rotation: R53 dial: 61
-4706
-rotation: L61 dial: 0
-4707
-rotation: L29 dial: 71
-4707
-rotation: L47 dial: 24
-4707
-rotation: R76 dial: 0
-4707
-rotation: R55 dial: 55
-4707
-rotation: L39 dial: 16
-4707
-rotation: R90 dial: 6
-4707
-rotation: R81 dial: 87
-4707
-rotation: L4 dial: 83
-4707
-rotation: L452 dial: 31
-4711
-rotation: R18 dial: 49
-4711
-rotation: L49 dial: 0
-4712
-rotation: L996 dial: 4
-4721
-rotation: R94 dial: 98
-4721
-rotation: R216 dial: 14
-4723
-rotation: L924 dial: 90
-4732
-rotation: L90 dial: 0
-4733
-rotation: L65 dial: 35
-4733
-rotation: L191 dial: 44
-4734
-rotation: L7 dial: 37
-4734
-rotation: L90 dial: 47
-4734
-rotation: L47 dial: 0
-4735
-rotation: R23 dial: 23
-4735
-rotation: R77 dial: 0
-4735
-rotation: L204 dial: 96
-4737
-rotation: R69 dial: 65
-4737
-rotation: L65 dial: 0
-4738
-rotation: L89 dial: 11
-4738
-rotation: L54 dial: 57
-4738
-rotation: R1 dial: 58
-4738
-rotation: R42 dial: 0
-4738
-rotation: L66 dial: 34
-4738
-rotation: R79 dial: 13
-4738
-rotation: R87 dial: 0
-4738
-rotation: R705 dial: 5
-4745
-rotation: R765 dial: 70
-4752
-rotation: L70 dial: 0
-4753
-rotation: R62 dial: 62
-4753
-rotation: L32 dial: 30
-4753
-rotation: L80 dial: 50
-4753
-rotation: R91 dial: 41
-4753
-rotation: R44 dial: 85
-4753
-rotation: L18 dial: 67
-4753
-rotation: L176 dial: 91
-4754
-rotation: R72 dial: 63
-4754
-rotation: L7 dial: 56
-4754
-rotation: L48 dial: 8
-4754
-rotation: R47 dial: 55
-4754
-rotation: L74 dial: 81
-4754
-rotation: L34 dial: 47
-4754
-rotation: R92 dial: 39
-4754
-rotation: R61 dial: 0
-4754
-rotation: R96 dial: 96
-4754
-rotation: L79 dial: 17
-4754
-rotation: R43 dial: 60
-4754
-rotation: L73 dial: 87
-4754
-rotation: R31 dial: 18
-4754
-rotation: L59 dial: 59
-4754
-rotation: L28 dial: 31
-4754
-rotation: R88 dial: 19
-4754
-rotation: L55 dial: 64
-4754
-rotation: R51 dial: 15
-4754
-rotation: R15 dial: 30
-4754
-rotation: R31 dial: 61
-4754
-rotation: L5 dial: 56
-4754
-rotation: L19 dial: 37
-4754
-rotation: R34 dial: 71
-4754
-rotation: R29 dial: 0
-4754
-rotation: L92 dial: 8
-4754
-rotation: R82 dial: 90
-4754
-rotation: L90 dial: 0
-4755
-rotation: L19 dial: 81
-4755
-rotation: L71 dial: 10
-4755
-rotation: R12 dial: 22
-4755
-rotation: L45 dial: 77
-4755
-rotation: L77 dial: 0
-4756
-rotation: L65 dial: 35
-4756
-rotation: R65 dial: 0
-4756
-rotation: R37 dial: 37
-4756
-rotation: R33 dial: 70
-4756
-rotation: L81 dial: 89
-4756
-rotation: R46 dial: 35
-4756
-rotation: R38 dial: 73
-4756
-rotation: L92 dial: 81
-4756
-rotation: R34 dial: 15
-4756
-rotation: L26 dial: 89
-4756
-rotation: L89 dial: 0
-4757
-rotation: L24 dial: 76
-4757
-rotation: R22 dial: 98
-4757
-rotation: R62 dial: 60
-4757
-rotation: R3 dial: 63
-4757
-rotation: R94 dial: 57
-4757
-rotation: R88 dial: 45
-4757
-rotation: L14 dial: 31
-4757
-rotation: L14 dial: 17
-4757
-rotation: R40 dial: 57
-4757
-rotation: R27 dial: 84
-4757
-rotation: L35 dial: 49
-4757
-rotation: L47 dial: 2
-4757
-rotation: L24 dial: 78
-4757
-rotation: R3 dial: 81
-4757
-rotation: L32 dial: 49
-4757
-rotation: R33 dial: 82
-4757
-rotation: R4 dial: 86
-4757
-rotation: L33 dial: 53
-4757
-rotation: R49 dial: 2
-4757
-rotation: L47 dial: 55
-4757
-rotation: R31 dial: 86
-4757
-rotation: R43 dial: 29
-4757
-rotation: R11 dial: 40
-4757
-rotation: L12 dial: 28
-4757
-rotation: L18 dial: 10
-4757
-rotation: R15 dial: 25
-4757
-rotation: L18 dial: 7
-4757
-rotation: L22 dial: 85
-4757
-rotation: L43 dial: 42
-4757
-rotation: L7 dial: 35
-4757
-rotation: L8 dial: 27
-4757
-rotation: R6 dial: 33
-4757
-rotation: L14 dial: 19
-4757
-rotation: L46 dial: 73
-4757
-rotation: R49 dial: 22
-4757
-rotation: R5 dial: 27
-4757
-rotation: R32 dial: 59
-4757
-rotation: R38 dial: 97
-4757
-rotation: L45 dial: 52
-4757
-rotation: R22 dial: 74
-4757
-rotation: L1 dial: 73
-4757
-rotation: R11 dial: 84
-4757
-rotation: L22 dial: 62
-4757
-rotation: R49 dial: 11
-4757
-rotation: R28 dial: 39
-4757
-rotation: R41 dial: 80
-4757
-rotation: R12 dial: 92
-4757
-rotation: R25 dial: 17
-4757
-rotation: R3 dial: 20
-4757
-rotation: R22 dial: 42
-4757
-rotation: R25 dial: 67
-4757
-rotation: L26 dial: 41
-4757
-rotation: R45 dial: 86
-4757
-rotation: R22 dial: 8
-4757
-rotation: L43 dial: 65
-4757
-rotation: R9 dial: 74
-4757
-rotation: R48 dial: 22
-4757
-rotation: R1 dial: 23
-4757
+46 + 50
+12 + 84
+1 + 84
+12 + 85
+41 + 97
+10 + 38
+45 + 3
+32 + 3
+6 + 35
+31 + 41
+46 + 72
+33 + 67
+19 + 67
+38 + 86
+32 + 92
+39 + 92
+14 + 17
+33 + 84
+35 + 49
+14 + 49
+20 + 63
+49 + 34
+37 + 34
+25 + 46
+26 + 46
+37 + 35
+30 + 5
+25 + 5
+2 + 28
+43 + 28
+16 + 71
+26 + 61
+30 + 61
+9 + 91
+36 + 64
+38 + 64
+37 + 65
+41 + 65
+5 + 6
+39 + 72
+41 + 72
+9 + 13
+43 + 79
+27 + 52
+22 + 52
+28 + 74
+49 + 2
+33 + 18
+83 + 18
+50 + 50
+19 + 81
+74 + 81
+28 + 55
+60 + 23
+34 + 89
+84 + 89
+65 + 73
+96 + 42
+95 + 47
+36 + 11
+7 + 11
+43 + 18
+46 + 15
+7 + 15
+13 + 87
+80 + 87
+72 + 95
+12 + 83
+23 + 60
+24 + 76
+69 + 76
+55 + 45
+14 + 60
+69 + 91
+49 + 42
+1 + 41
+40 + 18
+51 + 18
+56 + 13
+87 + 13
+70 + 30
+80 + 30
+55 + 10
+35 + 65
+99 + 5
+53 + 47
+27 + 47
+97 + 77
+51 + 26
+88 + 38
+69 + 38
+17 + 7
+66 + 24
+81 + 9
+91 + 9
+13 + 87
+94 + 87
+19 + 81
+82 + 18
+26 + 92
+40 + 92
+59 + 80
+30 + 9
+6 + 70
+34 + 36
+12 + 24
+93 + 7
+62 + 38
+66 + 34
+45 + 34
+24 + 55
+14 + 55
+31 + 69
+19 + 79
+90 + 98
+20 + 88
+43 + 65
+26 + 39
+61 + 39
+63 + 37
+15 + 22
+37 + 63
+85 + 78
+52 + 78
+70 + 30
+93 + 17
+4 + 36
+79 + 61
+55 + 6
+56 + 6
+40 + 22
+11 + 89
+9 + 89
+82 + 16
+97 + 19
+94 + 19
+58 + 55
+53 + 95
+73 + 75
+25 + 50
+34 + 50
+62 + 22
+89 + 33
+55 + 45
+61 + 84
+56 + 84
+81 + 40
+54 + 21
+47 + 75
+66 + 56
+46 + 56
+42 + 60
+66 + 94
+89 + 80
+58 + 69
+25 + 27
+62 + 90
+76 + 23
+39 + 61
+21 + 59
+41 + 59
+85 + 62
+71 + 76
+40 + 36
+80 + 56
+40 + 16
+27 + 16
+57 + 43
+36 + 64
+31 + 33
+95 + 38
+85 + 53
+85 + 68
+32 + 68
+37 + 63
+56 + 63
+92 + 27
+94 + 27
+74 + 47
+59 + 88
+11 + 88
+1 + 99
+18 + 25
+12 + 25
+63 + 37
+20 + 80
+96 + 91
+9 + 91
+69 + 31
+64 + 67
+70 + 67
+98 + 37
+38 + 97
+85 + 97
+26 + 56
+6 + 50
+53 + 50
+97 + 3
+81 + 19
+43 + 76
+70 + 6
+86 + 20
+11 + 9
+25 + 84
+41 + 84
+8 + 17
+83 + 17
+67 + 68
+90 + 78
+35 + 65
+6 + 94
+40 + 60
+84 + 67
+38 + 67
+43 + 62
+72 + 90
+88 + 90
+87 + 91
+9 + 91
+37 + 63
+37 + 63
+67 + 33
+1 + 33
+15 + 19
+81 + 19
+58 + 42
+31 + 42
+2 + 73
+1 + 74
+61 + 13
+38 + 13
+49 + 51
+72 + 28
+72 + 28
+62 + 78
+19 + 81
+48 + 6
+77 + 29
+71 + 29
+90 + 10
+96 + 57
+43 + 57
+55 + 44
+4 + 44
+52 + 48
+7 + 93
+45 + 55
+18 + 82
+49 + 51
+70 + 81
+50 + 81
+69 + 31
+65 + 35
+28 + 7
+99 + 7
+51 + 6
+43 + 57
+19 + 51
+45 + 51
+30 + 66
+34 + 66
+12 + 50
+47 + 90
+41 + 96
+54 + 98
+65 + 33
+36 + 33
+93 + 90
+7 + 93
+7 + 93
+2 + 98
+2 + 98
+82 + 5
+26 + 61
+39 + 61
+85 + 95
+89 + 11
+89 + 11
+25 + 86
+14 + 86
+53 + 47
+18 + 29
+70 + 29
+44 + 99
+32 + 11
+86 + 25
+87 + 25
+33 + 79
+21 + 79
+83 + 17
+81 + 19
+70 + 49
+40 + 9
+11 + 98
+93 + 5
+51 + 49
+61 + 39
+57 + 82
+18 + 82
+53 + 62
+85 + 15
+17 + 23
+6 + 23
+49 + 80
+43 + 37
+63 + 37
+49 + 51
+96 + 51
+31 + 16
+52 + 16
+80 + 88
+71 + 17
+44 + 73
+27 + 73
+85 + 55
+45 + 55
+25 + 75
+91 + 84
+55 + 88
+49 + 39
+93 + 39
+38 + 94
+6 + 94
+47 + 53
+1 + 52
+82 + 70
+32 + 70
+23 + 77
+48 + 77
+94 + 25
+18 + 19
+63 + 74
+26 + 48
+44 + 4
+93 + 7
+30 + 78
+71 + 37
+51 + 49
+79 + 70
+58 + 12
+76 + 12
+10 + 78
+22 + 78
+99 + 30
+30 + 99
+5 + 99
+5 + 95
+63 + 37
+81 + 56
+44 + 56
+36 + 64
+91 + 73
+12 + 73
+15 + 85
+89 + 38
+86 + 41
+59 + 41
+27 + 73
+63 + 73
+64 + 36
+33 + 67
+64 + 27
+30 + 91
+79 + 21
+95 + 5
+59 + 46
+21 + 90
+15 + 90
+1 + 5
+77 + 23
+85 + 23
+3 + 5
+54 + 46
+54 + 46
+64 + 36
+85 + 51
+73 + 51
+65 + 59
+41 + 59
+46 + 83
+17 + 83
+62 + 38
+82 + 56
+32 + 56
+74 + 88
+26 + 62
+57 + 31
+23 + 8
+10 + 98
+34 + 98
+68 + 32
+37 + 63
+33 + 63
+15 + 81
+97 + 84
+40 + 44
+58 + 86
+28 + 58
+9 + 49
+27 + 22
+37 + 22
+8 + 59
+11 + 67
+22 + 78
+73 + 27
+94 + 6
+21 + 6
+35 + 92
+85 + 48
+52 + 48
+65 + 52
+9 + 52
+39 + 61
+3 + 97
+63 + 97
+83 + 60
+41 + 43
+56 + 28
+10 + 28
+62 + 38
+70 + 30
+22 + 8
+57 + 8
+35 + 30
+11 + 89
+49 + 89
+5 + 33
+67 + 33
+46 + 94
+23 + 77
+12 + 88
+15 + 73
+27 + 73
+30 + 74
+16 + 58
+26 + 32
+68 + 32
+50 + 50
+56 + 94
+6 + 94
+30 + 39
+98 + 71
+53 + 75
+84 + 44
+56 + 44
+14 + 86
+57 + 98
+4 + 98
+98 + 2
+30 + 70
+20 + 70
+10 + 90
+5 + 98
+56 + 3
+7 + 59
+34 + 66
+7 + 93
+7 + 93
+19 + 81
+92 + 81
+42 + 31
+43 + 31
+19 + 55
+3 + 55
+27 + 31
+16 + 84
+17 + 84
+48 + 53
+92 + 53
+11 + 34
+32 + 34
+12 + 54
+64 + 90
+10 + 90
+86 + 14
+27 + 73
+16 + 73
+12 + 89
+99 + 1
+83 + 17
+7 + 10
+90 + 10
+82 + 18
+5 + 13
+83 + 13
+30 + 96
+51 + 49
+94 + 55
+19 + 55
+7 + 93
+99 + 1
+44 + 57
+68 + 89
+72 + 17
+83 + 17
+36 + 64
+76 + 88
+28 + 60
+89 + 60
+35 + 14
+44 + 70
+50 + 20
+78 + 42
+45 + 97
+77 + 97
+78 + 74
+73 + 27
+73 + 27
+34 + 27
+32 + 29
+57 + 29
+43 + 57
+4 + 53
+28 + 25
+75 + 25
+4 + 96
+98 + 96
+57 + 94
+38 + 17
+83 + 17
+95 + 65
+40 + 60
+89 + 11
+16 + 95
+44 + 51
+41 + 10
+23 + 87
+8 + 57
+98 + 57
+36 + 52
+40 + 88
+72 + 56
+44 + 56
+20 + 48
+78 + 24
+96 + 24
+62 + 20
+77 + 5
+17 + 46
+3 + 97
+10 + 97
+93 + 7
+78 + 22
+59 + 63
+5 + 63
+32 + 68
+91 + 9
+34 + 75
+25 + 75
+85 + 15
+15 + 15
+78 + 52
+79 + 73
+69 + 73
+58 + 42
+12 + 88
+45 + 94
+91 + 48
+47 + 48
+63 + 32
+68 + 32
+59 + 41
+97 + 44
+60 + 44
+64 + 4
+13 + 87
+92 + 67
+1 + 59
+42 + 60
+4 + 3
+90 + 7
+13 + 84
+16 + 84
+6 + 89
+26 + 74
+91 + 83
+17 + 83
+12 + 88
+76 + 81
+43 + 57
+84 + 16
+84 + 16
+50 + 46
+6 + 46
+15 + 37
+11 + 26
+60 + 66
+32 + 68
+68 + 68
+40 + 60
+53 + 47
+73 + 47
+15 + 5
+71 + 34
+84 + 34
+17 + 18
+66 + 35
+76 + 1
+78 + 22
+2 + 20
+32 + 68
+41 + 68
+28 + 81
+23 + 58
+42 + 58
+97 + 3
+35 + 3
+7 + 31
+81 + 31
+88 + 12
+79 + 58
+42 + 37
+68 + 32
+68 + 32
+42 + 59
+71 + 59
+72 + 30
+95 + 2
+53 + 44
+56 + 44
+48 + 52
+51 + 49
+30 + 70
+77 + 48
+52 + 48
+28 + 65
+76 + 64
+46 + 40
+59 + 86
+69 + 45
+45 + 14
+21 + 59
+51 + 80
+16 + 15
+24 + 91
+80 + 11
+1 + 11
+88 + 12
+30 + 55
+22 + 55
+39 + 38
+75 + 25
+75 + 25
+74 + 26
+86 + 40
+1 + 99
+1 + 99
+61 + 39
+72 + 67
+46 + 54
+4 + 85
+15 + 85
+63 + 37
+67 + 37
+62 + 4
+34 + 66
+95 + 12
+93 + 7
+95 + 41
+3 + 38
+77 + 38
+29 + 15
+71 + 44
+81 + 19
+53 + 19
+28 + 72
+20 + 80
+98 + 2
+98 + 2
+66 + 34
+51 + 34
+15 + 85
+58 + 47
+28 + 19
+82 + 19
+45 + 6
+14 + 86
+40 + 86
+53 + 73
+50 + 50
+80 + 11
+12 + 91
+33 + 3
+12 + 24
+89 + 35
+30 + 35
+60 + 65
+75 + 25
+4 + 96
+66 + 30
+22 + 30
+68 + 52
+56 + 64
+93 + 71
+11 + 60
+40 + 60
+26 + 74
+12 + 74
+36 + 50
+51 + 50
+59 + 42
+65 + 42
+93 + 7
+37 + 63
+62 + 50
+92 + 50
+20 + 42
+38 + 62
+13 + 87
+34 + 92
+18 + 26
+96 + 48
+52 + 48
+72 + 28
+19 + 28
+94 + 47
+67 + 46
+54 + 46
+41 + 78
+22 + 78
+84 + 80
+22 + 58
+14 + 42
+84 + 42
+94 + 32
+85 + 47
+49 + 47
+95 + 42
+63 + 37
+5 + 95
+98 + 95
+42 + 51
+49 + 51
+36 + 64
+10 + 54
+47 + 7
+27 + 7
+66 + 34
+48 + 52
+48 + 52
+45 + 34
+67 + 79
+54 + 46
+98 + 2
+57 + 45
+66 + 79
+21 + 79
+12 + 88
+77 + 11
+74 + 37
+63 + 37
+98 + 66
+29 + 35
+20 + 35
+53 + 81
+24 + 76
+26 + 76
+21 + 2
+30 + 93
+43 + 50
+29 + 21
+21 + 21
+23 + 19
+59 + 41
+57 + 41
+3 + 95
+68 + 11
+3 + 98
+2 + 98
+5 + 95
+40 + 55
+10 + 45
+79 + 66
+10 + 90
+66 + 34
+8 + 26
+44 + 82
+6 + 82
+31 + 57
+43 + 57
+86 + 14
+38 + 41
+59 + 41
+83 + 81
+94 + 70
+3 + 67
+99 + 68
+41 + 27
+92 + 27
+23 + 19
+51 + 91
+77 + 91
+32 + 68
+64 + 36
+99 + 37
+8 + 29
+85 + 15
+97 + 15
+49 + 12
+56 + 44
+32 + 44
+36 + 64
+36 + 64
+26 + 74
+25 + 75
+67 + 75
+49 + 93
+7 + 93
+12 + 39
+83 + 56
+9 + 47
+77 + 70
+62 + 8
+92 + 8
+73 + 27
+6 + 21
+19 + 21
+55 + 85
+70 + 85
+72 + 83
+38 + 62
+58 + 4
+92 + 8
+92 + 8
+27 + 54
+76 + 5
+7 + 5
+49 + 12
+9 + 52
+38 + 52
+19 + 90
+48 + 9
+88 + 12
+88 + 12
+76 + 24
+72 + 24
+22 + 96
+97 + 18
+22 + 93
+96 + 93
+70 + 19
+81 + 19
+37 + 63
+33 + 30
+26 + 30
+43 + 13
+87 + 13
+55 + 12
+7 + 12
+73 + 46
+54 + 46
+81 + 17
+41 + 57
+42 + 7
+93 + 7
+32 + 25
+65 + 57
+48 + 74
+99 + 75
+96 + 79
+79 + 93
+30 + 72
+83 + 19
+36 + 83
+22 + 61
+29 + 32
+45 + 32
+25 + 52
+37 + 52
+11 + 89
+43 + 72
+28 + 72
+28 + 99
+19 + 27
+28 + 46
+26 + 74
+76 + 24
+50 + 61
+27 + 84
+16 + 84
+73 + 57
+68 + 57
+72 + 25
+11 + 86
+47 + 86
+12 + 21
+56 + 44
+41 + 3
+7 + 3
+11 + 89
+25 + 67
+80 + 92
+38 + 72
+17 + 93
+85 + 93
+61 + 78
+95 + 39
+66 + 34
+19 + 81
+61 + 81
+2 + 40
+60 + 40
+89 + 11
+71 + 11
+19 + 82
+20 + 1
+86 + 14
+47 + 14
+39 + 61
+14 + 71
+15 + 85
+26 + 74
+84 + 74
+51 + 49
+99 + 1
+65 + 35
+47 + 53
+21 + 32
+79 + 21
+29 + 92
+34 + 58
+96 + 58
+2 + 63
+44 + 21
+81 + 21
+82 + 2
+78 + 6
+72 + 28
+69 + 28
+3 + 97
+19 + 81
+19 + 81
+73 + 68
+65 + 68
+20 + 33
+69 + 84
+90 + 84
+93 + 74
+6 + 67
+12 + 73
+9 + 76
+84 + 92
+89 + 3
+97 + 3
+88 + 6
+21 + 79
+33 + 11
+39 + 5
+12 + 5
+90 + 27
+73 + 27
+75 + 25
+87 + 38
+65 + 38
+36 + 67
+96 + 70
+88 + 82
+89 + 93
+6 + 93
+82 + 71
+9 + 44
+33 + 11
+37 + 63
+23 + 63
+72 + 14
+86 + 14
+33 + 16
+72 + 77
+67 + 10
+90 + 10
+42 + 58
+4 + 58
+35 + 62
+9 + 97
+94 + 6
+4 + 96
+36 + 64
+31 + 64
+20 + 95
+37 + 15
+63 + 37
+40 + 97
+88 + 9
+88 + 9
+82 + 15
+92 + 15
+27 + 35
+51 + 62
+87 + 13
+29 + 45
+89 + 11
+62 + 38
+94 + 38
+37 + 95
+14 + 45
+41 + 59
+55 + 45
+59 + 42
+38 + 42
+30 + 50
+50 + 50
+66 + 9
+90 + 9
+56 + 43
+99 + 43
+88 + 54
+29 + 54
+17 + 83
+21 + 79
+21 + 79
+68 + 46
+13 + 14
+49 + 27
+24 + 76
+7 + 93
+93 + 7
+81 + 7
+94 + 94
+66 + 28
+26 + 2
+40 + 2
+58 + 42
+18 + 23
+59 + 41
+46 + 97
+63 + 97
+81 + 79
+21 + 79
+62 + 38
+62 + 38
+66 + 14
+45 + 14
+9 + 91
+68 + 32
+58 + 32
+94 + 96
+50 + 96
+18 + 46
+35 + 29
+73 + 27
+81 + 27
+12 + 88
+77 + 96
+81 + 96
+97 + 77
+42 + 32
+17 + 32
+1 + 49
+94 + 56
+48 + 52
+57 + 95
+5 + 95
+9 + 91
+20 + 91
+63 + 48
+56 + 92
+24 + 68
+22 + 78
+40 + 38
+62 + 38
+70 + 30
+51 + 49
+33 + 49
+60 + 15
+70 + 45
+3 + 45
+61 + 87
+13 + 87
+8 + 92
+37 + 63
+37 + 63
+69 + 31
+34 + 31
+35 + 65
+33 + 67
+57 + 43
+44 + 72
+3 + 25
+72 + 53
+73 + 80
+26 + 74
+39 + 35
+81 + 54
+96 + 4
+85 + 19
+50 + 19
+58 + 11
+27 + 84
+16 + 84
+84 + 16
+12 + 16
+72 + 28
+99 + 1
+30 + 1
+70 + 31
+99 + 1
+83 + 17
+83 + 17
+82 + 18
+14 + 4
+96 + 4
+77 + 66
+93 + 66
+41 + 59
+94 + 6
+28 + 6
+66 + 34
+77 + 23
+35 + 65
+41 + 24
+98 + 24
+3 + 19
+88 + 31
+18 + 31
+34 + 49
+82 + 83
+46 + 65
+14 + 86
+5 + 81
+53 + 82
+5 + 95
+44 + 51
+37 + 14
+64 + 50
+17 + 33
+87 + 46
+24 + 76
+99 + 1
+63 + 38
+62 + 38
+65 + 35
+65 + 70
+24 + 46
+30 + 70
+63 + 37
+24 + 13
+87 + 13
+71 + 29
+71 + 29
+94 + 6
+36 + 70
+32 + 68
+77 + 91
+62 + 29
+17 + 83
+25 + 83
+32 + 76
+96 + 76
+16 + 77
+7 + 93
+51 + 49
+45 + 49
+6 + 94
+32 + 68
+77 + 91
+9 + 91
+5 + 95
+59 + 61
+18 + 43
+32 + 11
+29 + 82
+23 + 59
+41 + 59
+69 + 31
+12 + 19
+22 + 19
+67 + 74
+50 + 24
+76 + 24
+73 + 27
+62 + 21
+56 + 65
+59 + 65
+60 + 24
+13 + 84
+54 + 70
+84 + 16
+21 + 57
+22 + 78
+57 + 43
+71 + 43
+86 + 14
+16 + 77
+47 + 77
+81 + 24
+23 + 82
+18 + 82
+97 + 32
+28 + 29
+60 + 57
+58 + 59
+73 + 59
+26 + 6
+21 + 85
+76 + 85
+86 + 75
+29 + 75
+52 + 48
+10 + 48
+87 + 58
+55 + 45
+76 + 79
+26 + 53
+35 + 18
+82 + 18
+85 + 15
+34 + 44
+27 + 17
+8 + 9
+26 + 9
+7 + 93
+62 + 48
+84 + 10
+89 + 7
+29 + 78
+2 + 78
+59 + 41
+77 + 64
+11 + 64
+25 + 75
+37 + 19
+84 + 19
+97 + 3
+25 + 75
+79 + 96
+4 + 96
+96 + 92
+67 + 21
+42 + 21
+46 + 63
+28 + 9
+93 + 34
+19 + 27
+84 + 46
+70 + 30
+56 + 44
+89 + 44
+74 + 59
+1 + 58
+42 + 58
+72 + 28
+72 + 28
+9 + 91
+45 + 91
+15 + 36
+49 + 51
+92 + 8
+42 + 58
+34 + 70
+17 + 4
+94 + 21
+5 + 15
+4 + 20
+82 + 24
+85 + 21
+62 + 59
+41 + 59
+63 + 37
+50 + 50
+17 + 50
+41 + 67
+92 + 8
+5 + 95
+63 + 37
+63 + 37
+41 + 82
+55 + 82
+1 + 36
+40 + 96
+14 + 82
+87 + 95
+21 + 74
+24 + 74
+49 + 98
+12 + 47
+28 + 72
+28 + 72
+44 + 56
+79 + 56
+90 + 35
+75 + 25
+46 + 54
+64 + 90
+14 + 76
+97 + 76
+55 + 18
+90 + 18
+20 + 88
+12 + 88
+1 + 78
+99 + 73
+1 + 72
+2 + 72
+19 + 55
+72 + 55
+8 + 27
+78 + 57
+36 + 21
+87 + 21
+23 + 85
+23 + 85
+90 + 57
+66 + 47
+39 + 13
+53 + 52
+90 + 10
+6 + 4
+76 + 28
+31 + 28
+54 + 59
+65 + 78
+22 + 78
+92 + 8
+75 + 33
+61 + 72
+82 + 90
+97 + 64
+57 + 4
+44 + 4
+88 + 60
+94 + 66
+79 + 66
+10 + 35
+13 + 35
+56 + 48
+12 + 4
+84 + 16
+75 + 84
+20 + 80
+18 + 82
+1 + 81
+67 + 14
+86 + 14
+97 + 3
+97 + 3
+99 + 11
+89 + 11
+19 + 81
+77 + 23
+35 + 65
+82 + 65
+63 + 37
+57 + 43
+62 + 38
+52 + 36
+9 + 79
+21 + 79
+73 + 92
+53 + 65
+37 + 81
+19 + 81
+65 + 21
+21 + 65
+92 + 65
+52 + 48
+86 + 48
+72 + 34
+12 + 6
+58 + 18
+9 + 67
+6 + 61
+39 + 61
+52 + 59
+95 + 59
+95 + 54
+12 + 37
+33 + 37
+30 + 70
+41 + 53
+10 + 94
+96 + 4
+87 + 13
+33 + 67
+90 + 77
+89 + 11
+43 + 51
+45 + 49
+92 + 57
+86 + 14
+82 + 32
+29 + 3
+26 + 77
+1 + 77
+7 + 78
+94 + 85
+90 + 89
+55 + 45
+3 + 42
+62 + 80
+20 + 80
+64 + 36
+14 + 86
+62 + 86
+42 + 6
+27 + 79
+56 + 23
+50 + 73
+27 + 73
+47 + 53
+32 + 53
+11 + 74
+64 + 74
+41 + 59
+18 + 59
+67 + 77
+16 + 28
+51 + 49
+64 + 85
+15 + 85
+98 + 59
+5 + 54
+81 + 54
+23 + 77
+58 + 77
+6 + 35
+88 + 41
+79 + 29
+92 + 8
+99 + 1
+94 + 7
+24 + 83
+58 + 25
+20 + 5
+63 + 42
+42 + 53
+92 + 53
+99 + 46
+85 + 61
+62 + 61
+23 + 77
+82 + 77
+41 + 59
+21 + 79
+43 + 77
+30 + 47
+8 + 47
+45 + 55
+3 + 97
+3 + 97
+66 + 34
+9 + 27
+93 + 36
+61 + 97
+32 + 82
+29 + 14
+57 + 43
+13 + 87
+23 + 62
+8 + 54
+46 + 54
+23 + 77
+21 + 77
+46 + 98
+54 + 44
+2 + 98
+34 + 66
+75 + 91
+9 + 91
+29 + 26
+30 + 96
+93 + 96
+84 + 89
+66 + 73
+40 + 99
+10 + 99
+91 + 9
+10 + 90
+97 + 90
+46 + 87
+2 + 98
+60 + 38
+93 + 45
+27 + 73
+90 + 10
+90 + 10
+76 + 24
+55 + 69
+31 + 69
+2 + 98
+71 + 41
+22 + 78
+98 + 37
+26 + 35
+90 + 10
+66 + 34
+66 + 34
+48 + 52
+82 + 52
+41 + 93
+52 + 48
+52 + 48
+88 + 87
+38 + 87
+62 + 63
+37 + 63
+71 + 56
+21 + 6
+19 + 6
+75 + 25
+17 + 75
+56 + 44
+95 + 5
+40 + 60
+52 + 8
+41 + 8
+43 + 49
+78 + 92
+13 + 57
+64 + 57
+73 + 21
+7 + 54
+46 + 54
+42 + 58
+6 + 52
+15 + 37
+63 + 37
+12 + 88
+3 + 88
+26 + 65
+35 + 65
+15 + 85
+15 + 85
+29 + 58
+54 + 4
+95 + 9
+5 + 95
+23 + 95
+38 + 18
+18 + 38
+1 + 38
+61 + 39
+20 + 80
+20 + 80
+61 + 11
+25 + 47
+78 + 47
+17 + 25
+43 + 99
+32 + 67
+64 + 3
+72 + 3
+41 + 59
+94 + 59
+47 + 53
+11 + 89
+87 + 13
+59 + 54
+46 + 54
+76 + 51
+48 + 51
+1 + 99
+68 + 32
+68 + 32
+54 + 46
+76 + 46
+52 + 48
+53 + 95
+6 + 95
+99 + 1
+82 + 18
+82 + 18
+13 + 87
+36 + 6
+78 + 42
+62 + 38
+62 + 38
+66 + 34
+51 + 49
+65 + 35
+65 + 35
+21 + 79
+62 + 17
+32 + 17
+70 + 79
+98 + 79
+23 + 54
+43 + 11
+89 + 11
+47 + 53
+59 + 41
+12 + 41
+45 + 40
+82 + 58
+27 + 58
+58 + 27
+97 + 30
+83 + 47
+53 + 47
+62 + 59
+26 + 59
+15 + 85
+89 + 11
+30 + 81
+65 + 81
+70 + 46
+89 + 53
+88 + 65
+35 + 65
+76 + 24
+38 + 83
+21 + 79
+22 + 79
+60 + 41
+53 + 41
+13 + 81
+33 + 36
+64 + 36
+64 + 25
+64 + 25
+11 + 89
+96 + 15
+35 + 76
+85 + 91
+9 + 91
+29 + 71
+61 + 10
+83 + 27
+36 + 27
+14 + 49
+64 + 85
+15 + 85
+4 + 12
+8 + 4
+11 + 10
+90 + 10
+23 + 77
+23 + 77
+46 + 30
+45 + 85
+15 + 85
+65 + 35
+7 + 35
+2 + 40
+48 + 92
+54 + 46
+33 + 46
+53 + 26
+41 + 26
+33 + 67
+69 + 33
+33 + 33
+20 + 80
+90 + 80
+20 + 70
+10 + 90
+93 + 7
+56 + 51
+63 + 88
+57 + 31
+57 + 31
+41 + 88
+10 + 29
+61 + 39
+65 + 35
+98 + 35
+25 + 33
+41 + 58
+57 + 42
+82 + 42
+5 + 52
+24 + 52
+85 + 76
+24 + 37
+80 + 57
+12 + 57
+28 + 69
+4 + 96
+12 + 96
+41 + 8
+5 + 95
+31 + 69
+8 + 61
+88 + 61
+92 + 49
+16 + 41
+92 + 8
+71 + 8
+52 + 48
+45 + 48
+45 + 93
+61 + 22
+78 + 22
+41 + 59
+53 + 47
+80 + 20
+23 + 77
+89 + 77
+34 + 66
+23 + 77
+23 + 77
+99 + 1
+75 + 1
+50 + 76
+40 + 26
+9 + 66
+7 + 68
+36 + 68
+56 + 4
+40 + 60
+88 + 90
+9 + 78
+13 + 87
+38 + 62
+38 + 62
+76 + 20
+2 + 96
+2 + 98
+38 + 94
+14 + 77
+94 + 91
+8 + 92
+58 + 92
+2 + 50
+25 + 52
+23 + 77
+32 + 54
+85 + 54
+3 + 36
+91 + 45
+27 + 75
+50 + 52
+9 + 52
+32 + 68
+94 + 68
+33 + 9
+47 + 9
+91 + 9
+13 + 87
+88 + 12
+88 + 12
+94 + 6
+36 + 70
+71 + 70
+82 + 41
+77 + 23
+5 + 19
+15 + 19
+90 + 79
+18 + 79
+14 + 83
+92 + 91
+43 + 48
+52 + 48
+75 + 66
+26 + 15
+18 + 82
+46 + 82
+66 + 28
+24 + 94
+54 + 37
+84 + 53
+2 + 51
+34 + 51
+82 + 85
+85 + 82
+6 + 76
+48 + 28
+92 + 8
+16 + 88
+76 + 4
+32 + 80
+87 + 25
+75 + 25
+22 + 78
+66 + 12
+55 + 12
+36 + 64
+56 + 8
+92 + 8
+83 + 17
+98 + 17
+24 + 91
+62 + 91
+71 + 53
+44 + 24
+48 + 4
+3 + 4
+93 + 7
+69 + 95
+51 + 13
+69 + 44
+56 + 44
+82 + 18
+82 + 18
+59 + 34
+7 + 93
+47 + 53
+94 + 53
+63 + 47
+49 + 61
+39 + 61
+44 + 11
+89 + 11
+95 + 5
+33 + 11
+11 + 89
+63 + 37
+75 + 37
+49 + 63
+88 + 75
+98 + 77
+49 + 28
+33 + 95
+5 + 95
+54 + 46
+94 + 46
+60 + 40
+23 + 77
+44 + 56
+42 + 14
+86 + 14
+51 + 49
+51 + 49
+73 + 71
+48 + 96
+23 + 73
+19 + 54
+61 + 93
+7 + 93
+31 + 52
+18 + 83
+39 + 62
+77 + 62
+4 + 39
+6 + 43
+81 + 68
+29 + 68
+76 + 21
+79 + 42
+90 + 10
+90 + 10
+74 + 43
+83 + 34
+68 + 32
+50 + 32
+62 + 82
+53 + 44
+3 + 97
+21 + 79
+38 + 62
+67 + 62
+11 + 29
+30 + 10
+56 + 10
+73 + 93
+10 + 83
+91 + 83
+95 + 79
+21 + 79
+87 + 13
+35 + 78
+90 + 78
+52 + 16
+17 + 99
+27 + 72
+28 + 72
+33 + 20
+2 + 20
+78 + 22
+52 + 62
+59 + 62
+6 + 15
+85 + 15
+58 + 56
+32 + 14
+94 + 52
+82 + 70
+29 + 70
+3 + 96
+54 + 46
+43 + 46
+11 + 89
+85 + 15
+35 + 65
+13 + 87
+74 + 87
+88 + 61
+74 + 9
+83 + 26
+74 + 26
+93 + 7
+61 + 7
+83 + 68
+52 + 99
+83 + 17
+15 + 17
+38 + 32
+59 + 11
+46 + 54
+1 + 99
+32 + 68
+48 + 20
+22 + 20
+39 + 3
+24 + 3
+7 + 20
+58 + 62
+32 + 62
+80 + 9
+53 + 47
+49 + 51
+91 + 9
+29 + 80
+45 + 27
+35 + 27
+30 + 62
+38 + 92
+72 + 30
+98 + 2
+94 + 6
+74 + 6
+93 + 87
+63 + 24
+73 + 51
+99 + 45
+61 + 84
+43 + 84
+35 + 92
+18 + 74
+68 + 74
+25 + 42
+24 + 43
+41 + 2
+51 + 61
+55 + 12
+55 + 45
+60 + 92
+42 + 50
+80 + 50
+67 + 30
+19 + 78
+92 + 2
+77 + 25
+51 + 25
+84 + 76
+19 + 41
+10 + 41
+95 + 5
+59 + 46
+79 + 21
+54 + 67
+34 + 33
+75 + 94
+10 + 84
+61 + 84
+11 + 45
+34 + 66
+78 + 66
+56 + 88
+65 + 88
+43 + 10
+90 + 10
+5 + 95
+56 + 39
+7 + 32
+56 + 76
+71 + 76
+53 + 47
+59 + 41
+14 + 86
+47 + 39
+33 + 39
+72 + 72
+56 + 44
+20 + 86
+2 + 98
+62 + 36
+15 + 8
+91 + 17
+70 + 30
+11 + 30
+59 + 41
+42 + 58
+51 + 7
+17 + 7
+26 + 98
+97 + 49
+87 + 46
+28 + 33
+84 + 77
+10 + 67
+12 + 55
+53 + 47
+53 + 47
+69 + 6
+49 + 6
+21 + 79
+57 + 43
+41 + 43
+18 + 38
+34 + 56
+40 + 60
+75 + 60
+65 + 35
+59 + 71
+19 + 11
+43 + 11
+94 + 54
+43 + 5
+95 + 10
+3 + 10
+48 + 13
+39 + 61
+33 + 5
+95 + 5
+90 + 10
+20 + 10
+96 + 4
+59 + 41
+12 + 29
+48 + 52
+54 + 98
+97 + 98
+54 + 95
+46 + 3
+97 + 3
+39 + 61
+90 + 71
+6 + 71
+11 + 2
+39 + 13
+87 + 65
+35 + 65
+76 + 99
+25 + 75
+35 + 65
+3 + 50
+47 + 53
+83 + 17
+34 + 69
+97 + 3
+98 + 2
+39 + 61
+69 + 92
+8 + 92
+99 + 1
+69 + 32
+44 + 88
+2 + 86
+57 + 64
+28 + 72
+28 + 72
+69 + 31
+89 + 42
+74 + 68
+32 + 68
+83 + 17
+73 + 17
+12 + 78
+22 + 78
+25 + 17
+58 + 42
+78 + 22
+78 + 22
+69 + 34
+12 + 91
+14 + 86
+14 + 86
+75 + 16
+84 + 16
+35 + 65
+13 + 52
+76 + 52
+82 + 28
+48 + 10
+62 + 96
+85 + 11
+2 + 11
+71 + 13
+79 + 84
+74 + 89
+38 + 51
+32 + 19
+81 + 19
+19 + 87
+13 + 87
+9 + 91
+26 + 65
+85 + 80
+54 + 26
+74 + 26
+21 + 79
+21 + 79
+70 + 30
+87 + 43
+75 + 68
+34 + 68
+32 + 70
+80 + 70
+59 + 50
+91 + 9
+51 + 49
+81 + 68
+10 + 68
+39 + 78
+35 + 17
+74 + 78
+22 + 78
+75 + 32
+51 + 56
+58 + 56
+17 + 94
+69 + 94
+91 + 63
+69 + 85
+94 + 91
+40 + 51
+23 + 51
+93 + 74
+90 + 67
+2 + 55
+59 + 55
+79 + 21
+13 + 8
+44 + 64
+5 + 57
+26 + 62
+1 + 88
+1 + 89
+21 + 90
+89 + 11
+89 + 13
+32 + 13
+28 + 72
+64 + 72
+97 + 3
+30 + 73
+17 + 83
+62 + 38
+69 + 38
+19 + 7
+74 + 26
+17 + 83
+81 + 19
+25 + 19
+80 + 20
+92 + 28
+64 + 28
+49 + 92
+71 + 70
+27 + 43
+57 + 43
+97 + 3
+4 + 99
+2 + 97
+88 + 97
+59 + 85
+88 + 44
+37 + 95
+27 + 38
+35 + 65
+17 + 6
+94 + 6
+69 + 31
+71 + 60
+26 + 60
+83 + 86
+31 + 69
+39 + 18
+65 + 35
+89 + 35
+33 + 24
+44 + 54
+50 + 4
+80 + 4
+85 + 84
+62 + 69
+34 + 97
+61 + 36
+77 + 36
+39 + 13
+48 + 52
+81 + 19
+58 + 61
+80 + 81
+19 + 81
+52 + 48
+40 + 60
+82 + 60
+58 + 42
+39 + 28
+88 + 67
+45 + 55
+79 + 29
+21 + 29
+87 + 10
+31 + 13
+96 + 13
+27 + 82
+18 + 82
+94 + 6
+76 + 30
+16 + 14
+61 + 14
+50 + 75
+68 + 57
+43 + 57
+1 + 99
+9 + 83
+39 + 53
+46 + 7
+36 + 7
+54 + 89
+11 + 89
+46 + 54
+95 + 59
+17 + 59
+93 + 76
+36 + 33
+29 + 71
+43 + 71
+75 + 39
+59 + 41
+74 + 67
+48 + 67
+26 + 89
+11 + 89
+45 + 55
+98 + 57
+87 + 70
+18 + 70
+12 + 88
+87 + 13
+83 + 17
+83 + 17
+46 + 54
+24 + 30
+21 + 9
+32 + 77
+90 + 77
+33 + 67
+77 + 23
+34 + 66
+85 + 15
+54 + 46
+79 + 46
+78 + 47
+32 + 18
+91 + 39
+40 + 90
+10 + 90
+35 + 49
+51 + 49
+64 + 67
+8 + 8
+83 + 33
+50 + 50
+36 + 64
+70 + 1
+56 + 1
+43 + 57
+23 + 77
+23 + 77
+95 + 5
+57 + 48
+52 + 48
+47 + 4
+98 + 35
+87 + 33
+80 + 20
+50 + 24
+39 + 35
+9 + 26
+71 + 55
+45 + 55
+24 + 86
+99 + 73
+26 + 74
+26 + 74
+1 + 99
+85 + 99
+22 + 84
+35 + 65
+37 + 63
+99 + 64
+64 + 56
+1 + 99
+65 + 34
+68 + 34
+58 + 42
+87 + 13
+87 + 13
+18 + 82
+92 + 82
+26 + 74
+24 + 76
+43 + 33
+50 + 83
+29 + 54
+46 + 54
+61 + 39
+47 + 53
+29 + 53
+6 + 76
+91 + 39
+34 + 39
+77 + 96
+86 + 96
+94 + 88
+12 + 88
+46 + 54
+77 + 77
+33 + 44
+39 + 5
+92 + 5
+7 + 90
+74 + 16
+68 + 16
+16 + 84
+31 + 69
+20 + 49
+83 + 49
+71 + 29
+84 + 29
+9 + 91
+4 + 87
+53 + 12
+76 + 24
+87 + 37
+25 + 37
+33 + 62
+72 + 23
+77 + 23
+89 + 11
+70 + 30
+65 + 61
+39 + 61
+47 + 53
+52 + 48
+71 + 37
+63 + 37
+17 + 83
+17 + 83
+63 + 37
+74 + 63
+16 + 47
+21 + 47
+93 + 7
+46 + 61
+39 + 61
+69 + 60
+84 + 45
+37 + 45
+87 + 95
+83 + 12
+31 + 81
+4 + 81
+82 + 18
+84 + 18
+28 + 74
+36 + 74
+90 + 10
+86 + 14
+45 + 69
+28 + 69
+49 + 97
+79 + 46
+42 + 25
+31 + 67
+24 + 98
+91 + 31
+42 + 89
+1 + 89
+52 + 38
+68 + 38
+2 + 4
+96 + 4
+28 + 69
+44 + 53
+23 + 53
+74 + 26
+74 + 26
+76 + 24
+54 + 24
+81 + 21
+91 + 46
+92 + 8
+92 + 8
+88 + 76
+82 + 74
+87 + 63
+50 + 50
+65 + 35
+8 + 27
+47 + 80
+87 + 93
+11 + 93
+88 + 91
+23 + 79
+19 + 2
+70 + 51
+60 + 91
+73 + 27
+72 + 55
+89 + 66
+34 + 66
+70 + 23
+43 + 93
+27 + 15
+62 + 53
+78 + 75
+26 + 49
+11 + 38
+82 + 18
+30 + 18
+33 + 48
+77 + 4
+96 + 4
+53 + 47
+80 + 67
+8 + 67
+37 + 75
+40 + 72
+30 + 42
+1 + 99
+58 + 41
+53 + 41
+27 + 73
+16 + 13
+76 + 37
+54 + 83
+30 + 83
+97 + 16
+63 + 37
+28 + 37
+81 + 19
+92 + 19
+8 + 11
+1 + 18
+86 + 32
+54 + 32
+51 + 86
+63 + 37
+71 + 29
+54 + 29
+54 + 29
+16 + 13
+7 + 6
+71 + 9
+79 + 9
+24 + 88
+88 + 12
+92 + 8
+92 + 8
+72 + 28
+70 + 30
+35 + 30
+43 + 22
+82 + 40
+25 + 40
+7 + 58
+69 + 89
+99 + 89
+36 + 52
+82 + 52
+65 + 34
+88 + 11
+80 + 31
+1 + 30
+63 + 30
+7 + 93
+51 + 49
+51 + 49
+25 + 75
+2 + 75
+23 + 77
+18 + 82
+77 + 82
+41 + 59
+7 + 8
+32 + 76
+94 + 76
+12 + 70
+18 + 82
+58 + 89
+95 + 52
+70 + 82
+15 + 67
+86 + 67
+2 + 51
+61 + 90
+45 + 13
+75 + 13
+24 + 76
+89 + 11
+85 + 26
+72 + 26
+82 + 18
+89 + 29
+42 + 20
+84 + 20
+84 + 20
+1 + 20
+87 + 21
+92 + 8
+87 + 61
+52 + 48
+44 + 56
+28 + 56
+97 + 87
+80 + 87
+18 + 98
+88 + 16
+69 + 35
+87 + 48
+18 + 48
+1 + 66
+33 + 67
+13 + 37
+21 + 37
+55 + 3
+90 + 10
+90 + 10
+70 + 30
+95 + 35
+64 + 36
+64 + 36
+86 + 14
+16 + 14
+73 + 57
+12 + 88
+12 + 88
+16 + 77
+82 + 95
+99 + 96
+18 + 78
+79 + 78
+22 + 57
+53 + 26
+14 + 12
+43 + 57
+52 + 30
+74 + 2
+92 + 84
+92 + 84
+80 + 20
+80 + 20
+60 + 40
+56 + 44
+24 + 44
+86 + 82
+7 + 75
+25 + 75
+56 + 44
+56 + 44
+84 + 16
+52 + 64
+40 + 24
+49 + 51
+94 + 58
+84 + 52
+74 + 62
+57 + 62
+55 + 45
+21 + 45
+5 + 88
+7 + 93
+19 + 81
+23 + 81
+78 + 4
+15 + 81
+78 + 96
+29 + 71
+29 + 71
+72 + 63
+78 + 22
+95 + 27
+78 + 69
+29 + 47
+58 + 18
+41 + 77
+23 + 77
+65 + 35
+76 + 59
+41 + 59
+97 + 19
+84 + 35
+64 + 71
+78 + 93
+71 + 93
+41 + 23
+55 + 23
+52 + 78
+41 + 89
+90 + 89
+15 + 79
+12 + 94
+22 + 6
+75 + 17
+8 + 92
+47 + 61
+28 + 8
+5 + 89
+6 + 94
+91 + 9
+62 + 9
+68 + 3
+49 + 3
+45 + 52
+92 + 5
+15 + 5
+58 + 20
+31 + 47
+53 + 47
+45 + 55
+3 + 55
+89 + 69
+9 + 60
+70 + 90
+78 + 12
+5 + 12
+9 + 8
+75 + 8
+77 + 6
+9 + 6
+76 + 39
+87 + 39
+55 + 71
+29 + 42
+58 + 42
+87 + 13
+47 + 66
+27 + 39
+61 + 39
+78 + 36
+53 + 61
+62 + 61
+54 + 69
+53 + 61
+79 + 14
+42 + 93
+46 + 35
+27 + 73
+2 + 98
+2 + 98
+77 + 92
+7 + 92
+73 + 26
+81 + 26
+8 + 92
+61 + 92
+64 + 89
+11 + 89
+43 + 57
+99 + 57
+97 + 3
+95 + 8
+92 + 8
+55 + 45
+47 + 84
+97 + 34
+66 + 34
+86 + 14
+86 + 14
+35 + 12
+66 + 34
+19 + 34
+87 + 66
+91 + 75
+86 + 14
+99 + 14
+2 + 13
+44 + 56
+14 + 56
+71 + 99
+80 + 99
+31 + 48
+46 + 2
+75 + 2
+23 + 77
+67 + 33
+67 + 33
+49 + 74
+68 + 6
+10 + 96
+5 + 96
+75 + 26
+43 + 26
+43 + 69
+68 + 12
+20 + 80
+96 + 4
+96 + 4
+53 + 47
+92 + 47
+65 + 39
+97 + 15
+85 + 15
+49 + 51
+4 + 47
+83 + 17
+86 + 17
+83 + 20
+53 + 20
+94 + 79
+51 + 28
+40 + 28
+71 + 97
+47 + 97
+56 + 44
+11 + 89
+54 + 46
+88 + 46
+66 + 34
+3 + 4
+44 + 60
+84 + 16
+23 + 77
+23 + 77
+74 + 4
+62 + 69
+64 + 36
+97 + 39
+32 + 7
+93 + 7
+9 + 91
+70 + 91
+56 + 61
+2 + 15
+85 + 15
+23 + 77
+75 + 77
+21 + 52
+2 + 73
+75 + 75
+46 + 50
+6 + 96
+3 + 2
+94 + 19
+51 + 68
+46 + 34
+43 + 57
+43 + 57
+96 + 88
+74 + 84
+9 + 49
+2 + 49
+18 + 33
+67 + 33
+36 + 44
+20 + 80
+16 + 84
+50 + 34
+9 + 91
+9 + 91
+64 + 53
+29 + 30
+22 + 30
+33 + 19
+98 + 19
+4 + 17
+36 + 21
+66 + 57
+81 + 83
+94 + 64
+91 + 58
+51 + 49
+86 + 61
+11 + 47
+68 + 90
+3 + 90
+7 + 93
+69 + 31
+11 + 31
+85 + 42
+41 + 27
+75 + 68
+89 + 54
+55 + 54
+36 + 9
+83 + 45
+45 + 55
+66 + 34
+66 + 34
+72 + 40
+66 + 74
+13 + 74
+86 + 14
+1 + 14
+85 + 15
+96 + 57
+37 + 57
+90 + 10
+53 + 57
+37 + 57
+38 + 56
+33 + 56
+11 + 89
+94 + 6
+73 + 6
+39 + 40
+84 + 40
+16 + 84
+34 + 66
+4 + 66
+81 + 19
+37 + 82
+30 + 52
+55 + 52
+93 + 7
+21 + 79
+75 + 79
+97 + 57
+27 + 30
+58 + 42
+96 + 46
+54 + 46
+34 + 7
+42 + 7
+53 + 47
+72 + 75
+43 + 32
+6 + 21
+57 + 70
+69 + 70
+84 + 55
+64 + 91
+96 + 95
+77 + 56
+44 + 56
+38 + 84
+78 + 22
+33 + 67
+19 + 81
+64 + 36
+81 + 36
+39 + 17
+88 + 12
+36 + 76
+34 + 76
+43 + 67
+75 + 25
+68 + 32
+53 + 32
+4 + 81
+41 + 81
+15 + 85
+46 + 39
+15 + 24
+19 + 24
+19 + 56
+28 + 47
+53 + 47
+68 + 32
+19 + 13
+50 + 63
+82 + 18
+58 + 60
+40 + 60
+24 + 29
+42 + 58
+42 + 58
+76 + 24
+76 + 24
+33 + 67
+82 + 85
+49 + 51
+64 + 36
+69 + 67
+68 + 21
+21 + 89
+13 + 10
+56 + 44
+54 + 79
+55 + 45
+83 + 45
+65 + 28
+84 + 9
+37 + 72
+96 + 76
+24 + 76
+55 + 45
+9 + 45
+44 + 10
+90 + 10
+54 + 19
+81 + 19
+63 + 17
+64 + 53
+71 + 53
+63 + 24
+13 + 87
+86 + 14
+34 + 14
+52 + 48
+90 + 20
+62 + 48
+61 + 48
+57 + 55
+61 + 31
+69 + 31
+18 + 82
+73 + 23
+78 + 96
+30 + 69
+88 + 69
+38 + 19
+82 + 1
+54 + 83
+74 + 26
+21 + 92
+87 + 13
+11 + 94
+31 + 94
+75 + 25
+72 + 28
+11 + 89
+50 + 39
+61 + 39
+66 + 34
+6 + 34
+65 + 75
+69 + 6
+59 + 47
+57 + 90
+82 + 8
+81 + 27
+73 + 27
+54 + 46
+8 + 46
+1 + 53
+21 + 53
+23 + 51
+22 + 29
+71 + 29
+95 + 14
+86 + 14
+92 + 65
+49 + 57
+48 + 58
+37 + 63
+78 + 22
+18 + 22
+36 + 64
+8 + 64
+42 + 58
+5 + 53
+90 + 53
+51 + 43
+42 + 94
+30 + 6
+31 + 75
+25 + 75
+32 + 68
+23 + 74
+65 + 9
+78 + 31
+52 + 79
+29 + 50
+50 + 50
+92 + 8
+93 + 7
+4 + 3
+63 + 37
+30 + 7
+34 + 73
+58 + 42
+62 + 21
+59 + 21
+15 + 80
+5 + 95
+45 + 55
+99 + 1
+46 + 1
+94 + 6
+9 + 97
+64 + 5
+63 + 54
+84 + 17
+11 + 1
+85 + 12
+99 + 97
+42 + 54
+47 + 53
+78 + 75
+35 + 86
+96 + 86
+85 + 82
+69 + 98
+48 + 50
+40 + 10
+90 + 10
+54 + 40
+31 + 94
+46 + 79
+60 + 79
+90 + 39
+67 + 29
+39 + 96
+65 + 35
+68 + 57
+36 + 34
+68 + 2
+81 + 2
+96 + 83
+20 + 80
+89 + 11
+84 + 16
+83 + 16
+95 + 4
+10 + 94
+93 + 94
+13 + 87
+9 + 91
+74 + 91
+81 + 84
+16 + 84
+35 + 65
+66 + 34
+66 + 34
+14 + 86
+51 + 25
+79 + 85
+78 + 22
+1 + 22
+74 + 49
+43 + 57
+43 + 57
+34 + 66
+34 + 66
+47 + 53
+34 + 3
+97 + 40
+33 + 67
+33 + 67
+3 + 89
+29 + 92
+79 + 21
+9 + 91
+11 + 80
+30 + 80
+90 + 10
+4 + 96
+72 + 24
+28 + 96
+53 + 96
+51 + 49
+64 + 36
+88 + 48
+80 + 48
+72 + 28
+50 + 50
+65 + 85
+81 + 85
+8 + 58
+44 + 58
+8 + 92
+62 + 38
+62 + 38
+65 + 59
+31 + 59
+66 + 90
+58 + 56
+23 + 91
+69 + 91
+47 + 13
+30 + 70
+39 + 70
+51 + 9
+40 + 60
+97 + 3
+64 + 3
+65 + 67
+68 + 32
+89 + 42
+32 + 31
+85 + 63
+52 + 48
+86 + 4
+26 + 78
+56 + 78
+7 + 27
+66 + 61
+17 + 61
+47 + 31
+54 + 77
+26 + 51
+83 + 51
+95 + 5
+2 + 5
+42 + 65
+75 + 65
+62 + 40
+33 + 67
+8 + 33
+3 + 41
+1 + 51
+14 + 52
+50 + 50
+39 + 11
+99 + 61
+88 + 72
+35 + 37
+63 + 37
+30 + 70
+20 + 50
+46 + 4
+47 + 4
+14 + 37
+53 + 37
+64 + 26
+59 + 26
+15 + 85
+38 + 46
+30 + 54
+88 + 66
+2 + 66
+20 + 48
+97 + 3
+10 + 83
+70 + 83
+52 + 1
+86 + 1
+13 + 87
+39 + 43
+73 + 82
+23 + 32
+40 + 32
+19 + 72
+11 + 91
+96 + 6
+94 + 6
+46 + 42
+64 + 78
+87 + 91
+53 + 91
+26 + 44
+98 + 68
+24 + 68
+73 + 72
+15 + 57
+75 + 82
+44 + 82
+78 + 22
+1 + 22
+15 + 23
+62 + 38
+10 + 61
+39 + 61
+65 + 35
+2 + 33
+77 + 56
+90 + 56
+88 + 12
+9 + 3
+81 + 3
+41 + 84
+40 + 1
+99 + 1
+98 + 2
+12 + 90
+66 + 24
+22 + 24
+58 + 88
+28 + 85
+3 + 82
+45 + 82
+96 + 27
+65 + 23
+1 + 88
+18 + 89
+85 + 7
+19 + 73
+27 + 73
+34 + 66
+40 + 26
+77 + 49
+51 + 49
+67 + 33
+97 + 36
+58 + 36
+99 + 95
+92 + 3
+1 + 2
+69 + 2
+12 + 55
+54 + 55
+27 + 9
+81 + 36
+83 + 17
+26 + 33
+93 + 40
+52 + 88
+33 + 88
+62 + 38
+93 + 45
+77 + 23
+70 + 23
+30 + 63
+68 + 43
+25 + 21
+90 + 31
+8 + 92
+18 + 74
+26 + 74
+60 + 40
+22 + 18
+93 + 18
+50 + 11
+39 + 61
+92 + 8
+14 + 8
+87 + 35
+1 + 35
+50 + 36
+48 + 52
+23 + 77
+42 + 58
+20 + 25
+19 + 55
+12 + 62
+8 + 62
+18 + 52
+28 + 52
+78 + 22
+81 + 41
+59 + 41
+82 + 83
+32 + 68
+31 + 37
+29 + 8
+86 + 8
+4 + 2
+80 + 22
+78 + 22
+96 + 42
+58 + 42
+8 + 92
+3 + 97
+70 + 30
+60 + 94
+34 + 20
+86 + 34
+21 + 13
+87 + 13
+57 + 60
+40 + 20
+21 + 20
+24 + 17
+83 + 17
+52 + 66
+75 + 66
+94 + 47
+86 + 61
+51 + 61
+88 + 12
+9 + 91
+9 + 91
+80 + 20
+18 + 82
+94 + 42
+18 + 82
+41 + 59
+41 + 59
+51 + 49
+24 + 25
+90 + 77
+31 + 46
+79 + 46
+32 + 93
+19 + 16
+60 + 40
+2 + 98
+28 + 98
+66 + 26
+36 + 56
+62 + 49
+94 + 49
+64 + 43
+21 + 86
+44 + 86
+67 + 30
+58 + 42
+11 + 31
+62 + 69
+57 + 43
+30 + 13
+57 + 56
+83 + 56
+5 + 39
+86 + 14
+60 + 37
+53 + 84
+52 + 32
+74 + 32
+78 + 28
+80 + 48
+31 + 69
+31 + 69
+12 + 88
+50 + 38
+62 + 38
+31 + 24
+99 + 25
+32 + 93
+37 + 56
+16 + 56
+17 + 72
+28 + 89
+53 + 17
+56 + 14
+7 + 14
+13 + 8
+53 + 8
+29 + 71
+47 + 24
+76 + 24
+39 + 16
+90 + 16
+81 + 6
+4 + 83
+52 + 31
+18 + 31
+96 + 4
+94 + 4
+16 + 98
+24 + 90
+65 + 35
+91 + 44
+7 + 37
+90 + 47
+77 + 23
+4 + 96
+69 + 96
+89 + 11
+54 + 57
+1 + 57
+42 + 58
+66 + 34
+79 + 34
+87 + 13
+65 + 5
+32 + 30
+80 + 50
+91 + 50
+44 + 41
+18 + 67
+76 + 91
+72 + 91
+7 + 56
+48 + 8
+47 + 8
+74 + 81
+34 + 47
+92 + 47
+61 + 39
+79 + 17
+43 + 17
+73 + 87
+31 + 87
+59 + 59
+28 + 31
+88 + 31
+55 + 64
+51 + 64
+15 + 15
+31 + 30
+5 + 56
+19 + 37
+34 + 37
+29 + 71
+92 + 8
+82 + 8
+19 + 81
+71 + 10
+12 + 10
+45 + 77
+65 + 35
+65 + 35
+33 + 37
+81 + 89
+46 + 89
+38 + 35
+92 + 81
+34 + 81
+26 + 89
+24 + 76
+22 + 76
+62 + 98
+3 + 60
+94 + 63
+88 + 57
+14 + 31
+14 + 17
+40 + 17
+27 + 57
+35 + 49
+47 + 2
+24 + 78
+3 + 78
+32 + 49
+33 + 49
+4 + 82
+33 + 53
+49 + 53
+47 + 55
+31 + 55
+43 + 86
+11 + 29
+12 + 28
+18 + 10
+15 + 10
+18 + 7
+22 + 85
+43 + 42
+7 + 35
+8 + 27
+6 + 27
+14 + 19
+46 + 73
+49 + 73
+5 + 22
+32 + 27
+38 + 59
+45 + 52
+22 + 52
+1 + 73
+11 + 73
+22 + 62
+49 + 62
+28 + 11
+41 + 39
+12 + 80
+25 + 92
+3 + 17
+22 + 20
+25 + 42
+26 + 41
+45 + 41
+22 + 86
+43 + 65
+9 + 65
+48 + 74
+1 + 22
+7567
